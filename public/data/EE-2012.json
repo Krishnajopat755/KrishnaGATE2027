@@ -1,0 +1,2980 @@
+{
+  "id": "EE-2012",
+  "paper": "EE",
+  "paperName": "Electrical Engineering",
+  "year": 2012,
+  "setLabel": "Code A",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "EE",
+    "GA"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "EE-2012-Q02",
+      "EE-2012-Q03",
+      "EE-2012-Q05",
+      "EE-2012-Q06",
+      "EE-2012-Q15",
+      "EE-2012-Q28",
+      "EE-2012-Q30",
+      "EE-2012-Q35",
+      "EE-2012-Q47",
+      "EE-2012-Q51",
+      "EE-2012-Q55"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "EE-2012-Q01",
+      "number": 1,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T wo independent random variables X and Y are uniformly distributed in the interval [–1,1]. The\nprobability that max[X, Y] is less than 1 2 is",
+      "imageUrl": "/data/images/EE-2012/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q02",
+      "number": 2,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I f x  1  , then the value of x x  is",
+      "imageUrl": "/data/images/EE-2012/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q03",
+      "number": 3,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "G iven\n1 2\nf (z)     .  If C is a counterclockwise path in the z-plane such that z 1 1, the value\nz 1 z  3\n1\nof   f (z)dz  is\n2 j C",
+      "imageUrl": "/data/images/EE-2012/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q04",
+      "number": 4,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I n the circuit shown below, the current through the inductor is\nj1 W\n1 W\n1 0A\n1 0 V 1 0V\n-        + +           -\n1 0A\n- j1 W 1 W\n2 1 1",
+      "imageUrl": "/data/images/EE-2012/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q05",
+      "number": 5,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he impedance looking into nodes 1 and 2 in the given circuit is\nib\n1kW 99ib\n9kW\n1\n100W\n2",
+      "imageUrl": "/data/images/EE-2012/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q06",
+      "number": 6,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A  system with transfer function\n(s2  9)(s  2)\nG(s) \n(s 1)(s  3)(s  4)\nis excited by sin(t) . The steady-state output of the system is zero at",
+      "imageUrl": "/data/images/EE-2012/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": " 2 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": " 3 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": " 4 rad/s\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q07",
+      "number": 7,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I n the sum of products function f (X, Y, Z) (2, 3, 4, 5) , the prime implicants are",
+      "imageUrl": "/data/images/EE-2012/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "X Y, X Y",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "X Y, X Y Z, X Y Z",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "X Y Z, X Y Z, X Y",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "X Y Z, X Y Z, X Y Z, X Y Z",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q08",
+      "number": 8,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I f x[n]  (1/3) n (1/2)n u[n] , then the region of convergence (ROC) of its Z-transform in the\nZ-plane will be",
+      "imageUrl": "/data/images/EE-2012/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1  z  3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1  z  1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1  z  3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1  z\n3 3 2 2 3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q09",
+      "number": 9,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he bus admittance matrix of a three-bus three-line system is\n13 10 5 \n \nY  j 10 18 10\n \n 5 10 13\nIf each transmission line between the two buses is represented by an equivalent network, the\nmagnitude of the shunt susceptance of the line connecting bus 1 and 2 is",
+      "imageUrl": "/data/images/EE-2012/q09.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q10",
+      "number": 10,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he slip of an induction motor normally does not depend on",
+      "imageUrl": "/data/images/EE-2012/q10.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "rotor speed",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "synchronous speed",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "shaft torque",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "core-loss component",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q11",
+      "number": 11,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A  two-phase load draws the following phase currents: i (t)  I sin(t ),\n1 m 1\ni (t)  I cos(t  ) . These currents are balanced if   is equal to\n2 m 2 1",
+      "imageUrl": "/data/images/EE-2012/q11.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(/ 2)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(/2)\n2 2 2 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q12",
+      "number": 12,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A  periodic voltage waveform observed on an oscilloscope across a load is shown. A permanent\nmagnet moving coil (PMMC) meter connected across the same load reads\nv(t)\n10V\n5V\n0 1 0 12 20\ntime (ms)\n-5V",
+      "imageUrl": "/data/images/EE-2012/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "8 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q13",
+      "number": 13,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he bridge method commonly used for finding mutual inductance is",
+      "imageUrl": "/data/images/EE-2012/q13.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Heaviside Campbell bridge",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Schering bridge",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "De Sauty bridge",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Wien bridge\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q14",
+      "number": 14,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "W ith initial condition x(1)  0.5, the solution of the differential equation\ndx\nt  x  t   is\ndt\n1 2 1 t2 t",
+      "imageUrl": "/data/images/EE-2012/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "x  t ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x  t ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x \n2 2 2 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q15",
+      "number": 15,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "1\nT he unilateral Laplace transform of f (t) is  . The unilateral Laplace transform of t f (t)  is\ns2  s 1\ns 2s 1",
+      "imageUrl": "/data/images/EE-2012/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "\n(s2  s 1)2 (s2  s 1)2\ns 2s 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(s2  s 1)2 (s2  s 1)2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q16",
+      "number": 16,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he average power delivered to an impedance (4 j3) Wby a current 5cos(100t 100) A is",
+      "imageUrl": "/data/images/EE-2012/q16.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "44.2 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "50 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "62.5 W",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "125 W",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q17",
+      "number": 17,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I n the following figure, C1  and C2 are ideal capacitors. C1 has been charged to 12 V before the ideal\nswitch S is closed at t = 0. The current i(t) for all t is\nS t = 0\nC1 C2\ni(t)",
+      "imageUrl": "/data/images/EE-2012/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "zero",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a step function",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "an exponentially decaying function",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "an impulse function",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q18",
+      "number": 18,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he i-v characteristics of the diode in the circuit given below are\nv 0.7\n A, v  0.7 V\ni   500\n 0 A, v  0.7 V\nThe current in the circuit is\n1kW\ni\n+\n+\nv\n- 10V\n-",
+      "imageUrl": "/data/images/EE-2012/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "10 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "9.3 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6.67 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6.2 mA",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q19",
+      "number": 19,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit\ninput B. The number of combinations for which the output is logic 1, is",
+      "imageUrl": "/data/images/EE-2012/q19.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q20",
+      "number": 20,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "C onsider the given circuit.\nA\nCLK\nB\nIn this circuit, the race around",
+      "imageUrl": "/data/images/EE-2012/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "does not occur",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "occurs when CLK = 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "occurs when CLK = 1 and A = B = 1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "occurs when CLK = 1 and A = B = 0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q21",
+      "number": 21,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he figure shows a two-generator system supplying a load of PD = 40 MW, connected at bus 2.\nBus 1 Bus 2\nG1 G2\nPG2\nPG1\nPD = 40 MW\nThe fuel cost of generators G1 and G2 are :\nC (P ) 10,000 Rs/MWh and C (P ) 12,500 Rs/MWh\n1 G1 2 G2\nand the loss in the line is P  0.5 P2 , where the loss coefficient is specified in pu on a\nloss(pu) G1(pu)\n100 MVA base. The most economic power generation schedule in MW is",
+      "imageUrl": "/data/images/EE-2012/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "PG1 = 20,  PG2 = 22",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "PG1 = 22, PG2 = 20",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "PG1 = 20,  PG2 = 20",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "PG1 = 0, PG2 = 40",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q22",
+      "number": 22,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he sequence components of the fault current are as follows:  Ipositive = j1.5 pu, Inegative = –j0.5 pu,\nIzero = –j1 pu. The type of fault in the system is",
+      "imageUrl": "/data/images/EE-2012/q22.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "LG",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "LL",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "LLG",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "LLLG",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q23",
+      "number": 23,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A  half-controlled single-phase bridge rectifier is supplying an R-L load. It is operated at a firing\nangle α and the load current is continuous. The fraction of cycle that the freewheeling diode\nconducts is",
+      "imageUrl": "/data/images/EE-2012/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1 ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "\n2  2 ",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q24",
+      "number": 24,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he typical ratio of latching current to holding current in a 20 A thyristor is",
+      "imageUrl": "/data/images/EE-2012/q24.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.5\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q25",
+      "number": 25,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "F or the circuit shown in the figure, the voltage and current expressions are\nv(t)  E sin(t)  E sin(3t)  and  i(t)  I sin(t )  I sin(3t )  I sin(5t) .\n1 3 1 1 3 3 5\nThe average power measured by the Wattmeter is\ni(t)\n+ Wattmeter\nd\nv(t) ao\nL\n1 1",
+      "imageUrl": "/data/images/EE-2012/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "E I cos",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "[E I cos  E I cos  E I ]\n1 1 1 1 1 1 1 3 3 1 5\n2 2\n1 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "[E I cos  E I cos]",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "[E I cos  E I cos]\n1 1 1 3 3 3 1 1 1 3 1 1\n2 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q26",
+      "number": 26,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "G iven that\n5 3 1 0\nA      and  I    ,  the value of A3  is\n 2 0  0 1",
+      "imageUrl": "/data/images/EE-2012/q26.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "15 A + 12 I",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "19 A + 30 I",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "17 A + 15 I",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "17 A + 21 I",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q27",
+      "number": 27,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he maximum value of  f (x)  x3 9x2  24x 5 in the interval [1, 6] is",
+      "imageUrl": "/data/images/EE-2012/q27.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "21",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "25",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "41",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "46",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q28",
+      "number": 28,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "I f V  V  6 V,  then V  V  is\nA B C D\nR V 2 W V R\nA B\nR\nR R -\n10 V\nR 1 W R +\nR\n+ - VC VD\n5 V 2 A",
+      "imageUrl": "/data/images/EE-2012/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "–5 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6 V\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q29",
+      "number": 29,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he voltage gain A  of the circuit shown below is\nv\n13.7 Volts\n12kW\nC v\n100kW o\nC\nb=100\nv 10kW\ni",
+      "imageUrl": "/data/images/EE-2012/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A  200",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A 100",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A  20",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A 10\nv v v v",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q30",
+      "number": 30,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he state transition diagram for the logic circuit shown is\n2-1 MUX\nD Q\nX1\nY\nCLK X0\nQ\nSelect\nA\nA=1 A=0 A=0 A=0\nA=1 A=1",
+      "imageUrl": "/data/images/EE-2012/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q=0 Q=1 Q=0 Q=1\nA=0 A=1\nA=0 A=1 A=1 A=1\nA=0 A=0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Q=0 Q=1 Q=0 Q=1\nA=1 A=0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q31",
+      "number": 31,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "L et y[n] denote the convolution of h[n] and g[n], where h[n]  (1/2)n u[n] and g[n] is a causal\nsequence. If y[0] = 1 and y[1] = 1/2, then g[1] equals",
+      "imageUrl": "/data/images/EE-2012/q31.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3/2\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q32",
+      "number": 32,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he circuit shown is a\nR2\nC R1 +5V\n+ - +\nInput Output\n- + -\n-5V\n1",
+      "imageUrl": "/data/images/EE-2012/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "low pass filter with f3dB =   rad/s\n(R  R )C\n1 2\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "high pass filter with f3dB =  rad/s\nR C\n1\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "low pass filter with f3dB =  rad/s\nR C\n1\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "high pass filter with f3dB =   rad/s\n(R  R )C",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q33",
+      "number": 33,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "F or the system shown below, SD1 and SD2 are complex power demands at bus 1 and bus 2\nrespectively.   If  V 1 pu , the VAR rating of the capacitor (QG2) connected at bus 2 is\n2\nBus 1 Bus 2\nV1=1 0  pu V2\nSG1\nZ = j 0.5 pp.uu\nQG2\nSD1 = 1 pu SD2 = 1 pu",
+      "imageUrl": "/data/images/EE-2012/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2 pu",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.268 pu",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.312 pu",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.4 pu",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q34",
+      "number": 34,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  cylindrical rotor generator delivers 0.5 pu power in the steady-state to an infinite bus through a\ntransmission line of reactance 0.5 pu. The generator no-load voltage is 1.5 pu and the infinite bus\nvoltage is 1 pu. The inertia constant of the generator is 5 MW-s/MVA and the generator reactance\nis 1 pu. The critical clearing angle, in degrees, for a three-phase dead short circuit fault at the\ngenerator terminal is",
+      "imageUrl": "/data/images/EE-2012/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2012-Q35",
+      "number": 35,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "I n the circuit shown, an ideal switch S is operated at 100 kHz with a duty ratio of 50 %. Given that\nΔic is 1.6 A peak-to-peak and I0 is 5 A dc, the peak current in S is\nS\nL +\n∆ic I0\n+\nv0\n- 24 V D C\nR\n-",
+      "imageUrl": "/data/images/EE-2012/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "6.6 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5.0 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5.8 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4.2 A\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q36",
+      "number": 36,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  220 V, 15 kW, 1000 rpm shunt motor with armature resistance of 0.25 W has a rated line current\nof 68 A and a rated field current of 2.2 A. The change in field flux required to obtain a speed of\n1600 rpm while drawing a line current of 52.8 A and a field current of 1.8 A is",
+      "imageUrl": "/data/images/EE-2012/q36.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "18.18 % increase",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "18.18 % decrease",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "36.36 % increase",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "36.36 % decrease",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q37",
+      "number": 37,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  fair coin is tossed till a head appears for the first time. The probability that the number of\nrequired tosses is odd, is",
+      "imageUrl": "/data/images/EE-2012/q37.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2/3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3/4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q38",
+      "number": 38,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he direction of vector A is radially outward from the origin, with A  k rn  where\nr2  x2  y2  z2   and k is a constant. The value of n for which A  0  is",
+      "imageUrl": "/data/images/EE-2012/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "–2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q39",
+      "number": 39,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "C onsider  the differential equation\nd 2 y(t) dy(t) dy\n 2  y(t) (t)  with y(t)   2   and    0.\ndt2 dt t0 dt \nt0\ndy\nThe numerical value of    is\ndt t0",
+      "imageUrl": "/data/images/EE-2012/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "–2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "–1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q40",
+      "number": 40,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A ssuming both the voltage sources are in phase, the value of R for which maximum power is\ntransferred from circuit A to circuit B is\n2 W R\n+ - j1 W +\n10 V 3 V\n- -\nCircuit A Circuit B",
+      "imageUrl": "/data/images/EE-2012/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.8 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.4 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2 W",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2.8 W",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q41",
+      "number": 41,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he state variable description of an LTI system is given by\n x1   0 a1 0   x1  0\n       \n x2    0 0 a2   x2   0 u\n x  a 0 0   x  1\n 3   3   3   \n x1 \n \ny 1 0 0  x \n2\n x \n 3 \nwhere y is the output and u is the input. The system is controllable for",
+      "imageUrl": "/data/images/EE-2012/q41.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "a  0, a  0, a  0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a  0 , a  0, a  0\n1 2 3 1 2 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a  0, a  0, a  0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a  0 , a  0, a  0\n1 2 3 1 2 3\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q42",
+      "number": 42,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he  Fourier transform of a signal h(t) is  H ( j)  (2cos)(sin2)/. The value of  h(0) is",
+      "imageUrl": "/data/images/EE-2012/q42.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q43",
+      "number": 43,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he feedback system shown below oscillates at 2 rad/s when\nR(s) + K ( s  1) Y(s)\ns 3  as 2  2 s  1\n-",
+      "imageUrl": "/data/images/EE-2012/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "K = 2 and  a = 0.75",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "K = 3 and  a = 0.75",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "K = 4 and  a = 0.5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "K = 2 and  a = 0.5",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q44",
+      "number": 44,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "t\nThe input x(t) and output y(t) of a system are related as y(t)   x()cos(3) d.  The system is\n",
+      "imageUrl": "/data/images/EE-2012/q44.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "time-invariant and stable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "stable and not time-invariant",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "time-invariant and not stable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "not time-invariant and not stable",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q45",
+      "number": 45,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A n analog voltmeter uses external multiplier settings. With a multiplier setting of  20 kWit reads\n440 V and with a multiplier setting of 80 kWit reads 352 V. For a multiplier setting of 40 kW the\nvoltmeter reads",
+      "imageUrl": "/data/images/EE-2012/q45.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "371 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "383 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "394 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "406 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q46",
+      "number": 46,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he locked rotor current in a 3-phase, star connected 15 kW, 4-pole, 230 V, 50 Hz induction motor\nat rated conditions is 50 A. Neglecting losses and magnetizing current, the approximate locked\nrotor line current drawn when the motor is connected to a 236 V, 57 Hz supply is",
+      "imageUrl": "/data/images/EE-2012/q46.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "58.5 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "45.0 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "42.7 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "55.6 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q47",
+      "number": 47,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  single phase 10 kVA, 50 Hz transformer with 1 kV primary winding draws 0.5 A and 55 W, at\nrated voltage and frequency, on no load. A second transformer has a core with all its linear\ndimensions 2  times the corresponding dimensions of the first transformer. The core material and\nlamination thickness are the same in both transformers. The primary windings of both the\ntransformers have the same number of turns. If a rated voltage of 2 kV at 50 Hz is applied to the\nprimary of the second transformer, then the no load current and power, respectively, are",
+      "imageUrl": "/data/images/EE-2012/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.7 A, 77.8 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.7 A, 155.6 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1 A, 110 W",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1 A, 220 W\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nIn the 3-phase inverter circuit shown, the load is balanced and the gating scheme is 1800-conduction mode.\nAll the switching devices are ideal.\nS1 S3 S5\n+ vph R=20 Ω\n- V\nd\nR\nS4 S6 S2\nR\n3-phase inverter 3-phase balanced load",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q48",
+      "number": 48,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Common Data Questions\nCommon Data for Questions 48 and 49:\nIn the 3-phase inverter circuit shown, the load is balanced and the gating scheme is 1800-conduction mode.\nAll the switching devices are ideal.\nS1 S3 S5\n+ vph R=20 Ω\n- V\nd\nR\nS4 S6 S2\nR\n3-phase inverter 3-phase balanced load\nT he rms value of load phase voltage is",
+      "imageUrl": "/data/images/EE-2012/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "106.1 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "141.4 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "212.2 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "282.8 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q49",
+      "number": 49,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If the dc bus voltage Vd =300 V, the power consumed by 3-phase load is",
+      "imageUrl": "/data/images/EE-2012/q49.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 kW",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.0 kW",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.5 kW",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3.0 kW",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q50",
+      "number": 50,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Common Data for Questions 50 and 51:\nWith 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following\nwere observed:\n(i)  1 W connected at port B draws a current of 3 A\n(ii) 2.5 W connected at port B draws a current of 2 A\n+\nA B\n-\nF or the same network, with 6 V dc connected at port A, 1 W connected at port B draws 7/3 A.\nIf 8 V dc is connected to port A, the open circuit voltage at port B is",
+      "imageUrl": "/data/images/EE-2012/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "6 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "7 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "8 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q51",
+      "number": 51,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "W ith 10 V dc connected at port A, the current drawn by 7 W connected at port B is",
+      "imageUrl": "/data/images/EE-2012/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3/7 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5/7 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9/7 A\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE\nLinked Answer Questions\nStatement for Linked Answer Questions 52 and 53:\nIn the circuit shown, the three voltmeter readings are V  220 V , V 122 V, V 136 V .\n1 2 3\nR I\nV2\nRL d\nV V ao\n1 3 L\nX",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q52",
+      "number": 52,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Linked Answer Questions\nStatement for Linked Answer Questions 52 and 53:\nIn the circuit shown, the three voltmeter readings are V  220 V , V 122 V, V 136 V .\n1 2 3\nR I\nV2\nRL d\nV V ao\n1 3 L\nX\nT he power factor of the load is",
+      "imageUrl": "/data/images/EE-2012/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.45",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.50",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.55",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.60",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q53",
+      "number": 53,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "I f R  5 W , the approximate power consumption in the load is\nL",
+      "imageUrl": "/data/images/EE-2012/q53.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "700 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "750 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "800 W",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "850 W",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q54",
+      "number": 54,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Statement for Linked Answer Questions 54 and 55:\nThe transfer function of a compensator is given as\ns  a\nG (s)  .\nc s  b\nG (s) is a lead compensator if\nc",
+      "imageUrl": "/data/images/EE-2012/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a =1, b = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a = 3, b = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a = –3, b = –1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a = 3, b = 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2012-Q55",
+      "number": 55,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he phase of the above lead compensator is maximum at",
+      "imageUrl": "/data/images/EE-2012/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3  rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6  rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1/ 3  rad/s\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE\nGeneral Aptitude (GA) Questions (Compulsory)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q56",
+      "number": 56,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "O ne of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the\nfollowing is INCORRECT?\nI requested that he should be given the driving test today instead of tomorrow.",
+      "imageUrl": "/data/images/EE-2012/q56.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "requested that",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "should be given",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "the driving test",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "instead of tomorrow",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q57",
+      "number": 57,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I f (1.001)1259 = 3.52 and (1.001)2062 = 7.85, then (1.001)3321 =",
+      "imageUrl": "/data/images/EE-2012/q57.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.23",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4.33",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "11.37",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "27.64",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q58",
+      "number": 58,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "C hoose the most appropriate alternative from the options given below to complete the following\nsentence:\nIf the tired soldier wanted to lie down, he ___ the mattress out on the balcony.",
+      "imageUrl": "/data/images/EE-2012/q58.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "should take",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "shall take",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "should have taken",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "will have taken",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q59",
+      "number": 59,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "C hoose the most appropriate word from the options given below to complete the following\nsentence:\nGiven the seriousness of the situation that he had to face, his ___ was impressive.",
+      "imageUrl": "/data/images/EE-2012/q59.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "beggary",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "nomenclature",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "jealousy",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "nonchalance",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q60",
+      "number": 60,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "W hich one of the following options is the closest in meaning to the word given below?\nLatitude",
+      "imageUrl": "/data/images/EE-2012/q60.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Eligibility",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Freedom",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Coercion",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Meticulousness",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q61",
+      "number": 61,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a\ncondition that whoever arrives first will not wait for the other for more than 15 minutes. The\nprobability that they will meet on that day is",
+      "imageUrl": "/data/images/EE-2012/q61.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/16",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7/16",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9/16\n2012                                                                                                                                          ELECTRICAL ENGINEERING - EE",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.84,
+      "confidenceReasons": [
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "EE-2012-Q62",
+      "number": 62,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "O ne of the legacies of the Roman legions was discipline. In the legions, military law prevailed\nand discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting,\neven when the odds and conditions were against them.\nWhich one of the following statements best sums up the meaning of the above passage?",
+      "imageUrl": "/data/images/EE-2012/q62.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Thorough regimentation was the main reason for the efficiency of the Roman legions even in\nadverse circumstances.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The legions were treated inhumanly as if the men were animals.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Discipline was the armies’ inheritance from their seniors.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The harsh discipline to which the legions were subjected to led to the odds and conditions being\nagainst them.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q63",
+      "number": 63,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "R aju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total\nmoney value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",
+      "imageUrl": "/data/images/EE-2012/q63.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q64",
+      "number": 64,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T here are eight bags of rice looking alike, seven of which have equal weight and one is slightly\nheavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number\nof weighings required to identify the heavier bag is",
+      "imageUrl": "/data/images/EE-2012/q64.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "8",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2012-Q65",
+      "number": 65,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he data given in the following table summarizes the monthly budget of an average household.\nCategory Amount (Rs.)\nFood 4000\nClothing 1200\nRent 2000\nSavings 1500\nOther expenses 1800\nThe approximate percentage of the monthly budget NOT spent on savings is",
+      "imageUrl": "/data/images/EE-2012/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "10%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "14%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "81%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "86%",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    }
+  ]
+}

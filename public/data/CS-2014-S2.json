@@ -1,0 +1,2592 @@
+{
+  "id": "CS-2014-S2",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2014,
+  "setLabel": "Set 2 (Session 8)",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "CS-2014-S2-Q02",
+      "CS-2014-S2-Q04",
+      "CS-2014-S2-Q08",
+      "CS-2014-S2-Q11",
+      "CS-2014-S2-Q14",
+      "CS-2014-S2-Q15",
+      "CS-2014-S2-Q16",
+      "CS-2014-S2-Q17",
+      "CS-2014-S2-Q18",
+      "CS-2014-S2-Q23",
+      "CS-2014-S2-Q25",
+      "CS-2014-S2-Q26",
+      "CS-2014-S2-Q27",
+      "CS-2014-S2-Q39",
+      "CS-2014-S2-Q45",
+      "CS-2014-S2-Q46",
+      "CS-2014-S2-Q47",
+      "CS-2014-S2-Q56",
+      "CS-2014-S2-Q57",
+      "CS-2014-S2-Q60",
+      "CS-2014-S2-Q61",
+      "CS-2014-S2-Q63"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "CS-2014-S2-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "C hoose the most appropriate phrase from the options given below to complete the following\nsentence.\nIndia is a post-colonial country because",
+      "imageUrl": "/data/images/CS-2014-S2/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "it was a former British colony",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Indian Information Technology professionals have colonized the world",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S2/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "you said",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "did you say",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "did you say that",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "India has helped other countries gain freedom\nW ho ___________ was coming to see us this evening? )\nhad you said",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.71,
+      "confidenceReasons": [
+        "short_or_empty_stem"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "M atch the columns.\nColumn 1    Column 2\n2\n1) eradicate P) misrepresent\n2) distort Q) soak completely\n4) utilize                                         S) destroy utterly\n3) saturate R) use",
+      "imageUrl": "/data/images/CS-2014-S2/q03.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1:S, 2:P, 3:Q, 4:R",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1:P, 2:Q, 3:R, 4:S",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1:Q, 2:R, 3:S, 4:P",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1:S, 2:P, 3:R, 4:Q",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S2/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4 W hat is the average of all multiples of 10 from 2 to 198?\nG",
+      "imageUrl": "/data/images/CS-2014-S2/q05.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "90\n3.464 �12 + �1(2(B+) 3√.91322+  ⋯",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "100",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "110\n4.000",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "120\n4.444\nThe value of  is\n8",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he old city of Koenigsberg, which had a German majority population before World War 2, is now\nGPoland to the south and west and Lithuania to the east respectively.  Which of the statements below\ncalled Kaliningrad.  After the events of the war, Kaliningrad is now a Russian territory and has a\npredominantly Russian population. It is bordered by the Baltic Sea on the north and the countries of\ncan be inferred from this passage?",
+      "imageUrl": "/data/images/CS-2014-S2/q06.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Kaliningrad was historically Russian in its ethnic make up",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Koenigsberg was renamed Kaliningrad, as that was its original Russian name",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Poland and Lithuania are on the route from Kaliningrad to the rest of Russia",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in\nnorth India is twice the number diagnosed last year. Municipal authorities have concluded that\nmeasures to control the mosquito population have failed in this region.\nWhich one of the following statements, if true, does not contradict this conclusion?",
+      "imageUrl": "/data/images/CS-2014-S2/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A high proportion of the affected population has returned from neighbouring countries where\ndengue is prevalent",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "More cases of dengue are now reported because of an increase in the Municipal Office’s\nadministrative efficiency",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Many more cases of dengue are being diagnosed this year since the introduction of a new and\neffective diagnostic test\nthis year",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S2/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.8 I f  x is real and , then possible values of  include\nT he ratio of male to female students in a college for five years is plo0tted in the following line graph.\n(A) 2, 4 |xx − 2xx(B+) 32|, 1=4 11 (C)  4, 52 | − xx + xx (−D)xx  |14, 52\nincrease in 2009?   2\nIf the number of female students doubled in 2009, by what percent did the number of male students\nE\nT\nA\nG\n(\n8",
+      "imageUrl": "/data/images/CS-2014-S2/q09.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "140 to 140",
+        "nat": [
+          {
+            "min": 140.0,
+            "max": 140.0
+          }
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "G aa. mm. aa. mm.\nA t what time between 6  and 7  will the minute hand and hour hand of a clock make an\nangle closest to 60°?",
+      "imageUrl": "/data/images/CS-2014-S2/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6: 22 aa. mm.  6: 27 aa. mm.\n6: 38 aa. mm.  6: 45 aa. mm.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q11",
+      "number": 1,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The security system at an IT office is composed of 10 computers of which exactly four are\nworking. To check whether the system is functional, the officials inspect four of the computers\npicked at random (without replacement). The system is deemed functional if at least three of the\nfour computers inspected are working.  Let the probability that the system is deemed functional be\ndenoted by ?. Then 100? = _____________.",
+      "imageUrl": "/data/images/CS-2014-S2/q11.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "11.85 to 11.95",
+        "nat": [
+          {
+            "min": 11.85,
+            "max": 11.95
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.66,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q12",
+      "number": 2,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "```text\nEach of the nine words in the sentence  ”The quick brown fox jumps 4over the lazy\n```\nthe pieces is drawn at random from the box. The expected length1 of the word drawn is\ndog” is written on a separate piece of paper. These nine pieces of paper are kept in a box. One of\n0\n_____________. (The answer should be rounded to one decimal place.)",
+      "imageUrl": "/data/images/CS-2014-S2/q12.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3.8 to 3.9",
+        "nat": [
+          {
+            "min": 3.8,
+            "max": 3.9
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q13",
+      "number": 3,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The maximum number of edges in a bipartite graph on 12 vertices  is",
+      "imageUrl": "/data/images/CS-2014-S2/q13.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "36 to 36",
+        "nat": [
+          {
+            "min": 36.0,
+            "max": 36.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q14",
+      "number": 4,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "If the matrix ? is such that\n2\n? = ?−4? ?1 9 5?\nthen the determinant of ? is equal to ______.",
+      "imageUrl": "/data/images/CS-2014-S2/q14.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0 to 0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q15",
+      "number": 5,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A non-zero polynomial ?(?) of degree 3 has roots at ? = 1, ? = 2 and ? = 3.  Which one of the\n0\n(BS) ?(0)?(4) >  0",
+      "imageUrl": "/data/images/CS-2014-S2/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "?(0)?(4) <  0\nC(D) ?(0) +  ?(4) <  0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?(0) +  ?(4) > 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q16",
+      "number": 6,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The dual of a Boolean function  ?(??, ??, … , ??, +, ∙ , ′ ), written as ??, is the same expression\nas that of F with + and    ⋅    swapped.  F is said to be self-dual if ? = ??. The number of self-dual\nfunctions with n Boolean variables is",
+      "imageUrl": "/data/images/CS-2014-S2/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2???",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2??",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2????",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q17",
+      "number": 7,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let ? = 2?. A circuit is built by giving the output of an ?-bit binary counter as input to an\n?-to-2? bit decoder. This circuit is equivalent to a",
+      "imageUrl": "/data/images/CS-2014-S2/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "?-bit binary up counter.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?-bit binary down counter.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?-bit ring counter.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q18",
+      "number": 8,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "(D)  ?-bit Johnson counter.\n_____ .",
+      "imageUrl": "/data/images/CS-2014-S2/q18.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.74,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q19",
+      "number": 9,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A 4-way set-associative cache memory unit with a capacity of 16 K0B is built using a block size of 8\n2\nwords. The word length is 32 bits. The size of the physical address space is 4 GB. The number of\nbits for the TAG field is _____",
+      "imageUrl": "/data/images/CS-2014-S2/q19.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "20 to 20",
+        "nat": [
+          {
+            "min": 20.0,
+            "max": 20.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q20",
+      "number": 10,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider the function func shown below:\n```text\nint count = 0; A\nint func(int num) {\n            num>>= 1; G\n      while (num) {\n            count++;\nreturn (count); (\n      }\n}\n```",
+      "imageUrl": "/data/images/CS-2014-S2/q20.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9 to 9",
+        "nat": [
+          {
+            "min": 9.0,
+            "max": 9.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q21",
+      "number": 11,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "SSuppose n and p are unsigned int variables in a C program. We wish to set p to nC3.\nC\nIf n is large, which one of the following statements is most likely to set p correctly?",
+      "imageUrl": "/data/images/CS-2014-S2/q21.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "```text\np = n * (n-1) * (n-2) / 6;\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "```text\np = n * (n-1) / 2 * (n-2) / 3;\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "```text\np = n * (n-1) / 3 * (n-2) / 2;\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "```text\np = n * (n-1) * (n-2) / 6.0;\n```",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q22",
+      "number": 12,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A priority queue is implemented as a Max-Heap. Initially, it has 5 elements. The level-order\ntraversal of the heap is:  10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that\norder. The level-order traversal of the heap after the insertion of the elements is:",
+      "imageUrl": "/data/images/CS-2014-S2/q22.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "10, 8, 7, 3, 2, 1, 5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10, 8, 7, 2, 3, 1, 5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10, 8, 7, 1, 2, 3, 5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10, 8, 7, 5, 3, 2, 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q23",
+      "number": 13,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following correctly determines the solution of the recurrence relation with\nT(1) = 1?\n?\n?(?) = 2? ? ? + log ?",
+      "imageUrl": "/data/images/CS-2014-S2/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(?)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Θ(? log ?)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Θ(??)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Θ(log ?)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q24",
+      "number": 14,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the tree arcs of a BFS traversal from a source node W0 in an unweighted, connected,\n2\nundirected graph.  The tree T formed by the tree arcs is a data structure for computing",
+      "imageUrl": "/data/images/CS-2014-S2/q24.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "the shortest path between every pair of vertices.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "the shortest path from W to every vertex in thEe graph.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "the shortest paths from W to only those nodes that are leaves of  T.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "the longest path in the graph.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q25",
+      "number": 15,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "If L1 = {??| ? ≥ 0} and L2= {??| ? ≥ 0}, consider\n(\n(II) L1⋅L2 = {????|? ≥ 0}\nWhich one of the foll owing is CORRECT?\n2",
+      "imageUrl": "/data/images/CS-2014-S2/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only (I)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only (II)\nS",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both0 (I) and (II)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither (I) nor (II)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q26",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let  ? ≤? ? denotes that language A is mapping reducible (also known as many-to-one reducible)\nto language B. Which one of the following is FALSE?",
+      "imageUrl": "/data/images/CS-2014-S2/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "If ? ≤? ?  and B is recursive then A is recursive.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "If ? ≤? ?  and A is undecidable then B is undecidable.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "If ? ≤? ?  and B is recursively enumerable then A is recursively enumerable.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "If ? ≤? ?  and B is not recursively enumerable then A is not recursively enumerable.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q27",
+      "number": 17,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the grammar defined by the following production rules, with two operators ∗ and +\n? ⟶ ? ∗ ?\n? ⟶ ? | ? ∗ ?\n? ⟶ ? + ? | ?\n? ⟶ ??\n? ⟶ ??\nWhich one of the following is TRUE?",
+      "imageUrl": "/data/images/CS-2014-S2/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "+ is left associative, while ∗ is right associative",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "+ is right associative, while ∗ is left associative\n)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both  + and  ∗  are right associative",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both  + and  ∗  are left associative",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q28",
+      "number": 18,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following is NOT performed during compilation?",
+      "imageUrl": "/data/images/CS-2014-S2/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Symbol table management",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Inline expansion",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q29",
+      "number": 19,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following  is TRUE?  T\nA",
+      "imageUrl": "/data/images/CS-2014-S2/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The requirements document also describes how the requirements that are listed in the document\nG\nare implemented efficiently.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Consistency and completeness of functional requirements are always achieved in practice.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Prototyping is a method of requirements validation.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q30",
+      "number": 20,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A FAT (file allocation table) based file system is being used and the total overhead of each entry in\nthe FAT is 4 bytes in size. Given a 100 x 106  bytes disk on which the file system is stored and data\nS\nblock size is 10  bytes, the maximum size of a file that can be stored on this disk in units of 10\nbytes is ____________.",
+      "imageUrl": "/data/images/CS-2014-S2/q30.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "99.55 to 99.65",
+        "nat": [
+          {
+            "min": 99.55,
+            "max": 99.65
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q31",
+      "number": 21,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The maximum number of superkeys for the relation schema R(E,F,G,H) with E as the key is\n_____.",
+      "imageUrl": "/data/images/CS-2014-S2/q31.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8 to 8",
+        "nat": [
+          {
+            "min": 8.0,
+            "max": 8.0
+          }
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q32",
+      "number": 22,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Given an instannce of the STTUDENTS rrelation as shhown below:\nStudentID StudenntName StudentEmmail StuudentAge CPI\n2345 Shankkar shankar@mmath X 9.4\n1287 Swati swati@ee 19 9.5\n7853 Shankkar shankar@ccse 19 9.4\n9876 Swati swati@meech 18 9.3\n8765 Ganesh ganesh@civil 19 8.7\nFoor (StudentNNaame, StudenntAge) to be a key for this instance, thhe value X shhould NOT bbe\nequual to _________________.",
+      "imageUrl": "/data/images/CS-2014-S2/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "19 to 19",
+        "nat": [
+          {
+            "min": 19.0,
+            "max": 19.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q33",
+      "number": 23,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Whhich one of the followinng  is TRUEE about the interior gatteway routinng protocols – Routing",
+      "imageUrl": "/data/images/CS-2014-S2/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ") RIP uses diistance vectoor routing andd OSPF usess link state roouting 1\nInffoormation Prootocol (RIP) and Open Shhortest Path First (OSPF))?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": ") OSPF uses distance vecctor routing aand RIP uses link state roouting",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": ") Both RIP annd OSPF usee link state roouting",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q34",
+      "number": 24,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Whhich one of thhe followingg socket API functions cEoonverts an unnconnected aactive TCP soocket into a\nT\npasssive socket??",
+      "imageUrl": "/data/images/CS-2014-S2/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ") connect",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": ") bind",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": ") listen",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q35",
+      "number": 25,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "In tthe diagram shown  beloww, L1 is an EEthernet LANN and L2 is a Token-Rinng LAN.  Ann IP packet\ntwoo ISPs, are 2all point-to--point opticaal links.  Thhe initial vaalue of the TTTL field is 32.  The\norigginates fromm sender S annd traverses to R, as shoown.  The linnks within eeach ISP andd across the\n0\nmaxximum possiible value off the TTL fieeld when R reeceives the ddatagram is ______________.\nS\nC",
+      "imageUrl": "/data/images/CS-2014-S2/q35.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "26 to 26",
+        "nat": [
+          {
+            "min": 26.0,
+            "max": 26.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q36",
+      "number": 26,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the store and forward packet switched network given below. Assume that the bandwidth\nof each link is 106 bytes / sec. A user on host A sends a file of size 103 bytes to host B through\nrouters R1 and R2 in  three  different ways. In the first case a single packet containing the complete\nfile is transmitted from A to B. In the second case, the file is split into 10 equal parts, and these\nuser data. Consider only transmission time and ignore processing, queuing and propa)gation delays.\npackets are transmitted from A to B. In the third case, the file is split into 20 equal parts and these\npackets are sent from A to B. Each packet contains 100 bytes of header information along with the\ntransmit the file in the first, second and third case respectively. Which one 4of the following is\nAlso assume that there are no errors during transmission. Let T1, T2 and T3 be the times taken to\n1\nCORRECT?\n0\nA R1 R2 B\n2",
+      "imageUrl": "/data/images/CS-2014-S2/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "T1 < T2 < T3\nE",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "T1 > T2 > T3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "T2 = T3, T3 < T1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "T1 = T3, T3 > T2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q37",
+      "number": 27,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "An IP machine Q has a path to another IP machine H via three IP routers R1, R2, and R3.\nH acts as an HTTP serv(er, and Q connects to H via HTTP and downloads a file.  Session layer\nencryption is used, w ith DES as the shared key encryption protocol.  Consider the following four\n2\npieces of information:\n[I2] The 0TCP port numbers at Q and H\n[I1] The URL of the file downloaded by Q\n[IS4] The link layer addresses of Q and H\n[I3] The IP addresses of Q and H\nC\nWhich of I1, I2, I3, and I4 can an intruder learn through sniffing at R2 alone?",
+      "imageUrl": "/data/images/CS-2014-S2/q37.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only I1 and I2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only I1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only I2 and I3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Only I3 and I4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q38",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A graphical HTML browser resident at a network client machine Q accesses a static HTML\nwebpage from a HTTP server S.  The static HTML page has exactly one static embedded image\nwhich is also at S.  Assuming no caching, which one of the following is correct about the HTML\nwebpage loading (including the embedded image)?",
+      "imageUrl": "/data/images/CS-2014-S2/q38.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Q needs to send at least 2 HTTP requests to S, each necessarily in a separate TCP\nconnection to server S",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q needs to send at least 2 HTTP requests to S, but a single TCP connection to server S is\nsufficient\n)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A single HTTP request from Q to S is sufficient, and a single TCP connection between Q\nand S is necessary for this",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A single HTTP request from Q to S is sufficient, and this is possible without any TCP\nconnection between Q and S",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q39",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following schedule S of transactions T1, T2, T23, T4:\nT1 T2 T 3 T4\nE\nReads(X)\nTCommit\nWrites(X)\nCommit  A\nWrites(X)\nGReads(Z)\nWrites(Y)\n(\nCommit\nReads(X)\n2 Commit\nReads(Y)\n0\nS\nWhich one of the following statements is CORRECT?\nC(B) S is not conflict-serializable but is recoverable",
+      "imageUrl": "/data/images/CS-2014-S2/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "S is conflict-serializable but not recoverable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S is both conflict-serializable and  recoverable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S is neither conflict-serializable nor is it recoverable",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q40",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a join (relation algebra) between relations r(R)and s(S) using the nested loop method.\nThere are 3 buffers each of size equal to disk block size, out of which one buffer is reserved for\nintermediate results. Assuming size(r(R))<size(s(S)), the join will have fewer number of\ndisk block accesses if",
+      "imageUrl": "/data/images/CS-2014-S2/q40.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "relation r(R) is in the outer loop.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "relation s(S) is in the outer loop.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "join selection factor between r(R) and s(S) is more than 0.5.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "join selection factor between r(R) and s(S) is less than 0.5.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q41",
+      "number": 31,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the procedure below for the Producer-Consumer problem which uses semaphores:\n1\n```text\nsemaphore n = 0;\nsemaphore s = 1;\n        while(true) while(0true)\nvoid producer() void consumer()\n{ {\n          produce();  s2emWait(s);\n        { {\n                                                    E\n          semWait(s);  semWait(n);\n          addToBuffer();  removeFromBuffer();\n          semSignal(s);  semSignal(s);\n} T}\n          semSignal(n);  consume();\n        } }\n```\nWhich one of the following is TRUEA?\nG",
+      "imageUrl": "/data/images/CS-2014-S2/q41.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "The producer will be able to add an item to the buffer, but the consumer can never",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The consumer wil(l remove no more than one item from  the buffer.\nconsume it.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Deadlock occ urs if the consumer succeeds in acquiring semaphore s when the buffer is\nempty. 2\n0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation.\nS\nC",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q42",
+      "number": 32,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Three processes A, B and C each execute a loop of 100 iterations. In each iteration of the loop, a\nprocess performs a single computation that requires tc CPU milliseconds and then initiates a single\nI/O operation that lasts for tio milliseconds. It is assumed that the computer where the processes\nexecute has sufficient number of I/O devices and the OS of the computer assigns different I/O\ndevices to each process. Also, the scheduling overhead of the OS is negligible. The processes have\nthe following characteristics:\nProcess id  tc  tio\nA  100 ms  500 ms\nB 350 ms             500 ms\nC 200 ms  500 ms\n)\nThe processes A, B, and C are started at times 0, 5 and 10 milliseconds respectively, in a pure time\nsharing system (round robin scheduling) that uses a time slice of 50 milliseconds. The time in",
+      "imageUrl": "/data/images/CS-2014-S2/q42.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1000 to 1000",
+        "nat": [
+          {
+            "min": 1000.0,
+            "max": 1000.0
+          }
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q43",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A computer  has twenty physical page frames which conta2in pages numbered 101 through 120.\nsequence THRICE. Which one of the following page re placement policies experiences the same\nE\nNow a program accesses the pages numbered 1, 2, …, 100 in that order, and repeats the access\nnumber of page faults as the optimal page replacement policy for this program?",
+      "imageUrl": "/data/images/CS-2014-S2/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Least-recently-used",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "First-in-first-out",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q44",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "For a C program accessingG X[i][j][k], the following intermediate code is generated by a\n(\n```text\nt0 = i ∗ 1024\n```\ncompiler. Assume that the size of an integer is 32 bits and the size of a character is 8 bits.\n```text\nt1 = j ∗ 322\n        0\nt2 = k ∗ 4\n  S\nt3 = t1 + t0\nt4 = t3 + t2\nt5 = X[t4]\n```\nC\nWhich one of the following statements about the source code for the C program is CORRECT?",
+      "imageUrl": "/data/images/CS-2014-S2/q44.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "```text\nX is declared as “int X[32][32][8]”.\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "```text\nX is declared as “int X[4][1024][32]”.\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "```text\nX is declared as “char X[4][32][8]”.\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "```text\nX is declared as “char X[32][16][2]”.\n```",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q45",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let  < ? > be the encoding of a Turing machine as a string over ? = {0, 1}. Let\n? = { < ? >  |  ? ?? ? ?????? ???ℎ??? ?ℎ?? ??????? ? ?????? ?? ?????ℎ 2014 }. Then, ? is",
+      "imageUrl": "/data/images/CS-2014-S2/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "decidable and recursively enumerable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "undecidable but recursively enumerable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "undecidable and not recursively enumerable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "decidable but not recursively enumerable",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q46",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let ?? = {? ∈ {0,1}∗ | ?  has at least as many occurrences of (110)’s as (011)’s}.  Let\n0\nfollowing is TRUE?\n(?)  ?? is regular but not ?? 2\nE",
+      "imageUrl": "/data/images/CS-2014-S2/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?? is regular but not ??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both ?? and  ?? are regular",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither ?? nor  ?? are regular",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q47",
+      "number": 37,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "common subsequences betwGeen ? and ?. Then ? +  10? = ___.\nConsider two strings ? = ”?????” and ? = ”???????”. Let ? be the length of the longest common\nsubsequence (not necessarily contiguous) between ? and ? and let ? be the number of such longest",
+      "imageUrl": "/data/images/CS-2014-S2/q47.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "34 to 34",
+        "nat": [
+          {
+            "min": 34.0,
+            "max": 34.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q48",
+      "number": 38,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Suppose 0P, Q, R, S, T are sorted sequences having lengths 20, 24, 30, 35, 50 respectively.  They are\ncoSmparisons that will be needed in the worst case by the optimal algorithm for doing this is ____.\nto be merged into a single sequence by merging together two sequences at a time.  The number of\nC",
+      "imageUrl": "/data/images/CS-2014-S2/q48.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "358 to 358",
+        "nat": [
+          {
+            "min": 358.0,
+            "max": 358.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q49",
+      "number": 39,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the expression tree shown.  Each leaf represents a numerical value, which can either be 0\nor 1.  Over all possible choices of the values at the leaves, the maximum possible value of the\nexpression represented by the tree is ___.\n+\n− +\n)\n+ − − 4+\n1\n0/1  0/1 0/1 0 /1 0/1 00/1 0/1 0/1\n2\nE",
+      "imageUrl": "/data/images/CS-2014-S2/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6 to 6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q50",
+      "number": 40,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "```text\ndouble f(double x){G\n```\nConsider the following function\n```text\n    else return f((x/2 + 1.5/x);\n    if( abs(x*x – 3) < 0.01) return x;\n}\n```\nGive a value q 2(to 2 decimals) such that f(q) will return q:_____.",
+      "imageUrl": "/data/images/CS-2014-S2/q50.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.72 to 1.74",
+        "nat": [
+          {
+            "min": 1.72,
+            "max": 1.74
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q51",
+      "number": 41,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Suppose a stack implementation supports an instruction REVERSE, which reverses the order of\nstatements is TRUE with respect to this modified stack?",
+      "imageUrl": "/data/images/CS-2014-S2/q51.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "A queue cannot be implemented using this stack.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A queue can be implemented where ENQUEUE takes a single instruction and DEQUEUE takes\na sequence of two instructions.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A queue can be implemented where ENQUEUE takes a sequence of three instructions and\nDEQUEUE takes a single instruction.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction\neach.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q52",
+      "number": 42,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the C function given below.\n```c\nint f(int j)\n{\n    static int i = 50;\n    int k;\n    if (i == j)\n        {\n            printf(“something”);\n            k = f(i);\n        } )\n            return 0;\n                                                                                    4\n    else return 0;\n                                                                            1\n}\n                                                                      0\n```\nWhich one of the following is TRUE?",
+      "imageUrl": "/data/images/CS-2014-S2/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The function returns 0 for all values of j.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The function prints the string something for all value2s of  j.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The function returns 0 when j = 50.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q53",
+      "number": 43,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In designing a computer’s cache system, the cache block (or cache line) size is an important",
+      "imageUrl": "/data/images/CS-2014-S2/q53.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "A smaller block size implies better spatial locality\n(",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A smaller block size impGlies a smaller cache tag and hence lower cache tag overhead",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A smaller block size implies a larger cache tag and hence lower cache hit time",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A smaller block s ize incurs a lower cache miss penalty",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q54",
+      "number": 44,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If the associativity of a processor cache is doubled while keeping the capacity and block size",
+      "imageUrl": "/data/images/CS-2014-S2/q54.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Width of tag comparator",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Width of set index decoder",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Width of way selection multiplexor",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Width of processor to main memory data bus",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q55",
+      "number": 45,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The value of a float type variable is represented using the single-precision 32-bit floating point\nformat of IEEE-754 standard that uses 1 bit for sign, 8 bits for biased exponent and 23 bits for\nmantissa. A float type variable X is assigned the decimal value of −14.25. The representation of X\nin hexadecimal notation is",
+      "imageUrl": "/data/images/CS-2014-S2/q55.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "C1640000H",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "416C0000H",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "41640000H",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "C16C0000H",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "ML Concepts, Evaluation & Generalization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q56",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In the Newton-Raphson method, an initial guess of ?? = 2 is made and the sequence ??, ??, ?? …\nis obtained for the function\n0.75?? – 2?? – 2? + 4 = 0\nConsider the statements\n(I) ?? = 0.\n(II) The method converges to a solution in a finite number of iterations.\nWhich of the following is TRUE?",
+      "imageUrl": "/data/images/CS-2014-S2/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only I",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only II",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both I and II",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither I nor II",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q57",
+      "number": 47,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The product of the non-zero eigenvalues of the matrix\n?0 1 1 1 0? 0\n1 0 0 0 1\n?0 1 1 1 0?2\n? ?\n?0 1 1 1 0?\nis ______.\n?1 0 0 0 1?",
+      "imageUrl": "/data/images/CS-2014-S2/q57.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6 to 6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q58",
+      "number": 48,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT",
+      "imageUrl": "/data/images/CS-2014-S2/q58.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.259 to 0.261",
+        "nat": [
+          {
+            "min": 0.259,
+            "max": 0.261
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q59",
+      "number": 49,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "divisible by 2, 3 or 5 is ______ .\n___________",
+      "imageUrl": "/data/images/CS-2014-S2/q59.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8 to 8",
+        "nat": [
+          {
+            "min": 8.0,
+            "max": 8.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q60",
+      "number": 50,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following relation on subsets of the set ? of integers between 1 and 2014.  For two\n0\ndistinct subsets ? and ? of ? we say ? < ?  if the minimum element in the symmetric difference of\nthe two sets is in ?.\nS\nConsider the following two statements:\nC\n?1: There is a subset of  ? that is larger than every other subset.\n?2: There is a subset of  ? that is smaller than every other subset.\nWhich one of the following is CORRECT?",
+      "imageUrl": "/data/images/CS-2014-S2/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both ?1 and ?2 are true",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?1 is true and ?2 is false",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?2 is true and ?1 is false",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither  ?1 nor ?2 is true",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q61",
+      "number": 51,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A cycle on ? vertices is isomorphic to its complement. The value of ? is _____.",
+      "imageUrl": "/data/images/CS-2014-S2/q61.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5 to 5",
+        "nat": [
+          {
+            "min": 5.0,
+            "max": 5.0
+          }
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.66,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q62",
+      "number": 52,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The number of distinct minimum spanning trees for the weighted graph below is _____\n)\n4\n1\n0\n2",
+      "imageUrl": "/data/images/CS-2014-S2/q62.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6 to 6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q63",
+      "number": 53,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Which one of the following Boolean expressions is NOT a tautology?\nG",
+      "imageUrl": "/data/images/CS-2014-S2/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "((? ⟶ ?) ∧ (? ⟶ ?)) ⟶ (? ⟶ ?)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(? ⟷ ?) ⟶ (∽ ? ⟶ (? ∧ ?))\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(? ∧ ? ∧ ?) ⟶ (?(∨ ?)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "? ⟶ (? ⟶ ?)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S2-Q64",
+      "number": 54,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "SQL allows duplicate tuples in relations, and correspondingly defines the multiplicity of tuples in\nquery shown below:\n```text\nselect * from R where a in (select S.a from S)\n```",
+      "imageUrl": "/data/images/CS-2014-S2/q64.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "```text\nselect R.* from R, S where R.a=S.a\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "```text\nselect distinct R.* from R,S where R.a=S.a\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "```text\nselect R.* from R,(select distinct a from S) as S1 where\n        R.a=S1.a\n```",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "```text\nselect R.* from R,S where R.a=S.a and is unique R\n```",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S2-Q65",
+      "number": 55,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a main memory system that consists of 8 memory modules attached to the system bus,\nwhich is one word wide. When a write request is made, the bus is occupied for 100 nanoseconds\n(ns) by the data, address, and control signals. During the same 100 ns, and for 500 ns thereafter, the\naddressed memory module executes one cycle accepting and storing the data. The (internal)\noperation of different memory modules may overlap in time, but only one request can be on the bus\nat any time. The maximum number of stores (of one word each) that can be initiated in 1\n)\nmillisecond is ____________\n4\n1\n0\nEND OF THE QUESTION P2APER\nE\nT\nA\nG\n(\n2\n0\nS\nC",
+      "imageUrl": "/data/images/CS-2014-S2/q65.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10000 to 10000",
+        "nat": [
+          {
+            "min": 10000.0,
+            "max": 10000.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    }
+  ]
+}

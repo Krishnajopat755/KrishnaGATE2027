@@ -1,0 +1,2662 @@
+{
+  "id": "EC-2024",
+  "paper": "EC",
+  "paperName": "Electronics & Communication Engineering",
+  "year": 2024,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "EC"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "EC-2024-Q09",
+      "EC-2024-Q22",
+      "EC-2024-Q27",
+      "EC-2024-Q29",
+      "EC-2024-Q30",
+      "EC-2024-Q31",
+      "EC-2024-Q32",
+      "EC-2024-Q33",
+      "EC-2024-Q35",
+      "EC-2024-Q57",
+      "EC-2024-Q58",
+      "EC-2024-Q59",
+      "EC-2024-Q60",
+      "EC-2024-Q61",
+      "EC-2024-Q62",
+      "EC-2024-Q64",
+      "EC-2024-Q65"
+    ],
+    "notes": [
+      "Digital unkeyed pipeline extracted 65 questions."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EC-2024-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[charm → enamor → bewitch] is analogous to [bored → _______ → weary].\nWhich one of the given options is appropriate to fill the blank?",
+      "imageUrl": "/data/images/EC-2024/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "jaded",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "baffled",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "dead",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "worsted",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "P, Q, R, S, and T have launched a new startup. Two of them are siblings. The office\nof the startup has just three rooms. All of them agree that the siblings should not\nshare the same room.\nIf S and Q are single children, and the room allocations shown below are acceptable\nto all,\nP R T S Q  P Q R T S\nthen, which one of the given options is the siblings?",
+      "imageUrl": "/data/images/EC-2024/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P and T",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P and S",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "T and Q",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "T and R",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Five years ago, the ratio of Aman’s age to his father’s age was 1:4, and five years\nfrom now, the ratio will be 2:5. What was his father’s age when Aman was born?",
+      "imageUrl": "/data/images/EC-2024/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "28 years",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "30 years",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "35 years",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "32 years",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For a real number x > 1,\n1 1 1\n+ + = 1\nlog2 x log3 x log4 x\nThe value of  x  is",
+      "imageUrl": "/data/images/EC-2024/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "36",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The greatest prime factor of (3199 − 3196) is",
+      "imageUrl": "/data/images/EC-2024/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "13",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "17",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "11",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Sequence the following sentences (P, Q, R, S) in a coherent passage:\nP: Shifu’s student exclaimed, “Why do you run since the bull is an illusion?”\nQ: Shifu said, “Surely my running away from the bull is also an illusion.”\nR: Shifu once proclaimed that all life is illusion.\nS: One day, when a bull gave him chase, Shifu began running for his life.",
+      "imageUrl": "/data/images/EC-2024/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "SPRQ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SRPQ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "RSPQ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "RPQS",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Four identical cylindrical chalk-sticks, each of radius r = 0.5 cm and length\nl = 10 cm, are bound tightly together using a duct tape as shown in the following\nfigure.\nThe width of the duct tape is equal to the length of the chalk-stick. The area (in cm2)\nof the duct tape required to wrap the bundle of chalk-sticks once, is",
+      "imageUrl": "/data/images/EC-2024/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "20 (4 + 𝜋)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "20 (8 + 𝜋)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10 (8 + 𝜋)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10 (4 + 𝜋)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The bar chart shows the data for the percentage of population falling into different\ncategories based on Body Mass Index (BMI) in 2003 and 2023.\n2023 2003\nObese\nOverweight\nNormal\nUnderweight\n0% 5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55%\nPercentage of population\nBased on the data provided, which one of the following options is INCORRECT?",
+      "imageUrl": "/data/images/EC-2024/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The ratio of the percentage of population falling into overweight category to the\npercentage of population falling into normal category has increased in 20 years.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The ratio of the percentage of population falling into underweight category to the\npercentage of population falling into normal category has decreased in 20 years.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The ratio of the percentage of population falling into obese category to the\npercentage of population falling into normal category has decreased in 20 years.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The percentage of population falling into normal category has decreased in 20 years.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Examples of mirror and water reflections are shown in the figures below:\nAn object appears as the following image after first reflecting in a mirror and then\nreflecting on water.\nThe original object is",
+      "imageUrl": "/data/images/EC-2024/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Two identical sheets A and B, of dimensions 24 cm ×  16 cm, can be folded into\nhalf using two distinct operations, FO1 or FO2.\nIn FO1, the axis of folding remains parallel to the initial long edge, and in FO2, the\naxis of folding remains parallel to the initial short edge.\nIf sheet A is folded twice using FO1, and sheet B is folded twice using FO2, the\nratio of the perimeters of the final shapes of A and B is",
+      "imageUrl": "/data/images/EC-2024/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "14:11",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "11:14",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "18:11",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "11:18",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q11",
+      "number": 11,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The general form of the complementary function of a differential equation is given\nby y(t) = (At + B)e−2t , where Aand B are real constants determined by the initial\ncondition. The corresponding differential equation is _____.",
+      "imageUrl": "/data/images/EC-2024/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "d2y dy\n+ 4 + 4y = f (t)\ndt2 dt",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "d2y\n+ 4y = f (t)\ndt2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "d2y dy\n+ 3 + 2y = f (t)\ndt2 dt",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "d2y dy\n+ 5 + 6y = f (t)\ndt2 dt",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q12",
+      "number": 12,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the context of Bode magnitude plots, 40 dB/decade is the same as _______.",
+      "imageUrl": "/data/images/EC-2024/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "12 dB/octave",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6 dB/octave",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "20 dB/octave",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10 dB/octave",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q13",
+      "number": 13,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "6\nIn the feedback control system shown in the figure below G(s) = .\ns(s +1)(s + 2)\nR (s) + E(s) Y(s)\n+ G(s)\n-\nR(s),Y(s), and E(s) are the Laplace transforms of r(t), y(t), and e(t) , respectively.\nIf the input r(t)is a unit step function, then __________.",
+      "imageUrl": "/data/images/EC-2024/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "lim e(t) = 0\nt→",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\nlim e(t) =\nt→ 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1\nlim e(t) =\nt→ 4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "lim e(t)does not exist, e(t)is oscillatory\nt→",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q14",
+      "number": 14,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A digital communication system transmits through a noiseless bandlimited channel\n[−W W]. The received signal z(t)  at the output of the receiving filter is given by\nz(t) =b[n]x(t −nT) where b[n] are the symbols and x(t)is the overall system\nn\nresponse to a single symbol. The received signal is sampled at t = mT. The Fourier\ntransform of x(t) is X( f ) . The Nyquist condition that X( f ) must satisfy for zero\nintersymbol interference at the receiver is ______.",
+      "imageUrl": "/data/images/EC-2024/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "  m \n X  f +  =T\nm = −  T ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "  m  1\n X  f +  =\nm = −  T  T",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "\n X ( f +mT) =T\nm = −",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": " 1\n X ( f +mT) =\nT\nm= −",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q15",
+      "number": 15,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a lossless transmission line terminated with a short circuit as shown in the\nfigure below. As one moves towards the generator from the load, the normalized\nimpedances z , z , z , and z  (indicated in the figure) are  _______.\ninA inB inC inD\nλ/8 λ/8 λ/8 λ/8\nz z z z\ninD inC inB inA\n-l 0 z",
+      "imageUrl": "/data/images/EC-2024/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "z = +1j Ω , z  =  ∞ , z  = −1j Ω , z  = 0\ninA inB inC inD",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "z  = ∞ , z = +0.4j Ω , z = 0 , z  = +0.4j Ω\ninA inB inC inD",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "z = −1j Ω , z  = 0, z = +1j Ω , z = ∞\ninA inB inC inD",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "z = +0.4j Ω , z = ∞, z  = −0.4j Ω , z = 0\ninA inB inC inD",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q16",
+      "number": 16,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let iˆ and ˆj  be the unit vectors along x and y axes, respectively and let A be a\npositive constant. Which one of the following statements is true for the vector fields\nF = A(iˆy + ˆjx) and F = A(iˆy − ˆjx)?\n1 2",
+      "imageUrl": "/data/images/EC-2024/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both F  and F  are electrostatic fields.\n1 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only F  is an electrostatic field.\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only F is an electrostatic field.\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither F  nor F  is an electrostatic field.\n1 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q17",
+      "number": 17,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the circuit below, assume that the long channel NMOS transistor is biased in\nsaturation. The small signal trans-conductance of the transistor is g . Neglect body\nm\neffect, channel length modulation and intrinsic device capacitances. The small\nsignal input impedance Z ( j)  is _______.\nin\nC1\nZ ( j)\nin\nCL",
+      "imageUrl": "/data/images/EC-2024/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "−g 1 1\nm + +\nC C 2 jC jC\n1 L 1 L",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "g 1 1\nm + +\nC C 2 jC jC\n1 L 1 L",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1 1\n+\njC jC\n1 L",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "−g 1\nm +\nC C 2 jC + jC\n1 L 1 L",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q18",
+      "number": 18,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For the closed loop amplifier circuit shown below, the magnitude of open loop low\nfrequency small signal voltage gain is 40. All the transistors are biased in saturation.\nThe current source ISS is ideal. Neglect body effect, channel length modulation and\nintrinsic device capacitances. The closed loop low frequency small signal voltage\ngain vout (rounded off to three decimal places)  is  ____.\nvin\nV\nDD\nv\nout\nv\nin\nISS",
+      "imageUrl": "/data/images/EC-2024/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.976",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.000",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.025",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.488",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q19",
+      "number": 19,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For the Boolean function\nF(A, B, C, D) = ∑m(0,2,5,7,8,10,12,13,14,15),\nthe essential prime implicants are __________.",
+      "imageUrl": "/data/images/EC-2024/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "BD, B̅D̅",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "BD, AB",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "AB, B̅D̅",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "BD, B̅D̅, AB",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q20",
+      "number": 20,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "N\nA white Gaussian noise w(t)  with zero mean and power spectral density 0 ,\n2\nwhen applied to a first-order RC low pass filter produces an output n(t). At a\nparticular time t = tk, the variance of the random variable n(tk) is ________.",
+      "imageUrl": "/data/images/EC-2024/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "N\n0\n4RC",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "N\n0\n2RC",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "N\n0\nRC",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2N\n0\nRC",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q21",
+      "number": 21,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A causal and stable LTI system with impulse response ℎ(t) produces an output y(t)\nfor an input signal x(t). A signal x(0.5t) is applied to another causal and stable\nLTI system with impulse response ℎ(0.5t). The resulting output is _____.",
+      "imageUrl": "/data/images/EC-2024/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2y(0.5t)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4y(0.5t)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.25y(2t)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.25y(0.25t)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q22",
+      "number": 22,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For non-degenerately doped n-type silicon, which one of the following plots\nrepresents the temperature (T) dependence of free electron concentration (n)?",
+      "imageUrl": "/data/images/EC-2024/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q23",
+      "number": 23,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the circuit shown, the n: 1 step-down transformer and the diodes are ideal.\nThe diodes have no voltage drop in forward biased condition. If the input voltage\n(in Volts) is Vs(t) = 10sin𝜔t and the average value of load voltage VL(t) (in Volts)\nis 2.5/𝜋 , the value of n is ______.",
+      "imageUrl": "/data/images/EC-2024/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "12",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q24",
+      "number": 24,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For a causal discrete-time LTI system with transfer function\n2z2+3\nH(z) = 1 1\n(z + )(z − )\n3 3\nwhich of the following statements is/are true?",
+      "imageUrl": "/data/images/EC-2024/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The system is stable.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The system is a minimum phase system.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The initial value of the impulse response is 2.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The final value of the impulse response is 0.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q25",
+      "number": 25,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let (x, y,z,t) and u(x, y,z,t)  represent  density and velocity, respectively, at a\n\npoint (x, y, z) and time t. Assume is continuous. Let V be an arbitrary volume\nt\nin space enclosed by the closed surface S  and nˆ  be the outward unit normal of S\n\nWhich of the following equations is/are equivalent to +(u) = 0 ?\nt",
+      "imageUrl": "/data/images/EC-2024/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "\n dv = − unˆ ds\nt\nV S",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "\n dv =  unˆ ds\nt\nV S",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "\n dv = −(u) dv\nt\nV V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "\n dv =(u) dv\nt\nV V",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q26",
+      "number": 26,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The free electron concentration profile n(x) in a doped semiconductor at equilibrium\nis shown in the figure, where the points A, B, and C mark three different positions.\nWhich of the following statements is/are true?",
+      "imageUrl": "/data/images/EC-2024/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "For x between B and C, the electron diffusion current is directed from C to B.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "For x between B and A, the electron drift current is directed from B to A.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "For x between B and C, the electric field is directed from B to C.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "For x between B and A, the electric field is directed from A to B.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q27",
+      "number": 27,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A machine has a 32-bit architecture with 1-word long instructions. It has 24 registers\nand supports an instruction set of size 40. Each instruction has five distinct fields,\nnamely opcode, two source register identifiers, one destination register identifier,\nand an immediate value. Assuming that the immediate operand is an unsigned\ninteger, its maximum value is ________.",
+      "imageUrl": "/data/images/EC-2024/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q28",
+      "number": 28,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "An amplitude modulator has output (in Volts)\ns(t) = Acos(400t) + Bcos(360t) + Bcos(440t) .\nThe carrier power normalized to 1 resistance is 50 Watts. The ratio of the total\nsideband power to the total power is 1/9. The value of B (in Volts, rounded off to\ntwo decimal places) is  _______ .",
+      "imageUrl": "/data/images/EC-2024/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q29",
+      "number": 29,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In a number system of base r, the equation x2 − 12x + 37 = 0 has x = 8 as one\nof its solutions. The value of r is _______.",
+      "imageUrl": "/data/images/EC-2024/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q30",
+      "number": 30,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let ℝ and ℝ3 denote the set of real numbers and the three dimensional vector space\nover it, respectively. The value of 𝛼 for which the set of vectors\n{[2 −3 𝛼],    [3 −1 3],     [1 −5 7]}\ndoes not form a basis of ℝ3 is _______.",
+      "imageUrl": "/data/images/EC-2024/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q31",
+      "number": 31,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the given circuit, the current Ix (in mA) is ______.\n1000 I0\n- +\n1 k     1 k     1 k\n5 mA\nI0 Ix\n2 mA",
+      "imageUrl": "/data/images/EC-2024/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q32",
+      "number": 32,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the circuit given below, the switch S was kept open for a sufficiently long time\nand is closed at time t = 0. The time constant (in seconds) of the circuit for t > 0\nis _______.\nt = 0\n3H\nS\n2   4   4\n5 A",
+      "imageUrl": "/data/images/EC-2024/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q33",
+      "number": 33,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Suppose X and Y are independent and identically distributed random variables that\nare distributed uniformly in the interval [0,1] . The probability that X Y\nis _______ .",
+      "imageUrl": "/data/images/EC-2024/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q34",
+      "number": 34,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A source transmits symbols from an alphabet of size 16. The value of maximum\nachievable entropy (in bits) is _______ .",
+      "imageUrl": "/data/images/EC-2024/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q35",
+      "number": 35,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "As shown in the circuit, the initial voltage across the capacitor is 10 V, with the\nswitch being open. The switch is then closed at t = 0. The total energy dissipated\nin the ideal Zener diode (VZ = 5 V) after the switch is closed (in mJ, rounded off to\nthree decimal places) is __________.\nt = 0\n+\n10 kΩ −\n10 μF V(0 ) = 10 V\n−\nV = 5 V\nZ",
+      "imageUrl": "/data/images/EC-2024/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q36",
+      "number": 36,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the Earth to be a perfect sphere of radius R.Then the surface area of the\nregion, enclosed by the 60°N latitude circle, that contains the north pole in its\ninterior is _______.",
+      "imageUrl": "/data/images/EC-2024/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(2− 3)R2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "( 2 −1)R2\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2R2\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(2+ 3)R2\n8 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q37",
+      "number": 37,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a unity negative feedback control system with forward path gain\nK\nG(s) = as shown.\n(s +1)(s + 2)(s +3)\nR(s)+ Y(s)\n+ G(s)\n-\nThe impulse response of the closed-loop system decays faster than e−t  if _______.",
+      "imageUrl": "/data/images/EC-2024/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 K  5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "7  K  21",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "−4 K  −1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "−24  K  −6",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q38",
+      "number": 38,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A satellite attitude control system, as shown below, has a plant with transfer\n1 K(s +)\nfunction G(s) =  cascaded with a compensator C(s) = , where K and 𝛼\ns2 s + 4\nare positive real constants.\nR (s) + Y(s)\n+ C(s) G(s)\n-\nIn order for the closed-loop system to have poles at −1 j 3 , the value of  must\nbe _______.",
+      "imageUrl": "/data/images/EC-2024/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q39",
+      "number": 39,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "2x\n− j\nA uniform plane wave with electric field E(x) = A aˆ e 3 V/m is travelling in the\ny y\nair (relative permittivity, ò =1and relative permeability,  =1) in the\nr r\n+x direction ( A  is a positive constant, aˆ is the unit vector along the y axis). It is\ny y\nincident normally on an ideal electric conductor (conductivity, =  ) at x = 0.\nThe position of the first null of the total magnetic field in the air (measured from\nx = 0, in metres) is _______.",
+      "imageUrl": "/data/images/EC-2024/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3\n−\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3\n−\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "−6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "−3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q40",
+      "number": 40,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A 4-bit priority encoder has inputs D3, D2, D1, and D0 in descending order of\npriority. The two-bit output AB is generated as 00, 01, 10, and 11 corresponding to\ninputs D3, D2, D1, and D0, respectively. The Boolean expression of the output bit B\nis _______.",
+      "imageUrl": "/data/images/EC-2024/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "̅D̅̅ ̅D̅̅\n3 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "̅D̅̅D + ̅D̅̅ ̅D̅̅\n3 2 3 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "D ̅D̅̅ + ̅D̅̅ D\n3 2 3 1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "̅D̅̅ ̅D̅̅\n3 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q41",
+      "number": 41,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The propagation delay of the 2 × 1 MUX shown in the circuit is 10 ns.\nConsider the propagation delay of the inverter as 0 ns.\n0\n2 X 1\nMUX Y\n1\nS\nIf S is set to 1 then the output Y is _______.",
+      "imageUrl": "/data/images/EC-2024/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a square wave of frequency 100 MHz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a square wave of frequency 50 MHz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "constant at 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "constant at 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q42",
+      "number": 42,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The sequence of states (Q1Q0) of the given synchronous sequential circuit is\n_______.\nT1 Q1 T0 Q0\nQ1 Q0\nCLK",
+      "imageUrl": "/data/images/EC-2024/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "00 → 10 → 11 → 00",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "11 → 00 → 10 → 01 → 00",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "01 → 10 → 11 → 00 → 01",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "00 → 01 → 10 → 00",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q43",
+      "number": 43,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "sin(z)\nLet z be a complex variable. If f (z) =  and C  is the circle in the complex\nz2(z − 2)\nplane with z = 3then  f (z)dz  is _______.\nC",
+      "imageUrl": "/data/images/EC-2024/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2 j",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": " 1 \nj −\n 2 ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": " 1 \nj +\n 2 ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "−2 j",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q44",
+      "number": 44,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider two continuous time signals x(t) and y(t) as shown below\nx(t) y(t)\n1\n-1 0.5 0\nt t\n-2 0 2\n-1\nIf X(f) denotes the Fourier transform of x(t), then the Fourier transform of y(t)\nis _______.",
+      "imageUrl": "/data/images/EC-2024/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "−4X(4f)e−j𝜋f",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "−4X(4f)e−j4𝜋f",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1\n− X(f/4)e−j𝜋f\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\n− X(f/4)e−j4𝜋f\n4",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q45",
+      "number": 45,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A source transmits a symbol s,taken from {−4,0,4} with equal probability, over an\nadditive white Gaussian noise channel. The received noisy symbol r is given by\nr = s+w,where the noise w is zero mean with variance 4 and is independent of s.\n−t2\n1 ∞\nUsing Q(x) = ∫ e 2 dt, the optimum symbol error probability is _______.\n√2𝜋 x",
+      "imageUrl": "/data/images/EC-2024/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2\nQ(2)\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4\nQ(1)\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2\nQ(1)\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4\nQ(2)\n3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q46",
+      "number": 46,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A full scale sinusoidal signal is applied to a 10-bit ADC. The fundamental signal\ncomponent in the ADC output has a normalized power of 1 W, and the total noise\nand distortion normalized power is 10 μW. The effective number of bits (rounded\noff to the nearest integer) of the ADC is _______.",
+      "imageUrl": "/data/images/EC-2024/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "7",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q47",
+      "number": 47,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The information bit sequence {1 1 1 0 1 0 1 0 1} is to be transmitted by encoding\nwith Cyclic Redundancy Check  4 (CRC-4) code, for which the generator\npolynomial is C(x) = x4 + x + 1. The encoded sequence of bits is ________.",
+      "imageUrl": "/data/images/EC-2024/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "{1 1 1 0 1 0 1 0 1 1 1 0 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "{1 1 1 0 1 0 1 0 1 1 1 0 1}",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "{1 1 1 0 1 0 1 0 1 1 1 1 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{1 1 1 0 1 0 1 0 1 0 1 0 0}",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q48",
+      "number": 48,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A continuous time signal x(t) = 2 cos(8𝜋t + 𝜋/3) is sampled at a rate of 15 Hz.\nThe sampled signal xs(t) when passed through an LTI system with impulse\nresponse\nsin 2𝜋t\nℎ(t) = ( ) cos(38𝜋t − 𝜋/2)\n𝜋t\nproduces an output  xo(t). The expression for  xo(t) is _____.",
+      "imageUrl": "/data/images/EC-2024/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "15 sin(38𝜋t + 𝜋/3)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "15 sin(38𝜋t − 𝜋/3)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "15 cos(38𝜋t − 𝜋/6)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "15 cos(38𝜋t + 𝜋/6)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q49",
+      "number": 49,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The opamps in the circuit shown are ideal, but have saturation voltages of ±10 V.\nAssume that the initial inductor current is 0 A. The input voltage (Vi) is a triangular\nsignal with peak voltages of ±2 V and time period of 8 µs. Which one of the\nfollowing statements is true?",
+      "imageUrl": "/data/images/EC-2024/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "V01 is delayed by 2 µs relative to Vi, and V02 is a triangular waveform.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "V01 is not delayed relative to Vi, and V02 is a trapezoidal waveform.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "V01 is not delayed relative to Vi, and V02 is a triangular waveform.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "V01 is delayed by 1 µs relative to Vi, and V02 is a trapezoidal waveform.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q50",
+      "number": 50,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In the circuit below, the opamp is ideal.\nR1\n_\nC R\nR\n+\nR C\nIf the circuit is to show sustained oscillations, the respective values of R1 and the\ncorresponding frequency of oscillation are _____.",
+      "imageUrl": "/data/images/EC-2024/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "29R and 1⁄(2𝜋√6RC)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2R and 1⁄(2𝜋RC)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "29R and 1⁄(2𝜋RC)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2R and 1⁄(2𝜋√6RC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q51",
+      "number": 51,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In the circuit shown below, the transistors M  and M are biased in saturation.\n1 2\nTheir small signal transconductances are g  and g  respectively. Neglect body\nm1 m2\neffect, channel length modulation and intrinsic device capacitances.\nVDD\nIref\nVDD\nM1 RD\nRB vout\nRS\nM2\nC1\nvin\nAssuming that capacitor C  is a short circuit for AC analysis, the exact magnitude\n1\nof small signal voltage gain  |vout|  is ______.\nvin",
+      "imageUrl": "/data/images/EC-2024/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "g R\nm2 D",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": " 1 \ng R  R + \nm2 D B g\n m1 \n1\nR + + R\nB g s\nm1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": " 1 \ng R  R + + R \nm2 D B g s\n m1 \n1\nR +\nB g\nm1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": " 1 \ngm2RD  \n gm1 \n1\n+ R\ng s\nm1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q52",
+      "number": 52,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Which of the following statements is/are true for a BJT with respect to its\nDC current gain β?",
+      "imageUrl": "/data/images/EC-2024/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Under high-level injection condition in forward active mode, β will decrease with\nincrease in the magnitude of collector current.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Under low-level injection condition in forward active mode, where the current at\nthe emitter-base junction is dominated by recombination-generation process, β\nwill decrease with increase in the magnitude of collector current.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "β will be lower when the BJT is in saturation region compared to when it is in\nactive region.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A higher value of β will lead to a lower value of the collector-to-emitter\nbreakdown voltage.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q53",
+      "number": 53,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a system S  represented in state space as\ndx 0 −2 1\n=   x +  r , y =2 −5x .\ndt 1 −3 0\nWhich of the state space representations given below has/have the same transfer\nfunction as that of S ?",
+      "imageUrl": "/data/images/EC-2024/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "dx  0 1  0\n=   x +  r , y =1 2x\ndt −2 −3 1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "dx  0 1  1\n=   x +  r , y =0 2x\ndt −2 −3 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "dx −1 0  −1\n=   x+  r , y =1 1x\ndt  0 −2 3 ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "dx −1 0  1\n=   x +  r , y =1 2x\ndt  0 −2 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q54",
+      "number": 54,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let F , F , and F  be functions of (x, y,z) . Suppose that for every given pair of\n1 2 3\npoints A and B in space, the line integral (Fdx + F dy + F dz) evaluates to the\nC 1 2 3\nsame value along any path C  that starts at A and ends at B . Then which of the\nfollowing is/are true?",
+      "imageUrl": "/data/images/EC-2024/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "For every closed path , we have  (Fdx + F dy + F dz) = 0 .\n1 2 3\n",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There exists a differentiable scalar function f (x, y, z)  such that\nf f f\nF = ,F = ,F = .\n1 x 2 y 3 z",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "F F F\n1 + 2 + 3 = 0.\nx y z",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "F F F F F F\n3 = 2 , 1 = 3 , 2 = 1 .\ny z z x x y",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q55",
+      "number": 55,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "1 k\nConsider the matrix   , where k is a positive real number. Which of the\n2 1\nfollowing vectors is/are eigenvector(s) of this matrix?",
+      "imageUrl": "/data/images/EC-2024/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": " 1 \n \n− 2 / k ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": " 1 \n \n 2 / k ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": " 2k \n \n 1 ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": " 2k \n \n −1 ",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q56",
+      "number": 56,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The radian frequency value(s) for which the discrete time sinusoidal signal\nx[n] = A cos(Ωn + 𝜋/3) has a period of 40 is/are ______.",
+      "imageUrl": "/data/images/EC-2024/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.15𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.225𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.3𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.45𝜋",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2024-Q57",
+      "number": 57,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let X (t) = Acos(2f t +) be a random process, where amplitude A and phase \n0\nare independent of each other, and  are uniformly distributed in the intervals [−2,2]\nand [0,2], respectively. X(t) is fed to an 8-bit uniform mid-rise type quantizer.\n2\nGiven that the autocorrelation of X(t) is R () = cos(2f ) ,  the signal to\nX 3 0\nquantization noise ratio (in dB, rounded off to two decimal places) at the output of\nthe quantizer is __________.",
+      "imageUrl": "/data/images/EC-2024/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q58",
+      "number": 58,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A lossless transmission line with characteristic impedance Z0 = 50 Ω is terminated\nwith an unknown load. The magnitude of the reflection co-efficient is | |  = 0.6.\nAs one moves towards the generator from the load, the maximum value of the input\nimpedance magnitude looking towards the load (in Ω) is _______.",
+      "imageUrl": "/data/images/EC-2024/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q59",
+      "number": 59,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The relationship between any N-length sequence x[n] and its corresponding\nN-point discrete Fourier transform X[k] is defined as\nX[k] = ℱ{x[n]}.\nAnother sequence y[n] is formed as below\ny[n] = ℱ {ℱ {ℱ{ℱ{x[n]}}}} .\nFor the sequence x[n] = {1, 2, 1, 3}, the value of Y[0] is _______.",
+      "imageUrl": "/data/images/EC-2024/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q60",
+      "number": 60,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "For the two port network shown below, the value of the Y parameter (in Siemens)\n21\nis ______.\nI1 I2\n1 2\n+ +\n2\n4\nV1 - V2\n8V1\n+\n- -\n1' 2'",
+      "imageUrl": "/data/images/EC-2024/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q61",
+      "number": 61,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a MOS capacitor made with p-type silicon. It has an oxide thickness of\n100 nm, a fixed positive oxide charge of 10−8 C/cm2 at the oxide-silicon interface,\nand a metal work function of 4.6 eV. Assume that the relative permittivity of the\noxide is 4 and the absolute permittivity of free space is 8.85 × 10−14 F/cm.\nIf the flatband voltage is 0 V, the work function of the p-type silicon (in eV, rounded\noff to two decimal places) is ______.",
+      "imageUrl": "/data/images/EC-2024/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q62",
+      "number": 62,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In the network shown below, maximum power is to be transferred to the load RL.\n2   3\n- vx +\n- +\n2\nvx\n50 V R\nL\nThe value of  RL (in Ω) is ________ .",
+      "imageUrl": "/data/images/EC-2024/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q63",
+      "number": 63,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A non-degenerate n-type semiconductor has 5 % neutral dopant atoms.\nIts Fermi level is located at 0.25 eV below the conduction band (EC) and the donor\nenergy level (ED) has a degeneracy of 2. Assuming the thermal voltage to be 20 mV,\nthe difference between EC and ED (in eV, rounded off to two decimal places)\nis _________.",
+      "imageUrl": "/data/images/EC-2024/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q64",
+      "number": 64,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "An NMOS transistor operating in the linear region has IDS of 5 μA at VDS of 0.1 V.\nKeeping VGS constant, the VDS is increased to 1.5 V.\nGiven that 𝜇nCox W = 50 μA/V2, the transconductance at the new operating point\nL\n(in μA/V, rounded off to two decimal places) is  ______.",
+      "imageUrl": "/data/images/EC-2024/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2024-Q65",
+      "number": 65,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The photocurrent of a PN junction diode solar cell is 1 mA. The voltage\ncorresponding to its maximum power point is 0.3 V. If the thermal voltage is\n30 mV, the reverse saturation current of the diode (in nA, rounded off to two decimal\nplaces) is _____.",
+      "imageUrl": "/data/images/EC-2024/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    }
+  ]
+}

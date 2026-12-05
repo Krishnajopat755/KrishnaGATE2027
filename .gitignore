@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.pytest_cache/
+.DS_Store
+
+# Keep raw source PDFs untracked while committing parsed public/data JSON & PNGs
+CS GATE papers/
+CS GATE KEYS/
+EC GATE papers/
+EE GATE papers/
+papers/

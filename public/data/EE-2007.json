@@ -1,0 +1,3430 @@
+{
+  "id": "EE-2007",
+  "paper": "EE",
+  "paperName": "Electrical Engineering",
+  "year": 2007,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 146,
+  "questionCount": 83,
+  "sections": [
+    "EE"
+  ],
+  "verification": {
+    "questionCount": 83,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 83,
+    "lowConfidenceIds": [
+      "EE-2007-Q01",
+      "EE-2007-Q02",
+      "EE-2007-Q03",
+      "EE-2007-Q04",
+      "EE-2007-Q05",
+      "EE-2007-Q06",
+      "EE-2007-Q07",
+      "EE-2007-Q08",
+      "EE-2007-Q09",
+      "EE-2007-Q10",
+      "EE-2007-Q11",
+      "EE-2007-Q12",
+      "EE-2007-Q13",
+      "EE-2007-Q14",
+      "EE-2007-Q15",
+      "EE-2007-Q16",
+      "EE-2007-Q17",
+      "EE-2007-Q18",
+      "EE-2007-Q19",
+      "EE-2007-Q20",
+      "EE-2007-Q21",
+      "EE-2007-Q22",
+      "EE-2007-Q23",
+      "EE-2007-Q24",
+      "EE-2007-Q25",
+      "EE-2007-Q26",
+      "EE-2007-Q27",
+      "EE-2007-Q28",
+      "EE-2007-Q29",
+      "EE-2007-Q30",
+      "EE-2007-Q31",
+      "EE-2007-Q32",
+      "EE-2007-Q33",
+      "EE-2007-Q34",
+      "EE-2007-Q35",
+      "EE-2007-Q36",
+      "EE-2007-Q37",
+      "EE-2007-Q38",
+      "EE-2007-Q39",
+      "EE-2007-Q40",
+      "EE-2007-Q41",
+      "EE-2007-Q42",
+      "EE-2007-Q43",
+      "EE-2007-Q44",
+      "EE-2007-Q45",
+      "EE-2007-Q46",
+      "EE-2007-Q47",
+      "EE-2007-Q48",
+      "EE-2007-Q49",
+      "EE-2007-Q50",
+      "EE-2007-Q51",
+      "EE-2007-Q52",
+      "EE-2007-Q53",
+      "EE-2007-Q54",
+      "EE-2007-Q55",
+      "EE-2007-Q56",
+      "EE-2007-Q57",
+      "EE-2007-Q58",
+      "EE-2007-Q59",
+      "EE-2007-Q60",
+      "EE-2007-Q61",
+      "EE-2007-Q62",
+      "EE-2007-Q63",
+      "EE-2007-Q64",
+      "EE-2007-Q65",
+      "EE-2007-Q66",
+      "EE-2007-Q67",
+      "EE-2007-Q68",
+      "EE-2007-Q69",
+      "EE-2007-Q70",
+      "EE-2007-Q71",
+      "EE-2007-Q72",
+      "EE-2007-Q73",
+      "EE-2007-Q74",
+      "EE-2007-Q75",
+      "EE-2007-Q76",
+      "EE-2007-Q77",
+      "EE-2007-Q78",
+      "EE-2007-Q79",
+      "EE-2007-Q80",
+      "EE-2007-Q81",
+      "EE-2007-Q82",
+      "EE-2007-Q83"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (1-column) executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EE-2007-Q01",
+      "number": 1,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nThe common emitter forward current gain of the transistor shown is ßF = 100\n270 kQ\nThe transistor is operating in",
+      "imageUrl": "/data/images/EE-2007/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Saturation region",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Cutoff region",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Reverse active region",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Forward active region",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q02",
+      "number": 2,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\nThe three-terminal linear voltage regulator is connected to a IO Q load resistor as\nshown in the figure. If Vin is IO V, what is the power dissipated in the transistor?\nIOQ\n6.6V\nZener diode",
+      "imageUrl": "/data/images/EE-2007/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.6 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.4 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4.2 w",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5.4 W\nEE 2/32\nS/121 Food/06-EE-1B",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q03",
+      "number": 3,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.3\nConsider the transformer connections in a part of a power system shown in the figure.\nThe nature of transformer connections and phase shifts are indicated for all but one\ntransformer.\nWhich of the following connections, and the corresponding phase shift 0, should be\nused for the transformer between A and B?\nAv\n-300\n15 kV\n0\n300\n00\n400 kV\n220 kV\nAutotransformer",
+      "imageUrl": "/data/images/EE-2007/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Star — Star (0 = 00)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Star - Delta (0 = -300 )",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Delta - Star (0 = 300 )",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Star - Zigzag (0 = 300)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q04",
+      "number": 4,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4\nThe incremental cost curves in Rs/ MWhr for two generators supplying a common\nload of 700 MW are shown in the figures. The maximum and minimum generation\nlimits are also indicated. The optimum generation schedule is:\nIncremental Cost Rs/MWhr\nIncremental Cost Rs/MWhr\n800\n600\n650\n450\n200 MW\n450 MW\n150 MW\n400 MW\nGENERATOR A\nGENERATOR B",
+      "imageUrl": "/data/images/EE-2007/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Generator A: 400 MW, Generator B:\n300 MW",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Generator A: 350 M W, Generator B:\n350 MW",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Generator A: 450 M W, Generator B:\n250 MW",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Generator A: 425 M W, Generator B:\n275 MW",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q05",
+      "number": 5,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nTwo regional systems, each having several synchronous generators and loads are\ninterconnected by an ac line and a HVDC link as shown in the figure. Which of the\nfollowing statements is true in the steady state:\nHVDC link\nRegion I\nRegion 2\nAC line\npac",
+      "imageUrl": "/data/images/EE-2007/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both regions need not have the same frequency",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The total power flow between the regions (Pac + Pdc) can be changed by\ncontrolling the HVDC converters alone",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The power sharing between the ac line and the HVDC link can be changed by\ncontrolling the HVDC converters alone.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The direction of power flow in the HVDC link (Pdc) cannot be reversed.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q06",
+      "number": 6,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.6\nConsider a bundled conductor of an overhead line, consisting of\nthree identical sub-conductors placed at the corners of an\nequilateral triangle as shown in the figure. If we neglect the\nx\ncharges on the other phase conductors and ground, and assume\nthat spacing between sub-conductors is much larger than their\nz•\nradius, the maximum electric field intensity is experienced at\nO\nO",
+      "imageUrl": "/data/images/EE-2007/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Point X",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Point Y",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Pcint Z",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Point W\nEE 4/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q07",
+      "number": 7,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The circuit shown in the figure is\nR\nv\n2\nLOAD",
+      "imageUrl": "/data/images/EE-2007/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a voltage source with voltage\nRI//R,",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a voltage source with voltage",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a current source with current",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a current source with current\n2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q08",
+      "number": 8,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.8\nThe system shown in the figure is\nu,\nu2",
+      "imageUrl": "/data/images/EE-2007/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "stable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "unstable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "conditionally stable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "stable for input 111, but unstable for input",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q09",
+      "number": 9,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.9\nLet a signal q +4) be applied to a stable linear time-invariant system. Let the\ncorresponding steady state output be represented as +4,) . Then which of the\nfollowing statements is true?",
+      "imageUrl": "/data/images/EE-2007/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "F is not necessarily a \"sine\" or \"cosine\" function but must be periodic with\n01 = 02 .",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "F must be a \"sine\" or \"cosine\" function with a, = a",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "F must be a \"sine\" function with = 02 and = 42",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "F must be a \"sine\" or \"cosine\" function withe = o\n2\nEE 5/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q10",
+      "number": 10,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.10\nThe frequency spectrum ofa signal is shown in the\nfigure. If this signal is ideally sampled at intervals\nof I ms, then the frequency spectrum of the\nsampled signal will be\nI kHz\nI ['(jo)l",
+      "imageUrl": "/data/images/EE-2007/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q11",
+      "number": 11,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.II\nDivergence of the vector field\nV(.vo,-)\n- = - (x cos + (y cos xy)j + (sin is",
+      "imageUrl": "/data/images/EE-2007/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2: cos :\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "sin xy + 2: cos",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x sin ry - cos z",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "none of these",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q12",
+      "number": 12,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.12\nxn] is an n-tuple nonzero vector. The nxn matrix V=xx",
+      "imageUrl": "/data/images/EE-2007/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "has rank zero",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "has rank I",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "is orthogonal",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "has rank n",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q13",
+      "number": 13,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.13\nA single-phase fully controlled thyristor bridge ac-dc converter is operating at a firing\nangle of 250 and an overlap angle of 100 with constant dc output current of 20 A. The\nfundamental power factor (displacement factor) at input ac mains is",
+      "imageUrl": "/data/images/EE-2007/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.78",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.827",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.866",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.9\nEE 6/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q14",
+      "number": 14,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 14\nA three-phase, fully-controlled thyristor bridge converter is used as line commutated\ninverter to feed 50 kW power at 420 V dc to a three-phase, 415 V (line), 50 Hz ac\nmains. Consider dc link current to be constant. The rms current of the thyristor is",
+      "imageUrl": "/data/images/EE-2007/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 19.05 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "79.37 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "68.73 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "39.68 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q15",
+      "number": 15,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 15\nIn a transformer, zero voltage regulation at full load is",
+      "imageUrl": "/data/images/EE-2007/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "not possible",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "possibie at unity power factor load",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "possible at leading power factor load",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "possible at lagging power factor load",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q16",
+      "number": 16,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 16\nThe dc motor, which can provide zero speed regulation at full load without any\ncontroller, is",
+      "imageUrl": "/data/images/EE-2007/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "series",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "shunt",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "cumulative compound",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "differential compound",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q17",
+      "number": 17,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.17\nThe probes of a non-\nisolated, two-channel\noscilloscope\nare\nclipped to points A. B\nB\nand C in the circuit of\nthe adjacent figure. Vtn\nGND12\nis a square wave of a\nsuitable low frequency.\nThe display on Chl and\nCh2 are as shown on\nc\nthe right. Then the\n\"Signal\" and \"Ground\"\nprobes Sl, GI and S2,\nGz of Chi and Ch2 respectively are connected to points:",
+      "imageUrl": "/data/images/EE-2007/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q18",
+      "number": 18,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.18\nA single phase full-wave half-controlled bridge converter feeds an inductive load.\nThe two SCRs in the converter are connected to a common DC bus. The converter\nhas to have a freewheeling diode",
+      "imageUrl": "/data/images/EE-2007/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "because the converter inherently does not provide for free-wheeling",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "because the converter does not provide for free-wheeling for high values of\ntriggering angles",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "or else the free-wheeling action of the converter will cause shorting of the AC\nsupply",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "or else if a gate pulse to one of the SCRs is missed, it will subsequently cause a\nhigh load current in the other SCR\nEE 7/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q19",
+      "number": 19,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.19\nThe electromagnetic torque Te of a drive, and its connected load torque TL are as\nshown below. Out of the operating points A, B, C and D, the stable ones are\n»eed\nSpeed\nSpeed\nSpeed",
+      "imageUrl": "/data/images/EE-2007/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q20",
+      "number": 20,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.20\n\"Six MOSFETs connected in a bridge configuration (having no other power device)\nMUST be operated as a Voltage Source Inverter (VSI)\". This statement is",
+      "imageUrl": "/data/images/EE-2007/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "True, because being majority carier devices, MOSFETs are voltage driven",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "True, because MOSFETs have inherently anti-parallel diodes",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "False, because it can be operated both as Current Source Inverter (CSI) or a VSI",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "False, because MOSFETs can be operated as excellent constant current sources in\nthe saturation region\nQ. 21 to Q. 75 carry two marks each.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q21",
+      "number": 21,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "0.21\nThe input signal v tn shown in the figure is\na I kHz square wave voltage that\nalternates between +7 V and -7V with a\n50% duty cycle. Both transistors have the\nsame current gain, which is large. The\ncircuit delivers power to the load resistor\nRL. What is the efficiency of this circuit\nfor the given input? Choose the closest\nanswer.\nm = IOQ\n-IOV",
+      "imageUrl": "/data/images/EE-2007/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "55%\nEE 8/32",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q22",
+      "number": 22,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.22\nA, B, C and D are input bits, and Yis the output bit in the XOR gate circuit of the\nfigure below. Which of the following statements about the sum S of A, B, C, D and Y\nis correct?\nXOR\nXOR\nc\nXOR\nD",
+      "imageUrl": "/data/images/EE-2007/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "S is always either zero or odd",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S is always either zero or even",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S = I only if the sum of A, B, C and D is even",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S = I only if the sum of A, B, C and D is odd",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q23",
+      "number": 23,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.23\ndx\nThe differential equation —\nis discretised using Euler's numerical integration\ndt\nmethod with a time step AT > 0. What is the maximum permissible value of AT to\nensure stability of the solution of the corresponding discrete time equation?",
+      "imageUrl": "/data/images/EE-2007/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q24",
+      "number": 24,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.24\nThe switch S in the circuit of the figure is initially closed. It is opened at time t = 0.\nYou may neglect the Zener diode forward voltage drops. What is the behaviour of\nVOUT for t > 0?\n+ IOV\nVotJT\nsov\nIO kQ\ns\n0.01\n-IOV\n5.ov\nIOO kQ\n-IOV",
+      "imageUrl": "/data/images/EE-2007/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes a transition from -5 V to +5 V at t—\n- 12.98",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "It makes a transition from -5 V to +5 V at t\n= 2.57",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "It makes a transition from +5 V to -5 V at t—\n- 12.98",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "It makes a transition from +5 V to -5 V at t —\n- 2.57\nEE 9/32\nS/121 F00d/06-EE-2A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q25",
+      "number": 25,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.25\nA solid sphere made of insulating material has a radius R and has a total charge Q\ndistributed uniformly in its volume. What is the magnitude of the electric field\nintensity, E, at a distance r (0<r<R) inside the sphere?",
+      "imageUrl": "/data/images/EE-2007/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4meo RJ\n47tEo RJ\n2\n4;rso r\n4TEo r\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q26",
+      "number": 26,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.26\nThe figure below shows a three phase self-commutated voltage source converter\nconnected to a power system. The converter's dc bus capacitor is marked as C in the\nfigure. The circuit is initially operating in steady state with 0 and the capacitor dc\nvoltage is equal to Vdco. You may neglect all losses and harmonics. What action\nshould be taken to increase the capacitor dc voltage slowly to a new steady state\nvalue?\nThree phase\nc\nvoltage source\nconverter",
+      "imageUrl": "/data/images/EE-2007/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Make 5 positive and maintain it at a positive value",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Make öpositive and return it to its original value",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Make önegative and maintain it at a negative value",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Make D negative and return it to its original value",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q27",
+      "number": 27,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.27\nThe total reactance and total susceptance ofa lossless overhead EHV line, operating\nat 50 Hz, are given by 0.045 pu and I .2 pu respectively. Ifthe velocity of wave\npropagation is 3 x 105 km/s, then the approximate length of the line is",
+      "imageUrl": "/data/images/EE-2007/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "122 km",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "172 km",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "222 km",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "272 km\nEE 10/32\nS/121 F00d/06-EE-2B",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q28",
+      "number": 28,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\nConsider the protection system shown in the figure below. The circuit breakers,\nnumbered from I to 7 are of identical type. A single line to ground fault with zero\nfault impedance occurs at the midpoint of the line (at point F), but circuit breaker 4\nfails to operate (\"stuck breaker\"). If the relays are coordinated correctly, a valid\nsequence of circuit breaker operations is\nTransmission\n3\nLine\nBus C\n6\nStuck breaker\n4\nBus A\nTransmission\n5\nLine\n7\nBus B",
+      "imageUrl": "/data/images/EE-2007/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "Load Flow, Fault Analysis & Stability",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q29",
+      "number": 29,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.29\nA three phase balanced star connected voltage source with frequency (D rad/s is\nconnected to a star connected balanced load which is purely inductive. The\ninstantaneous line currents and phase to neutral voltages are denoted by (iu, 1b ic) and\n(Van. Vbn, vcn) respectively, and their rms values are denoted by V and I.\nvcn]-\n0\n. then the magnitude of R is",
+      "imageUrl": "/data/images/EE-2007/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3Vl",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.7Vl\nEE 11/32",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q30",
+      "number": 30,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.30\nConsider a synchronous generator connected to an infinite bus by two identical\nparallel transmission lines. The transient reactance x' of the generator is 0.1 pu and\nthe mechanical power input to it is constant at 1.0 pu. Due to some previous\ndisturbance, the rotor angle (b) is undergoing an undamped oscillation, with the\nmaximum value of At) equal to 1300. One of the parallel lines trips due to relay\nmaloperation at an instant when (Xt) = 1300 as shown in the figure. The maximum\nvalue of the per unit line reactance, x, such that the system does not lose synchronism\nsubsequent to this tripping is\nOne line trips\n1.01.9\nx\n1300 -\nx' = 0.1 pu\nI.olé\nx\nt",
+      "imageUrl": "/data/images/EE-2007/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.87",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.74",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.67",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.54",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q31",
+      "number": 31,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.31\nSuppose we define a sequence transformation between \"a-b-c\" and \"p-n-o\" variables\nas follows:\nwhere a\nand k is a constant.\n0.5 0\np\na\nNow, if it is given that:\nthen,\n1.0\n0.5 0.75\n1.0\n0.5\n0.5\n0.75\n1.0 0.5\n0.5\n1.0\n0.5\n0.5\n0.75 1.0\n0.5\n0.5\n1.0\n1.0 0.75\n0.5",
+      "imageUrl": "/data/images/EE-2007/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "z=3k2 0.5\n1.0\n0.75\n3\n0.75 0.5\n1.0\nEE 12/32",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q32",
+      "number": 32,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.32\nConsider the two power systems shown in figure A below. which are initially not\ninterconnected, and are operating in steady state at the same frequency. Separate\nloadflow solutions are computed individually for the two systems, corresponding to\nthis scenario. The bus voltage phasors so obtained are indicated on figure A.\nThese two isolated systems are now interconnected by a short transmission line as\nshown in figure B, and it is found that Pl = QI = Q2 =\n1 01=5\"\n1 02L'\nI .02L'\n021.10'\n1 02115\"\nFigure A\nQI\nAv\nFigure B\nThe bus voltage phase angular difference between generator bus X and generator bus\nY after the interconnection is",
+      "imageUrl": "/data/images/EE-2007/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "100",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "250",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "-300",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "300",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q33",
+      "number": 33,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\nThe octal equivalent of the HEX number AB.CD is",
+      "imageUrl": "/data/images/EE-2007/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "253.314",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "253.632",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "526.314",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "526.632\n(0.34\n```text\nIf x = Re GOO), and y = 1m G(jo) then for (D —Y 0+ , the Nyquist plot for\n```\nbecomes asymptotic to the line\nx=y/vfi\nEE 13/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q34",
+      "number": 35,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.35\nThe system 900\nis to be compensated such that its gain-crossover\ns(s + +9)\nfrequency becomes same as its uncompensated phase-crossover frequency and\nprovides a 450 phase margin. To achieve this, one may use",
+      "imageUrl": "/data/images/EE-2007/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a lag compensator that provides an attenuation of 20 dB and a phase lag of 450 at\nthe frequency of 3 v'fi rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a lead compensator that provides an amplification of 20 dB and a phase lead of\n450 at the frequency of 3 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a lag-lead compensator that provides an amplification of 20 dB and a phase lag\nof 450 at the frequency of rad/s.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a lag-lead compensator that provides an attenuation of 20 dB and phase lead of\n45 at the frequency of 3 rad/s",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q35",
+      "number": 36,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.36\nConsider the discrete-time system shown in the figure where the impulse response of\nG(z) is g(0) = 0. g(l) = g(2) = 1. g(3) = g(4) = ... — 0.\n.4-\nThis system is stable for range of values of K",
+      "imageUrl": "/data/images/EE-2007/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "[-1.11",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "[-1/2. 21",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q36",
+      "number": 37,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.37\nA signal x(t) is given by\nl. -T/4<ts3T/4\nx(t) —\n- -l. 3T/4<ts7T/4\nWhich among the following gives the fundamental Fourier term ofx(t) ?",
+      "imageUrl": "/data/images/EE-2007/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "—cos(\n2T 4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "—Sin(",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q37",
+      "number": 38,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.38\nIf the loop gain K of a negative feedback system having a loop transfer function\nis to be adjusted to induce a sustained oscillation then",
+      "imageUrl": "/data/images/EE-2007/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The frequency of this oscillation must be 4\nrad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The frequency of this oscillation must be must be 4 rad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The frequency of this oscillation must be must be 4 or\n4\nrad/s",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "such a K does not exist",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q38",
+      "number": 39,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.39\nThe system shown in figure below\n4.\nl/s\ncan be reduced to the form\nz\nwith\n-cos+q, Y = I\nZ = boS+bl\n(s 2 + aos +4) •\n_ (cos + q)\nZ = bos +\n(s: + aos + a,)'\n(bls + bo)\n(s 2 + ats +4)'\n— c,s+co,\nZ =bé+bo",
+      "imageUrl": "/data/images/EE-2007/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q39",
+      "number": 40,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.40\nThe value of\nwhere C is the contour I I IS",
+      "imageUrl": "/data/images/EE-2007/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2ri",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "tan-I z",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Titan-I z",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q40",
+      "number": 41,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.41\nA single-phase voltage source inverter is controlled in a single pulse-width modulated\nmode with a pulse width of 1500 in each half cycle. Total harmonic distortion is\nv .2-v,2\ndefined as THD=\nx 100, where VI is the rms value of the fundamental\ncomponent of the output voltage. The THD of output ac voltage waveform is",
+      "imageUrl": "/data/images/EE-2007/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "65.65%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "48.42%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "31.83%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "30.49%",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q41",
+      "number": 42,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.42\nA voltage source inverter is used to control the speed ofa three-phase, 50 Hz, squirrel\ncage induction motor. Its slip for rated torque is 4%. The flux is maintained at rated\nvalue. If the stator resistance and rotational losses are neglected, then the frequency of\nthe impressed voltage to obtain twice the rated torque at starting should be",
+      "imageUrl": "/data/images/EE-2007/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "IO Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q42",
+      "number": 43,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.43\nA three-phase, 440 V, 50 Hz ac mains fed thyristor bridge is feeding a 440 V dc, 15\nk W. 1 500 rpm separately excited dc motor with a ripple free continuous current in the\ndc link under all operating conditions. Neglecting the losses, the power factor of the\nac mains at half the rated speed, is",
+      "imageUrl": "/data/images/EE-2007/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.354",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.372",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.90",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.955",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q43",
+      "number": 44,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.44\nA single-phase, 230V, 50 Hz ac mains fed step down transformer (4: l) is supplying\npower to a half-wave uncontrolled ac-dc converter used for charging a battery (12 V\ndc) with the series current limiting resistor being 19.04 Q. The charging current is",
+      "imageUrl": "/data/images/EE-2007/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.43 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.65 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.22 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1.0 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q44",
+      "number": 45,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.45\nA three-phase synchronous motor connected to ac mains is running at full load and\nunity power factor. If its shaft load is reduced by half, with field current held\nconstant, its new power factor will be",
+      "imageUrl": "/data/images/EE-2007/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "unity",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "leading",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "lagging",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "dependent on machine parameters",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q45",
+      "number": 46,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.46\nA 100 k VA, 415 V (line), star-connected synchronous machine generates rated open\ncircuit voltage of 415 V at a field current of 15 A. The short circuit armature current\nat a field current of IO A is equal to the rated armature current. The per unit saturated\nsynchronous reactance is",
+      "imageUrl": "/data/images/EE-2007/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.731",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.666",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.577",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q46",
+      "number": 47,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.47\nA three-phase, three-stack, variable reluctance step motor has 20 poles on each rotor\nand stator stack. The step angle of this step motor is",
+      "imageUrl": "/data/images/EE-2007/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "30",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "60",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "90",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "180\nEE 16/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q47",
+      "number": 48,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.48\nA single-phase 50 k VA, 250V/500V two winding transformer has an efficiency of\n95% at full load, unity power factor. If it is reconfigured as a 500V/750V\nautotransformer, its efficiency at its new rated load at unity power factor will be",
+      "imageUrl": "/data/images/EE-2007/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "95.752%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "97.851%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "98.276%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "99.241%",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q48",
+      "number": 49,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.49\nA 230 V (Phase), 50 Hz, three-phase, 4-wire system has a phase sequence ABC. A\nunity power-factor load of 4 kW is connected between phase A and neutral N. It is\ndesired to achieve zero neutral current through the use of a pure inductor and a pure\ncapacitor in the other two phases. The value of inductor and capacitor is",
+      "imageUrl": "/data/images/EE-2007/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "72.95 mH in phase C and 139.02 gF in phase B",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "72.95 mH in phase B and 139.02 pF in phase C",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "42.12 mH in phase C and 240.79 pF in phase B",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "42.12 mH in phase B and 240.79 pF in phase C",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q49",
+      "number": 50,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.50\nThe state equation for the current II shown in the network shown below in terms of\nthe voltage Vx and the independent source V, is given by\n3 Q 0.21-1\n0.2 Vx\n0.51-1\n— = -1.4Vx -3.7511",
+      "imageUrl": "/data/images/EE-2007/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.4K -3.7511 --v\ndt\n4\ndt\n4\n(c) -1.4K +3.7511 +-v",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "—L--l.4Vx +3.750 --V\ndt\n4\ndt\n4",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q50",
+      "number": 51,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.51\nIf u(t), r(t) denote the unit step and unit ramp functions respectively and u(t)*r(t)\ntheir convolution, then the function u(t+l)*r(t-2) is given by",
+      "imageUrl": "/data/images/EE-2007/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "none of the above",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q51",
+      "number": 52,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.52\nJsin(t — r)cosrdr equals\nThe integral",
+      "imageUrl": "/data/images/EE-2007/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "sintcost",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(l /2)cost",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(1/2)sint\nEE 17/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q52",
+      "number": 53,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.53\nX(z) = I 3z-1, Y(z) = I + 2z-2 are Z-transforms of two signals x[nJ, y[n] respectively.\nA linear time invariant system has the impulse response h[nJ defined by these two\nsignals as\nwhere * denotes discrete time convolution. Then the output of the system for the input",
+      "imageUrl": "/data/images/EE-2007/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "has Z-transform",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "equals ö[n-2] - 3ö[n-3] + 2Ö[n-41 - 66[n-51",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "has Z-transform I - 3=-1 + 2=-2 - 6zÄ",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "does not satisfy any of the above three.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q53",
+      "number": 54,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.54\nA loaded dice has following probability distribution of occurrences\nDice value I\n2\n3\n4\n5\n6\nProbability 1/4 1/8 1/8 1/8 1/8 1/4\nIf three identical dice as the above are thrown, the probability of occurrence of values\nl. 5 and 6 on the three dice is",
+      "imageUrl": "/data/images/EE-2007/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "same as that of occurrence of 3, 4, 5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "same as that of occurrence of l, 2, 5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1/128",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q54",
+      "number": 55,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.55\nLet x and y be two vectors in a 3 dimensional space and <x.y> denote their dot\nproduct. Then the determinant\ndet",
+      "imageUrl": "/data/images/EE-2007/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "is zero when x and y are linearly independent\no, +1.-1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "is positive when x and y are linearly independent",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "is non-zero for all non-zero x and y",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "is zero only when either x ory is zero\n(0.56\nThe linear operation L(x) is defined by the cross product L(x) = where\nb=[0 1 OIT and x2 are three dimensional vectors. The 3x3 matrix M of this\noperation satisfies\nx.\nThen the eigenvalues of M are",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q55",
+      "number": 57,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.57\nIn the figure, transformer Tl has two secondaries, all three windings having the same\nnumber of turns and with polarities as indicated. One secondary is shorted by a\nIO Q resistor R, and the other by a 15 gF capacitor. The switch SW is opened (t = 0)\nwhen the capacitor is charged to 5 V with the left plate as positive. At t = 0+ the\nvoltage VP and current IR are\nsw\n25 v",
+      "imageUrl": "/data/images/EE-2007/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "-25 V, 0.0 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "very large voltage, very large current",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5.0 V, 0.5 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "-5.0 V, -0.5 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q56",
+      "number": 58,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "0.58\nIC 555 in the adjacent figure is configured as an astable\nmultivibrator. It is enabled to oscillate at t = 0 by applying a\nhigh input to pin 4. The pin description is: I and 8 — supply;\n10K\n2-trigger; 4-reset; 6-threshold; 7-discharge. The waveform\nappearing across the capacitor starting from t =\nobserved on a storage CRO is\nIC 555\n10K\n26\n•ununu\nununsu•",
+      "imageUrl": "/data/images/EE-2007/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "EE 19/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q57",
+      "number": 59,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.59\nIn the circuit of adjacent figure the diode connects the ac\nD\nsource to a pure inductance L.\nPure\nAC\nThediode conducts for",
+      "imageUrl": "/data/images/EE-2007/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "900",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1800",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2700",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3600",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q58",
+      "number": 60,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.60\nThe circuit in the figure is a current\nThM\ncommutated dc — dc chopper where, ThM is the\nmain SCR and ThAUX is the auxiliary SCR.The\nload current is constant at IO A. ThM is ON.\nTil\nThAUX is triggered at t = 0. ThM is turned OFF\nbetween\nO\n230 v\n25.28 PH",
+      "imageUrl": "/data/images/EE-2007/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "25 gs < t 50 us",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "50 75",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "75 gs<tSIOOgs",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q59",
+      "number": 61,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.61\nIn the circuit shown in figure switch SWI is\nSW2 R2\ninitially CLOSED and is OPEN. The\ninductor L carries a current of IO A and the\ncapacitor is charged to IO V with polarities as\nindicated. SW2 is initially CLOSED at t = 0-\nc 10 v\nIOO\nand is OPENED at t = O. The current\nthrough C and the voltage across L at t = 0+\nis",
+      "imageUrl": "/data/images/EE-2007/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "55 A, 4.5 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5.5 A, 45 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "45 A, 5.5 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4.5 A, 55 V\nEE 20/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q60",
+      "number": 62,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.62\nThe R-L-C series circuit shown is supplied from a variable\nfrequency voltage source. The admittance-locus of the R-L-\nC network at terminals AB for increasing frequency is",
+      "imageUrl": "/data/images/EE-2007/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1m\n1m",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1m\n1m\nEE 21/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q61",
+      "number": 63,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.63\nIn the figure given below all phasors are with reference to the potential at point \"O\".\nThe locus of voltage phasor Vyx as R is varied from zero to infinity is shown by\nv z 00\nVyx\nv z 00\nLocus of Vyx\nLocus of V\nYX",
+      "imageUrl": "/data/images/EE-2007/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Locus of Vyx\nLocus of VYX",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q62",
+      "number": 64,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.64\nA 3 V dc supply with an internal resistance of 2 Q supplies a passive non-linear\nresistance characterized by the relation Vu = 1M.. The power dissipated in the non-\nlinear resistance is",
+      "imageUrl": "/data/images/EE-2007/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.5 W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.5 w",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3.0 W\nEE 22/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q63",
+      "number": 65,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.65\nConsider the feedback control system shown below which is subjected to a unit step\ninput. The system is stable and has the following parameters kp = 4, k = IO, = 500\nand = 0.7.\nk,\ns\nz\nkp\nS2 + 24DS + 02\nThe steady state value of z is",
+      "imageUrl": "/data/images/EE-2007/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.25",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q64",
+      "number": 66,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.66\nA three-phase squirrel cage induction motor has a starting torque of 150% and a\nmaximum torque of 300% with respect to rated torque at rated voltage and rated\nfrequency. Neglect the stator resistance and rotational losses. The value of slip for\nmaximum torque is",
+      "imageUrl": "/data/images/EE-2007/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "13.48%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "16.24%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "18.92%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "26.79%",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q65",
+      "number": 67,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.67\nThe matrix A given below is the node incidence matrix of a network. The columns\ncorrespond to branches of the network while the rows correspond to nodes. Let\nv2 ... Vo] T denote the vector of branch voltages while i2 ...i61T that of branch\ncurrents. The vector E= [el ed denotes the vector of node voltages relative to\na common ground.\no\no\no\nWhich of the following statements is true?",
+      "imageUrl": "/data/images/EE-2007/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The equations\nare KVL equations for the network for some loops",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The equations\nare KVL equations for the network for some loops",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "E=AV",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "AV=O are KVL equations for the network\nEE 23/32",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q66",
+      "number": 68,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.68 An isolated 50 Hz synchronous generator is rated at 15 MW which is also the\nmaximum continuous power limit of its prime mover. It is equipped with a speed\ngovernor with 5% droop. Initially, the generator is feeding three loads of 4 MW each\nat 50 Hz. One of these loads is programmed to trip permanently if the frequency falls\nbelow 48 Hz. If an additional load of 3.5 MW is connected then the frequency will\nsettle down to",
+      "imageUrl": "/data/images/EE-2007/q66.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "49.417 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "49.917 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "50.083 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "50.583 Hz",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q67",
+      "number": 69,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.69 Which one of the following statements regarding the INT (interrupt) and the BRQ\n(bus request) pins in a CPU is true?",
+      "imageUrl": "/data/images/EE-2007/q67.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The BRQ pin is sampled after every instruction cycle, but the INT is sampled\nafter every machine cycle",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Both INT and BRQ are sampled after every machine cycle",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The INT pin is sampled after every instruction cycle, but the BRQ is sampled\nafter every machine cycle",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both INT and BRQ are sampled after every instruction cycle",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q68",
+      "number": 70,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.70 A bridge circuit is shown in the figure below. Which one of the sequences given\nbelow is most suitable for balancing the bridge?\njXl\nAv",
+      "imageUrl": "/data/images/EE-2007/q68.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "First adjust RA. and then adjust RI",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "First adjust R2. and then adjust R3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "First adjust R2, and then adjust R4\nEE 24/32\nCommon Data Questions\nCommon Data for Questions 71,72,73:\nA three phase squirrel cage induction motor has a starting current of seven times the full load\ncurrent and full load slip of 5%.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "First adjust and then adjust R2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q69",
+      "number": 71,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.71\nIf an autotransformer is used for reduced voltage starting to provide 1.5 per unit\nstarting torque, the autotransformer ratio (%) should be",
+      "imageUrl": "/data/images/EE-2007/q69.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "57.77%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "72.56%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "78.25%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "81.33%",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q70",
+      "number": 72,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.72\nIf a star-delta starter is used to start this induction motor, the per unit starting torque\nwill be",
+      "imageUrl": "/data/images/EE-2007/q70.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.607",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.816",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.225",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1.616",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q71",
+      "number": 73,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.73\nIf a starting torque of 0.5 per unit is required then the per unit starting current should\nbe",
+      "imageUrl": "/data/images/EE-2007/q71.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4.65",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3.75",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3.16",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2.13\nCommon Data for Questions 74, 75:\nA 1:1 Pulse Transformer (P T) is used to trigger the\n1.0 Q\nSCR in the adjacent figure. The SCR is rated at 1.5 k V,\n250 A with 11. = 250 mA, 150 mA, and = 150\nR\ns\nmA. = 100 mA. The SCR is connected to an\nc\ninductive load, where L = 150 mH in series with a\n+ 200 V\nsmall resistance and the supply voltage is 200V dc. The\nforward drops of all transistors/diodes and gate-cathode\nJinn\njunction during ON state are 1.0 V.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q72",
+      "number": 74,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.74\nThe resistance R should be",
+      "imageUrl": "/data/images/EE-2007/q72.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4.7 kQ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "470 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "47 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4.7 Q",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q73",
+      "number": 75,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The minimum approximate volt-second rating of the pulse transformer suitable for\nQ.75\ntriggering the SCR should be: (volt—second rating is the maximum of product of the\nvoltage and the width of the pulse that may be applied)",
+      "imageUrl": "/data/images/EE-2007/q73.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2000 pv-s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "200 uV-S",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "20 pv-s",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2.0 gv-s\nEE 25/32\nLinked Answer Questions: Q. 76 to Q.85 carry two marks each.\nStatement for Linked Answer Questions 76 & 77:\nAn inductor designed with 400 turns coil wound on an iron core of 16 cm cross sectional area\nand with a cut of an air gap length of I mm. The coil is connected to a 230 V, 50 Hz ac\nsupply. Neglect coil resistance, core loss, iron reluctance and leakage inductance.(go =\n4Ttx 10-7 H/m)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q74",
+      "number": 76,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q 76\nThe current in the inductor is",
+      "imageUrl": "/data/images/EE-2007/q74.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "18.08 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "9.04 A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4.56 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2.28 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q75",
+      "number": 77,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.77\nThe average force on the core to reduce the air gap will be",
+      "imageUrl": "/data/images/EE-2007/q75.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "832.29 N",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1666.22 N (C) 3332.47 N",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6664.84 N\nStatement for Linked Answer Questions 78 & 79:\nCayley-Hamilton Theorem states that a square matrix satisfies its own characteristic equation.\nConsider a matrix",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q76",
+      "number": 78,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.78\nA satisfies the relation",
+      "imageUrl": "/data/images/EE-2007/q76.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A + 31 + 2ÆI= O",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A2 +2A + 21",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "exp(A) = O",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q77",
+      "number": 79,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "749 equals\nQ.79",
+      "imageUrl": "/data/images/EE-2007/q77.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "511 A + 5101",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "309 A + 104 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "154 A +1551",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "exp(9 A)\nStatement for Linked Answer Questions 80 & 81:\nConsider the R-L-C circuit shown in figure.\nR=IOQ\nL=1tnH",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q78",
+      "number": 80,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.80\nFor a step-input et,the overshoot in the output eo will be",
+      "imageUrl": "/data/images/EE-2007/q78.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0, since the system is not under-damped",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5%",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q79",
+      "number": 81,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.81\nIf the above step response is to be observed on a non-storage CRO, then it would be\nbest to have the e, as a",
+      "imageUrl": "/data/images/EE-2007/q79.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "step function",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "square wave of frequency 50 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "square wave of frequency 300 Hz\nStatement for Linked Answer Questions 82 & 83:\nThe associated figure shows the two types of rotate right instructions RI, R2 available in a\nmicroprocessor where Reg is a 8-bit register and C is the carry bit. The rotate left instructions\nLI and L2 are similar except that C now links the most significant bit of Reg instead of the\nleast significant one.\nRI:\nReg\nReg\nc\nc",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "square wave of frequency 2.0 kHz",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q80",
+      "number": 82,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.82\nSuppose Reg contains the 2's complement number 1 10101 IO. If this number is\ndivided by 2 the answer should be",
+      "imageUrl": "/data/images/EE-2007/q80.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "01101011",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10010101",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "II 101001",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "11101011",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q81",
+      "number": 83,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.83\nSuch a division can be correctly performed by the following set of operations\nStatement for Linked Answer Questions 84 & 85:",
+      "imageUrl": "/data/images/EE-2007/q81.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q82",
+      "number": 84,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.84\nA signal is processed by a causal filter with transfer function G(s). For a distortion\nfree output signal waveform, G(s) must",
+      "imageUrl": "/data/images/EE-2007/q82.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "provide zero phase shift for all frequency",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "provide constant phase shift for all frequency",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "provide linear phase shift that is proportional to frequency",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "provide a phase shift that is inversely proportional to frequency",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2007-Q83",
+      "number": 85,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.85\nG(z) = az- + \"z- is a low-pass digital filter with a phase characteristics same as\nthat of the above question if",
+      "imageUrl": "/data/images/EE-2007/q83.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a=-ß",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a = ß(l/3)\n—(1/3)\nEND OF THE QUESTION PAPER\nEE 27/32",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    }
+  ]
+}

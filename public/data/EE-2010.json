@@ -1,0 +1,2406 @@
+{
+  "id": "EE-2010",
+  "paper": "EE",
+  "paperName": "Electrical Engineering",
+  "year": 2010,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 90,
+  "questionCount": 58,
+  "sections": [
+    "EE",
+    "GA"
+  ],
+  "verification": {
+    "questionCount": 58,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 58,
+    "lowConfidenceIds": [
+      "EE-2010-Q01",
+      "EE-2010-Q02",
+      "EE-2010-Q03",
+      "EE-2010-Q04",
+      "EE-2010-Q05",
+      "EE-2010-Q06",
+      "EE-2010-Q07",
+      "EE-2010-Q08",
+      "EE-2010-Q09",
+      "EE-2010-Q10",
+      "EE-2010-Q11",
+      "EE-2010-Q12",
+      "EE-2010-Q13",
+      "EE-2010-Q14",
+      "EE-2010-Q15",
+      "EE-2010-Q16",
+      "EE-2010-Q17",
+      "EE-2010-Q18",
+      "EE-2010-Q19",
+      "EE-2010-Q20",
+      "EE-2010-Q21",
+      "EE-2010-Q22",
+      "EE-2010-Q23",
+      "EE-2010-Q24",
+      "EE-2010-Q25",
+      "EE-2010-Q26",
+      "EE-2010-Q27",
+      "EE-2010-Q28",
+      "EE-2010-Q29",
+      "EE-2010-Q30",
+      "EE-2010-Q31",
+      "EE-2010-Q32",
+      "EE-2010-Q33",
+      "EE-2010-Q34",
+      "EE-2010-Q35",
+      "EE-2010-Q36",
+      "EE-2010-Q37",
+      "EE-2010-Q38",
+      "EE-2010-Q39",
+      "EE-2010-Q40",
+      "EE-2010-Q41",
+      "EE-2010-Q42",
+      "EE-2010-Q43",
+      "EE-2010-Q44",
+      "EE-2010-Q45",
+      "EE-2010-Q46",
+      "EE-2010-Q47",
+      "EE-2010-Q48",
+      "EE-2010-Q49",
+      "EE-2010-Q50",
+      "EE-2010-Q51",
+      "EE-2010-Q52",
+      "EE-2010-Q53",
+      "EE-2010-Q54",
+      "EE-2010-Q55",
+      "EE-2010-Q56",
+      "EE-2010-Q57",
+      "EE-2010-Q58"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (1-column) executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EE-2010-Q01",
+      "number": 1,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The value of the quantity P, where P = f xe'd.t. is equal to\nQI",
+      "imageUrl": "/data/images/EE-2010/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q02",
+      "number": 2,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\nDivergence of the three-dimensional radial vector field F is\nThe period of the signal x(i)=8sin 0.8m +— is",
+      "imageUrl": "/data/images/EE-2010/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.4n s\nLinear and causal",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.81t s\nLinear but not causal",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.25s\nCausal but not linear",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2.5 s\nThe system represented by the input-output relationship y(t) = J ! > O is\nNeither linear nor causal",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q03",
+      "number": 5,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nThe switch in (he circuit has been closed for a long lime. Jt is opened at t = 0. At t = 0+, the current\nthrough lhe I capacitor is",
+      "imageUrl": "/data/images/EE-2010/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "125A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q04",
+      "number": 6,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.6\nThe second harmonic component Of the periodic waveform given in the figure has an amplitude Of\n1\nAs shown in the figure, a IQ resistance is connected across a source (hat has a load line\nv+i = 100 The current through the resistance\nSource v",
+      "imageUrl": "/data/images/EE-2010/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "25A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SOA\nIOOA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "200A\n2.124",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q05",
+      "number": 9,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q9\nAn amrtEter has a current range of O — 5 A. and its internal resistance is 0.2 Q- In order change\nrange to O — 25 A. we need to add a resistance Of",
+      "imageUrl": "/data/images/EE-2010/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.8 Q in series with the meter.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.0 Q in series with the QEter",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.04 0 in paxallel with the tlEter.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.05 Q in paranel with the rrrter.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q06",
+      "number": 10,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 10\nAs shown in the figure, a negative feedback system has an amplifier Of gain 100 with\n± tolerance in Ibe forward path. and an attenuator of value 9/100 in the feedback path. The\noverall system gain is approxitnately:\nIOO",
+      "imageUrl": "/data/images/EE-2010/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q07",
+      "number": 11,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.II\nFot the system\nthe approxinute tirrr taken for a Step response to reach 98% of its final\nvalue is",
+      "imageUrl": "/data/images/EE-2010/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q08",
+      "number": 12,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 12\nJi the electrical circuit of figure (b) is an equivalent of the tank system of figure (a). then\nc\n1\n(a) Coup;ed tank\n(b) Electrical equil.elenl",
+      "imageUrl": "/data/images/EE-2010/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A. B arc resistances and C. D capacitances",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A. C are resistances and B. D capacitances",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A. B are capacitances and C, D resistances",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A. C ale capacitances and B. D resistances",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q09",
+      "number": 13,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.13\nA single-phase transformer has a tums ratio of 1:2. and is connected 10 a purely resistive load as\nshown in the figure. The magnetizing current drawn is I A. and the secondary currenl is J A. If core\ntosses and leakage reactances are neglected. the primary current is",
+      "imageUrl": "/data/images/EE-2010/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.41 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.24 A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q10",
+      "number": 14,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 14\nPower is transferred from system A to system B by an HVDC link as shown in lhe figure. If the\nvoltages and areas indicated in the figure. and I then\nPawet Flow\nC\nAC\nAC\nSystem B\nSystem A\nRectifier\nImener\n>O.v >0.V\n<0.V\n>0.VCO",
+      "imageUrl": "/data/images/EE-2010/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q11",
+      "number": 15,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "QA5\nA balanced three-phase voltage is applicd to a star-connected induction motor. thc phase to neutrai\nvoltage V . The stator resistance. rotor resistance relened to the stator. stator leakage\nreactance. rotor leakage reactance referred to the stator. and (he rugnetizing reactance are denoted\nx, and x rn . respectively. The magnitude of thc starting current of (he motor is\ngiven by:",
+      "imageUrl": "/data/images/EE-2010/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q12",
+      "number": 16,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.16\nConsider a step voltage wave of Inagnilude pu truvelking along a lossless transmission line that\nterminates in a reactor. The voltage magnitude across the reactor at the instant the travelling wave\nreaches the reactor is\nReactor",
+      "imageUrl": "/data/images/EE-2010/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "-l pu",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "I pu",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q13",
+      "number": 17,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.17\nConsider two buses connected by an impedance of (()+j5) Q. The bus I voltage is 100 V. and\nbus 2 voltage is 100 V. The real and reactive power supplied by bus l, respectively. are",
+      "imageUrl": "/data/images/EE-2010/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1000 w. 268 VAr\nW. -1.34 VAF",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "276.9 W. •56.7 VAT\n-276.9 W. 56.7 VAr",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q14",
+      "number": 18,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.18\nA three-phase- 33 kV oil circuil breaker is rated 12(X) A. M VA. 3 s. The symmetrical breaking\ncurrent is",
+      "imageUrl": "/data/images/EE-2010/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1200 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "35 kA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1048 kA",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q15",
+      "number": 19,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.19\nConsider a stator winding of an alternator wilh an internal high-resistance ground fault. The\ncurrents under the fault condition are as shown in the figure. The winding is protected using a\ndifferential current schettk' with culTent transformers of ratio 400/5 A as shown. The current\nthrough lhe operating coil is\nCT ratio 400/5\nCT ratio 400/5\n(220 + A\n(250 + iO) A\n(Vating coit",
+      "imageUrl": "/data/images/EE-2010/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "O. 1875 A\n0.375 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q16",
+      "number": 20,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.20\nThe zero-sequence c)rcuic of the three phase transforrl*r shown in the figure is\nb",
+      "imageUrl": "/data/images/EE-2010/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q17",
+      "number": 21,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.21\nGiven that lhe op•amp is ideal. the output voltage Vo is\nR\n+10 V\n+2\n-10 v",
+      "imageUrl": "/data/images/EE-2010/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "IU2V",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q18",
+      "number": 22,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.22\nAssuming that the diodes in the given circuit are ideal. the voltage Vo is\nIOkQ\n10kQ\nIOV",
+      "imageUrl": "/data/images/EE-2010/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7.5 v",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "12.12V\n6124",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q19",
+      "number": 23,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.23\nThe power electronic convener shown in thc figure has a single-pole double-throw switch. The pote\nP of the switch is connected alternately to throws A and B. The converter shown is a\np\nL\nB",
+      "imageUrl": "/data/images/EE-2010/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "step-down chopper (buck converter)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "half-wave rectifier",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "step-up chopper (boost converter)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "full-wave rectifier",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q20",
+      "number": 24,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.24\nFigure shows a composite switch consisting of a power transisror (BJT) in series with a diode.\nAssuming that the transistor switch and the diode are ideal, the I-V characteristic of the composite\nswitch is",
+      "imageUrl": "/data/images/EE-2010/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q21",
+      "number": 25,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q25\nThe fully controlled thyristor converter in lhe figure is red from a single-phase source. When the\nfiring angle is 00, the dc output voltage of the converter is 300 V. What will be the output voltage\nfor a firing angle of 600, assuming continuous conduction?",
+      "imageUrl": "/data/images/EE-2010/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "150 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "210 V",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "300 v",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "IGOR V\nQ.55 carry two marks each",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q22",
+      "number": 26,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "sint\nQ.26\nAt t = O, the function f (t) = — has",
+      "imageUrl": "/data/images/EE-2010/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a minimum",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a discontinuity",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a point of inflection",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a auxirnum",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q23",
+      "number": 27,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.27\nA box contains 4 white bails and 3 ced balls. tn succession, two balls are randomly selected and\nremoved from the box. Given that the first removed ball is white. the probability that the second\nremoved ball is red is",
+      "imageUrl": "/data/images/EE-2010/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/3\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q24",
+      "number": 28,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\nAn eigenvector of P =\n2 is\n3\n{C) -1 2jT",
+      "imageUrl": "/data/images/EE-2010/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "12 1 -11T\nd2x dr",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q25",
+      "number": 29,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.29\nFor the differentia] equation O with initial conditions x(o) = I atid\ndj\nIbe solution is",
+      "imageUrl": "/data/images/EE-2010/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "20\n-O + 2e-4t",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x(r) + 2e4t",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q26",
+      "number": 30,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.30\nFor the set of equations\nX) + 2X2 + + 4X4 = 2\n3Xi +6X2 + 3xy + 12X4 = 6\nlhe following staterrknt is true:",
+      "imageUrl": "/data/images/EE-2010/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the trivial solution x, = x. = x, = x, = 0 exists.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There are no solutions.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A unique non-trivial solution exists.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Multiple non-trivial solutions exist.\nx(t) is a positive rectangular pulse from = e) t = +1 with unit height as shown in the figure. The\nvalue of {where X (to) is the Fouricr transform of x(t) } is\n1\no\n1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q27",
+      "number": 32,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q. 32\nGiven the finite length input xlnl and Lhe corresponding finite length output yEn; of an LTI system\nas shown below. the impulse response til nl of system is\nh(nl\nxtn) a {1, -1)\nyln)",
+      "imageUrl": "/data/images/EE-2010/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "h[nJ {1, 1. It 1}\nhtnJ {1. 1, 1}",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q28",
+      "number": 33,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\nIf the 12 Q resislor draws a current of I A as shown in the figure. the value of resistance R is\nIA\n132",
+      "imageUrl": "/data/images/EE-2010/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q29",
+      "number": 34,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.34\nThe two-pott network P shown in Ibe figure has pons I and 2. deno(ed by terminals (a. b) and\n(c. d). respectively. It has an impedance matrix Z with parartrters denoted by . A I Q resistor is\nconnected in senes with the network at port I as shown in the figure. The impedance matrix of the\ntwo-port network (shown as a dashed box) is\np\nZIL +1\n42+1",
+      "imageUrl": "/data/images/EE-2010/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Z22 +1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "zzz\nEE",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q30",
+      "number": 35,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.35\nThe Maxwen•s bridge shown in the figure is at balance. The parameters of the inductive coil are\n-j/(oca)\nR2R,/Ra.\nL=CRR\nR2R,/Ra\nR=CRR\nR4/R,Rt,\nL 1/(C4R2R,)",
+      "imageUrl": "/data/images/EE-2010/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "L = RJR2Rv",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q31",
+      "number": 36,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.36\nThe frequency response of G{s) = 2)) plotted in the complex (for\n0 < is",
+      "imageUrl": "/data/images/EE-2010/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1m\n1m\n1m\n04\n-314\n-1/6\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q32",
+      "number": 37,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.37\nThe system x = Ax + Bu with =\nis\no\n2\n1",
+      "imageUrl": "/data/images/EE-2010/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "stable and controllable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "stable but uncontrollable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "unstable but controllable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "unstable and uncontrollable",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q33",
+      "number": 38,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.38\nThe characteristic equanon of a closed-Joop system is + + 3) + k (s + 2) —\n-O, k Which\nOf the following statettwnts is true?",
+      "imageUrl": "/data/images/EE-2010/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Its roots are always real",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "tt cannot have breakaway point in (he range —l < Re(s) < O",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Two Of its roots tend to infinity along the asymptotes Re[sl —J",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "It Inay have complex roots in the right half plane.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q34",
+      "number": 39,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q39\nA 50 Hz synchronous generator is initially connected IO a long lossless transmission line which is\nopen circuited al Ibe receiving end. Wilh lhe field voltage held constanl. the generator is\ndisconnected from lhe transmssion line. Which of following may be said about the steady state\nterminal voltage and field current of (he generator?\ncoceb.ing",
+      "imageUrl": "/data/images/EE-2010/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The magnitude of terminal voltage decreases. and the field current does not change.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of terminal voltage increases. and lhe field current does not change.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The magnitude cf terminal voltage increases. and the field current increases.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Tbe magnitude of terminal voltage does not change. and the field current decreases.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q35",
+      "number": 40,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q 40\nA separately excited dc machine is coupled to a 5() Hz. three-phase. 4-pole induction machine as\nshown in the figure. The dc ruchine is energized first and Ihe machines rotate at 1600 rpru\nSubsequently the induction machine is also connected to a 50 three-phasc source. the phase\nsequence being consistent wilh the direction of rotation. In steady state.\nmactxno\nDC\npde, HZ\nSO Hz.",
+      "imageUrl": "/data/images/EE-2010/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "both machines act as generators",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "the dc machine acts as a generator. and the induction ruchine acts as a tnolor\n(0.806 0.5) Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "the dc machine acts as a mo{0C. and the induction machine acts as a generator\n(0.866 + j 0.5) n",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "b0(h ruchines act as molors\nA balanced scar•connectcd and purely resislixe load is connected at the secondary Of a star-delta\ntransfomrr as shown in lhe figure. The line-to-linc voitagc rating of thc transfomrr is I IO V / 220 V.\nNeglecting lhe non-idealities of the the impedance of the equivalent star-connected\nload, refered to the prirrury side Of (he transformer. is:\n110/220V\nb\nz\nO +jO)Q\n1 If24",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q36",
+      "number": 42,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.42\nConsider a three-phase. 50 Hz. I I kV distribution system. Each ot the conductors is suslx•nded by\najl insulator string having two identical porcelain insulators. The self capacitance of lhe insulator is\n5 tilues the shunt capacitance Ex.•twcen thc link and Ihe ground. us showu in lhe figure. The voltage\nacross the tv.o insulators are\nconductor",
+      "imageUrl": "/data/images/EE-2010/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "el = 374 kV.e2 = 2.61 kV",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "el = 3.46 k•v. e2 = 2.89 kV\n(Oel = 60 kV. c2 = 4.23 kV",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "eJ = 5.5 kV. e2 = 5.5 kV",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q37",
+      "number": 43,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "0.43\nConsider a three•re. three-phase. 5() Hz. J I kV cable whose conductors are denoted as R. Y and\nB in lhe figure. The inler-phase capacitance (CI) between each pair of conductors is 0.2 gF and lhe\ncapacitance between each line conductor and the sheath is 0.4 gF. The per-phase charging current is\nOuter Sreath",
+      "imageUrl": "/data/images/EE-2010/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 A\n(B} 2.4 A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.7 A\nEE",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q38",
+      "number": 44,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.44\nFor Ibe power system shown in the Tigure below. Ibe specilications 01' lhe components are\nlollowing:\n25 kV. MVA.\n(32: 25 kV. MVA.\nTJ: 25 kV/220 kV. 90 MVA. X=12CX,\n•n: 220kV ns kV. 90 MVA. x=12tN.\nl.inel: 220 kV'. X: I SO ohms\nLine\nGI\nBus 1\nBus 2\nChoose 25 kV as the base voltage at the gcnerator GI. and 200 MVA as the MVA base. The\nampedancc diagram is\njo.27\njo.42\njo.27\njo 18\nGI\nG2\nJO 27\n62\njo 27\nJO. 18\nJO. 18\nG2\nJO. 27\njo.42\nJO.27\nJ021\n10.21\nJO. 3\n1042\njo.3\nj021\nJO.21",
+      "imageUrl": "/data/images/EE-2010/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q39",
+      "number": 45,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.45\nThe transistor circuit shown uses a silicon transistor wilh VEE = 0.7 V. I fand a dc current\ngain of The value of Vo is\n10 kQ\n50 Q\n100 0",
+      "imageUrl": "/data/images/EE-2010/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4.65 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SV",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6.3 v",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7.23 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q40",
+      "number": 46,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Thc circui( shown in Che figure is fcd with the waveform X (also shown). All gales have equal\nQ.46\npropagation delay Of ns. The oulput Y Of the circuit is\nx\n100 ns\nx\n1\n1",
+      "imageUrl": "/data/images/EE-2010/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q41",
+      "number": 47,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.47\nWhen a •CALL Add/' instruction is executed. the CPU carries out the following sequential\noperarions internally:\nNow\n(R} means content of register R\nmeans content of meyuor.v location to by R\nPC means Program Cventct•\nSP means Stack Pointer\n(SP) incremented\n(PC) Addr",
+      "imageUrl": "/data/images/EE-2010/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(PC) Addr\n(SP) incrernented\n(PC) f- Addr\n(SP) increnxrued\n((SP)) (PC)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "((SP)) (PC)\nincretiEnted\n(PC) Addr\nCommon Data\nCommon Data for Questioms 48 and 49:\nA separately excited DC mc:xor runs at 1500 rpm under no-load with 200 V applied to the armature. The\nfield voltage is ruintained at its rated value. The speed of the motor, when it delivers a torque of 5 Nm. is\n1400 rpm as shown in the figure. The rotational losses and armature reaction are neglectcd.\nspeed (rpm)\n1500\n1400\ntorque (Nm)\n5",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q42",
+      "number": 48,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.48\nThe armature resistance OT (he motor is.",
+      "imageUrl": "/data/images/EE-2010/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3.4 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4.4 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7.70",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q43",
+      "number": 49,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.49\nFor the motor 10 deliver a torque ot' 2.5 Nill\n1400 rpm. the armature voltage to be applied is",
+      "imageUrl": "/data/images/EE-2010/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "125.5 V\n(B} 193.3 V",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "200 v",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "241.7V\n! 5/24\nCommon Data for Questions SO and Sl\nGiven land shown below:\n0\n3\n5",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q44",
+      "number": 50,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.50\ng(t)can be expressed as\n1-3",
+      "imageUrl": "/data/images/EE-2010/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "f{2t-3)\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2t--\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q45",
+      "number": 51,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.SI\nThe Laplace Lransfosm of g(t) is",
+      "imageUrl": "/data/images/EE-2010/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Linked Answer Questions\nStatement ror Linked Answer Questions S2 and 53:\nThe following Kamaugh map represents a function F\nA minimized formof the function F is\niY+rz\nF = iF+rZ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q46",
+      "number": 53,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Which of the foilowing circuits is a realization 01 the above function F ?\nQ.53",
+      "imageUrl": "/data/images/EE-2010/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x\nx\nz\nz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "XHD",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q47",
+      "number": 54,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Statement tor Linked Answer Questions S4 end 55:\nThe L-C circuit shown in lhe figure has an inductance L = I mH and a capacitance C = IO PF.\nc\n100 v\n54\nThe inxcial current Ihrough Ihe inductor is zero. while initial capacitor voltage is 100 V. The\nswitch is closed at t = 0. Thc current i through lhe circuit is:",
+      "imageUrl": "/data/images/EE-2010/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q48",
+      "number": 55,
+      "section": "EE",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.55\nThe L-C circuit of Q54 is used to commutate a Ihyrjs(0t. which is initially carrying a current of 5 A\nas shown in Ehe figure below. The values and initial conditions of L and C are the sanv as in Q54.\nThe switch is closed at t 0. tf lhe forward drop is negligible. Ihe line taken fcg lhe device to turn\noff is\nc\n100 v\n100 v\n20 0",
+      "imageUrl": "/data/images/EE-2010/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "52",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "156 gs",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "312 gs",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "26 gs",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q49",
+      "number": 56,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "General Aptitude (GA) Questions\nQ.56-\nQ.60 carry one mark each.\n25 persons are in a room. 15 of them play hockey. 17 of them play football and IO of them play\nboth hcrkey and f00(baJI. Then the number of persons playing neither hockey nor football is:",
+      "imageUrl": "/data/images/EE-2010/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "17",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q50",
+      "number": 57,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.57\nChoose the most appropriate word front rhe options given below to complete the following\nsentence:\nIf we manage to\nour natural resources, we would leave a better plA1kt for\nour children.",
+      "imageUrl": "/data/images/EE-2010/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "uphold",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "restrain",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "cherish",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "conserve",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q51",
+      "number": 58,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.58\nThe que.frion below consists ofa pair of relared words followed by four pairs of words. Select the\npair that best expresses {he relanon in lhe original pair.\nUnemployed : Worker",
+      "imageUrl": "/data/images/EE-2010/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "fallow : land",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "unaware : sleeper",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "wit jester",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "renovated house",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q52",
+      "number": 59,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q-59\nWhich ofrhefollowing options is the closest in meaning jo the word below:\nCircuitous",
+      "imageUrl": "/data/images/EE-2010/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "cyclic",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "indirect",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "confusing\n(b) crooked",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q53",
+      "number": 60,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.60\nChoose the most appropriate word from rhe op.fions given below to complete the following\nsentence:\nbis Ink or •bout the QI bject.\nHis rather casual remarks on politics",
+      "imageUrl": "/data/images/EE-2010/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "nusked",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "belied",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "tktrayed",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "suppressed",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q54",
+      "number": 61,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.61 -\nQ.65 carry two marks each.\nQ.61\nHati Gita (G). Erfan (l) and Saira (S) are siblings (i.e. brothers and sisters). All were bom on\n1M January. The age difference between any two successive siblings (that is bom one after another)\nis less than 3 years. Given the following facts:\ni.\nHari's age + Gita's age > Irfan's age + Saira•s age.\nii. The age difference between Gita and Saira is I year. However. Gita is n« the\noldest and Saira is nol the youngesl.\niii. There are no twins.\nIn what order were they born (oldest first)?",
+      "imageUrl": "/data/images/EE-2010/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "HSIG",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SGHJ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "ICSH",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "IHSG\nEE\n'8.124",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q55",
+      "number": 62,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days;\nQ. 62\n10 unskilled workers can build a wali in 30 days. If a team has 2 skilled, 6 semi-skilled and\n5 unskil led workers. how long will it take to build the walP",
+      "imageUrl": "/data/images/EE-2010/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "20 days",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "18 days",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "16 days",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "15 days",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q56",
+      "number": 63,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.63\nModern warfare has changed from large scale clashes ot armies to suppresion ot civilian\npopulations. Chemical agents that do their work appear to be suited to such warfare;\nand regrMfuIly, there exist people in military who think thxt chemicsl agents\nare useful tools for their\nWhich ofrhefollowing statements best sums up the meaning of the Ove passage:",
+      "imageUrl": "/data/images/EE-2010/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Modem warfare has resulted in civil strife",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Chemical agents are useful in modem warfare",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Use of chemical agents in warfare would be undesirable.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "People in military establishments like to use chemical agents in war.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q57",
+      "number": 64,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.64\nGiven digits 2.2, 3.3.3, 4.4.4, 4 how many distinct 4 digit numbers greater than 3000 can be\nformed?",
+      "imageUrl": "/data/images/EE-2010/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "50",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "51",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "52",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "54",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EE-2010-Q58",
+      "number": 65,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.65\nIf 137 + 276=435 how much is 731 +672?",
+      "imageUrl": "/data/images/EE-2010/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "534",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1403",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1623\n{D) 1513\nEND OF THE QUESTION PAPER",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    }
+  ]
+}

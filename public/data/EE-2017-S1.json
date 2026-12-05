@@ -1,0 +1,2645 @@
+{
+  "id": "EE-2017-S1",
+  "paper": "EE",
+  "paperName": "Electrical Engineering",
+  "year": 2017,
+  "setLabel": "Set 1",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "EE-1",
+    "GA"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 65,
+    "lowConfidenceIds": [
+      "EE-2017-S1-Q01",
+      "EE-2017-S1-Q02",
+      "EE-2017-S1-Q03",
+      "EE-2017-S1-Q04",
+      "EE-2017-S1-Q05",
+      "EE-2017-S1-Q06",
+      "EE-2017-S1-Q07",
+      "EE-2017-S1-Q08",
+      "EE-2017-S1-Q09",
+      "EE-2017-S1-Q10",
+      "EE-2017-S1-Q11",
+      "EE-2017-S1-Q12",
+      "EE-2017-S1-Q13",
+      "EE-2017-S1-Q14",
+      "EE-2017-S1-Q15",
+      "EE-2017-S1-Q16",
+      "EE-2017-S1-Q17",
+      "EE-2017-S1-Q18",
+      "EE-2017-S1-Q19",
+      "EE-2017-S1-Q20",
+      "EE-2017-S1-Q21",
+      "EE-2017-S1-Q22",
+      "EE-2017-S1-Q23",
+      "EE-2017-S1-Q24",
+      "EE-2017-S1-Q25",
+      "EE-2017-S1-Q26",
+      "EE-2017-S1-Q27",
+      "EE-2017-S1-Q28",
+      "EE-2017-S1-Q29",
+      "EE-2017-S1-Q30",
+      "EE-2017-S1-Q31",
+      "EE-2017-S1-Q32",
+      "EE-2017-S1-Q33",
+      "EE-2017-S1-Q34",
+      "EE-2017-S1-Q35",
+      "EE-2017-S1-Q36",
+      "EE-2017-S1-Q37",
+      "EE-2017-S1-Q38",
+      "EE-2017-S1-Q39",
+      "EE-2017-S1-Q40",
+      "EE-2017-S1-Q41",
+      "EE-2017-S1-Q42",
+      "EE-2017-S1-Q43",
+      "EE-2017-S1-Q44",
+      "EE-2017-S1-Q45",
+      "EE-2017-S1-Q46",
+      "EE-2017-S1-Q47",
+      "EE-2017-S1-Q48",
+      "EE-2017-S1-Q49",
+      "EE-2017-S1-Q50",
+      "EE-2017-S1-Q51",
+      "EE-2017-S1-Q52",
+      "EE-2017-S1-Q53",
+      "EE-2017-S1-Q54",
+      "EE-2017-S1-Q55",
+      "EE-2017-S1-Q56",
+      "EE-2017-S1-Q57",
+      "EE-2017-S1-Q58",
+      "EE-2017-S1-Q59",
+      "EE-2017-S1-Q60",
+      "EE-2017-S1-Q61",
+      "EE-2017-S1-Q62",
+      "EE-2017-S1-Q63",
+      "EE-2017-S1-Q64",
+      "EE-2017-S1-Q65"
+    ],
+    "notes": [
+      "Hybrid image-rendered questions: cropped via PDF markers and read via batched OCR."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EE-2017-S1-Q01",
+      "number": 1,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 1\nCorrect : 1 Wrong : -0.33\nThe matlix A = 0\n—1 0 has three distinct eigenvalues and one of its eigenvectors is\none of the following can be another eigenvector of A ?\n-1",
+      "imageUrl": "/data/images/EE-2017-S1/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q02",
+      "number": 2,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 2\n22\nlim\nFor a complex number z\nCorrect : 1 Wrong : -0.33",
+      "imageUrl": "/data/images/EE-2017-S1/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2i",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q03",
+      "number": 3,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 3\nCorrect : 1 Wrong : -0.33\nLet z(t) = x(t) * y(t), where\ndenotes convolution. Let c be a positive real-valued constant.\nChoose the con•ect expression for z(ct).",
+      "imageUrl": "/data/images/EE-2017-S1/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "c • x(ct) * y(ct)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x(ct) * y(ct)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "c • x(t) * y(ct)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "c • x(ct) * y(t)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q04",
+      "number": 4,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 4\nCorrect : 1 Wrong : -0.33\nA solid iron cylinder is placed in a region containing a unifonn magnetic field such that the cylinder\naxis is parallel to the magnetic field direction. The magnetic field lines inside the cylinder will",
+      "imageUrl": "/data/images/EE-2017-S1/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "bend closer to the cylinder axis",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "bend faither away from the axis",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "relnain unifonn as before",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "cease to exist inside the cylinder",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q05",
+      "number": 5,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 5\nCorrect : 1 Wrong : -0.33\nConsider an electron, a neutron and a proton initially at rest and placed along a straight line such\nthat the neutron is exactly at the center of the line joining the electron and proton. Att 0, the\nparticles are released but are constrained to move along the same straight line. Which of these will\ncollide first?",
+      "imageUrl": "/data/images/EE-2017-S1/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "the palticles will never collide",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "all will collide together",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "proton and neutron",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "electron and neutron",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q06",
+      "number": 6,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 6\nThe transfer function of a system is given by,\nI—s\nCorrect : 1 Wrong : -0.33\nLet the output of the system be Vo (t) = Vmsin(ot + tp) for the input, Vt (t) = Vmsin(ot). Then\nthe minimum and maximum values of tp (in radians) are respectively",
+      "imageUrl": "/data/images/EE-2017-S1/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "and\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "and 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0 andE\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "—TT and 0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q07",
+      "number": 7,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 7\nCorrect : 1 Wrong : -0.33\nConsider the system with following input-output relation\ny[n] = (1 + (—1 Y) x[n]\nwhere, x[n] is the input and y[n] is the output. The system is",
+      "imageUrl": "/data/images/EE-2017-S1/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "inveltible and time invariant",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "invertible and time valYing",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "non-invertible and time invariant",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "non-inveltible and time varying",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q08",
+      "number": 8,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 8\nCorrect : 1 Wrong : -0.33\nA 4 pole induction machine is working as an induction generator. The generator supply frequency\nis 60 Hz. The rotor cun•ent frequency is 5 Hz. The mechanical speed of the rotor in RPM is",
+      "imageUrl": "/data/images/EE-2017-S1/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1350",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1650",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1950",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2250",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q09",
+      "number": 9,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": ")uestion Number : 9\nCorrect : 1 Wrong : -0.33\nA source is supplying a load through a 2-phase, 3-wire transmission system as shown in figure\n= 220sin(100xt) V and\nbelow. The instantaneous voltage and cun•ent in phase-a are v\nia = 10 sin (100M) A , respectively. Similarly for phase-b, the instantaneous voltage and cun•ent are\n= 220cos(100rt) V and ib = 10cos(100rt) A, respectively.\na\nib\nb\nSource\nn\na'\nb'\nLoad\nn'\nThe total instantaneous power flowing from the source to the load is",
+      "imageUrl": "/data/images/EE-2017-S1/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2200 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2200sin2 (100M) W",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4400 w",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q10",
+      "number": 10,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 10\nCorrect : 1 Wrong : -0.33\nA 3-bus power system is shown in the figure below, where the diagonal elements of Y-bus matrix\nare: = -ji2 pu,Y22 = -ji5 pu and = -j7 pu\nBus-I\nBus-2\nBus-3\nThe per unit values of the line reactancesp, q and r shown in the figure are\n-0.2, q = -0.1, r = -os\nq = 0.1, r = 0.5",
+      "imageUrl": "/data/images/EE-2017-S1/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "p = -5, q = -10, r = -2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "Load Flow, Fault Analysis & Stability",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q11",
+      "number": 11,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A closed loop system has the charactelistic equation given by s3 + Ks2 + (K + 2)s + 3 = 0. For this\nsystem to be stable, which one of the following conditions should be satisfied?",
+      "imageUrl": "/data/images/EE-2017-S1/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "o < K < 0.5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.5 < K < 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q12",
+      "number": 12,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 12\nCorrect : 1 Wrong : -0.33\nThe slope and level detector circuit in a CRO has a delay of 100 ns. The stalt-stop sweep generator\nhas a response time of 50 ns. In order to display correctly, a delay line of",
+      "imageUrl": "/data/images/EE-2017-S1/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "150 ns has to be inserted into the y-channel",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "150 ns has to be inselted into the x-channel",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "150 ns has to be inselted into both x and y channels",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "100 ns has to be inselted into both x and y channels",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electrical & Electronic Measurements",
+      "topic": "Bridges, Instruments & Error Analysis",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q13",
+      "number": 13,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 13\nThe Boolean expression AB + AC + BC simplifies to\nCorrect : 1 Wrong : -0.33",
+      "imageUrl": "/data/images/EE-2017-S1/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "AB + BC",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q14",
+      "number": 14,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 14\nCorrect : 1 Wrong : -0.33",
+      "imageUrl": "/data/images/EE-2017-S1/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q15",
+      "number": 15,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 15\nCorrect : 1 Wrong : -0.33\nFor the power semiconductor devices IGBT, MOSFET, Diode and Thyristor, which one of the\nfollowing statements is TRUE?",
+      "imageUrl": "/data/images/EE-2017-S1/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "All the four are majority canier devices.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "All the four are minority canier devices.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "IGBT and MOSFET are majority canier devices, whereas Diode and Thyristor are minority\ncanier devices.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "MOSFET is majority canier device, whereas IGBT, Diode, Thyristor are minority carrier\ndevices.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q16",
+      "number": 16,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 16\nConsider g(t) =\nwhere t E R.\n[to, othelwise\nCorrect : 1 Wrong : 0\nHere, [t] represents the largest integer less than or equal to t and [t] denotes the smallest integer\ngreater than or equal to t. The coefficient of the second hannonic component of the Fourier series\nrepresenting g(t) is",
+      "imageUrl": "/data/images/EE-2017-S1/q16.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q17",
+      "number": 17,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 17\nCorrect : 1 Wrong : 0\nLet I = C JJ xy2 dxdy, where R is the region shown in the figure and c = 6 x 10¯4. The value\nof I equals\n. (Give the answer up to two decimal places.)\n10\n2\n1\n5\nx",
+      "imageUrl": "/data/images/EE-2017-S1/q17.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.99 to 1.01",
+        "nat": [
+          {
+            "min": 0.99,
+            "max": 1.01
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q18",
+      "number": 18,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 18\nCorrect .\nThe power supplied by the 25 V source in the figure shown below is\n1\n25 v\n14 AI\nT\n•1 Wrong : O\n0.41",
+      "imageUrl": "/data/images/EE-2017-S1/q18.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "248 to 252",
+        "nat": [
+          {
+            "min": 248.0,
+            "max": 252.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q19",
+      "number": 19,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 19\nThe equivalent resistance between the terminals A and B is\n0.8 Q\nCorrect .\n•1 Wrong : o",
+      "imageUrl": "/data/images/EE-2017-S1/q19.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.9 to 3.1",
+        "nat": [
+          {
+            "min": 2.9,
+            "max": 3.1
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q20",
+      "number": 20,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 20\nCorrect : 1 Wrong : 0\nThe machine is operated from a 6.6 kV grid and draws current at unity power factor (UPF). The\nsynchronous reactance of the motor is 30 Q per phase. The load angle is 300. The power delivered\nto the motor in kW is\n. (Give the answer up to one decimal place).",
+      "imageUrl": "/data/images/EE-2017-S1/q20.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "835 to 842",
+        "nat": [
+          {
+            "min": 835.0,
+            "max": 842.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q21",
+      "number": 21,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 21\nCorrect : 1 Wrong : 0\nA 10-bus power system consists of four generator buses indexed as GI, G2, G3, G4 and six load\nbuses indexed as LI, L2, L3, L4, L5, L6. The generator-bus GI is considered as slack bus, and the\nload buses L3 and L4 are voltage controlled buses. The generator at bus G2 cannot supply the\nrequired reactive power demand, and hence it is operating at its maximum reactive power limit. The\nnumber of non-linear equations required for solving the load flow problem using Newton-Raphson\nmethod in polar fonn is",
+      "imageUrl": "/data/images/EE-2017-S1/q21.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "14 to 14",
+        "nat": [
+          {
+            "min": 14.0,
+            "max": 14.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "Load Flow, Fault Analysis & Stability",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q22",
+      "number": 22,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 22\nCorrect : 1 Wrong : 0\nConsider the unity feedback control system shown. The value of K that results in a phase margin of\nthe system to be 300 is\n(Give the answer up to fivo decimal places.)\nICe-S\nY(s)",
+      "imageUrl": "/data/images/EE-2017-S1/q22.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.01 to 1.06",
+        "nat": [
+          {
+            "min": 1.01,
+            "max": 1.06
+          }
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q23",
+      "number": 23,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 23\nCorrect : 1 Wrong : 0\nThe following measurements are obtained on a single phase load: V = 220 V 00, I = 5.0 A ± 1%\nand W = 555 W ± 2 00. If the power factor is calculated using these measurements, the worst case\nenor in the calculated power factor in percent is\n. (Give answer up to one decimal place.)",
+      "imageUrl": "/data/images/EE-2017-S1/q23.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4 to 4.1",
+        "nat": [
+          {
+            "min": 4.0,
+            "max": 4.1
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q24",
+      "number": 24,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "In the converter circuit shown below, the switches are controlled such that the load voltage vo (t) is\na 400 Hz square wave.\n220 v\nLOAD\nVo (t)\nThe RMS value of the fundamental component of vo (t) in volts is",
+      "imageUrl": "/data/images/EE-2017-S1/q24.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "196 to 200",
+        "nat": [
+          {
+            "min": 196.0,
+            "max": 200.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q25",
+      "number": 25,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Question Number : 25\nCorrect : 1 Wrong : 0\nA 3-phase voltage source invelter is supplied from a 600V DC source as shown in the figure below.\nFor a star connected resistive load of 20Q per phase, the load power for 1200 device conduction,\nin kW, is\n600 v\n20 Q",
+      "imageUrl": "/data/images/EE-2017-S1/q25.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8.5 to 9.5",
+        "nat": [
+          {
+            "min": 8.5,
+            "max": 9.5
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q26",
+      "number": 26,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": ")uestion Number : 26\nA function f (x) is defined as f (x)\nCorrect : 2 Wrong : -0.66\n, where x E R. lumich one of the\nInx+ax +bx, x 21\nfollowing statements is TRUE?",
+      "imageUrl": "/data/images/EE-2017-S1/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "f (x) is NOT differentiable at x = I for any values of a and b.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "f (x) is differentiable at x = 1 for the unique values of a and b.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "f (x) is differentiable at x = I for all values of a and b such thata +b",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "f (x) is differentiable at x = I for all values of a and b.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q27",
+      "number": 27,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": ")uestion Number : 27\nCorrect : 2 Wrong : -0.66\ndv\nConsider the differential equation (t2 5ty =sin(t) with y (l) = 2m There exists a\ndt\nunique solution for this differential equation when t belongs to the inteneal",
+      "imageUrl": "/data/images/EE-2017-S1/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(-10, 10)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(-10, 2)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(0, 10)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q28",
+      "number": 28,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": ")uestion Number : 28\nConsider the line integral I =\nbelow.\nThe value of I is\nCorrect : 2 Wrong : -0.66\nwhere : = x + iy . The line C is shown in the figure\nJ c (x 2 + iy2)d: ,\n(0,0)\n1",
+      "imageUrl": "/data/images/EE-2017-S1/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q29",
+      "number": 29,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 29\nCorrect : 2 Wrong : -0.66\nTwo passive two-polt nefivorks are connected in cascade as shown in figure. A voltage source is\nconnected at port 1.\nPort 1\nGiven\nT\" o-port\nnetuork I\n12\nPort 2\nVI =AIV2+B112\n11 + D112\n= A 2173 + B213\n12 + D213\n13\nTwo-port\nnetwork 2\nPort 3\nA1, Bl, Cl, DI, .42, B2, C2, and D2 are the generalized circuit constants. If the Thevenin equivalent\ncircuit at polt 3 consists of a voltage source VT and an impedance ZT, connected in series, then",
+      "imageUrl": "/data/images/EE-2017-S1/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "VT -",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "= AIA2+BIC2'",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "VT —\nAIB2+BID2\nAIB2+BID2\nA 1 +142",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "VT = AIA2+BIC2\nAIB2+BID2\nAIB2+BID2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q30",
+      "number": 30,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 30\nCorrect : 2 Wrong : -0.66\nLet a causal LTI system be characterized by the following differential equation, with initial rest\ncondition\nd2y dy\ndx(t)\ndt2 + 10y(t) = 4x(t) + 5\ndt\ndt\nwhere, x(t) and y(t) are the input and output respectively. The impulse response of the system is\n(u(t) is the unit step function)",
+      "imageUrl": "/data/images/EE-2017-S1/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2e 2tu(t) — 7e stu(t)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "—2e 2tu(t) + 7e stu(t)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7e 2tu(t) — 2e 5tu(t)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "—7e 2tu(t) + 2e 5tu(t)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q31",
+      "number": 31,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let the signal\nk\nx(t) =\n2000\nbe passed through an LTI system with frequency response H(o), as given in the figure below\n1\n-50007t\nThe Fourier series representation of the output is given as",
+      "imageUrl": "/data/images/EE-2017-S1/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4000 + + 4000 cos(4000xt)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2000 + + 2000 cos(4000 rt)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4000 cos(2000xt)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2000cos(2000rt)\n5000n",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q32",
+      "number": 32,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": ")uestion Number : 32\nCorrect : 2 Wrong : -0.66",
+      "imageUrl": "/data/images/EE-2017-S1/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q33",
+      "number": 33,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 3\nCorrect : 2 Wrong : -0.66\nThe transfer function of the system whose state-space equations are given below is:\n1\n2\n(s -2s-2)\n(s—4)",
+      "imageUrl": "/data/images/EE-2017-S1/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2 Xl(t)\n+ [21] u(t)\n0 X2(t)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(s2 —s—4)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q34",
+      "number": 34,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 34\nCorrect : 2 Wrong : -0.66",
+      "imageUrl": "/data/images/EE-2017-S1/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q35",
+      "number": 35,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 35\nCorrect : 2 Wrong : -0.66\nThe approximate transfer characteristic for the circuit shown below with an ideal operational\namplifier and diode will be\nvo\nvo",
+      "imageUrl": "/data/images/EE-2017-S1/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Vin\nVin\nVin\nvss\n-vss\nvo",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "vo\nVin\nVin",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q36",
+      "number": 36,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 36\nCorrect : 2 Wrong : -0.66\nThe output expression for the Kamaugh map shown below is\nCD\n00\n11\n10",
+      "imageUrl": "/data/images/EE-2017-S1/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "BD + BCD",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "BD + ABC\noo 01 11 10\n000()\nuuuu",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Bb + ABC",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q37",
+      "number": 37,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 37\nCorrect : 2 Wrong : -0.66\nThe logical gate implemented using the circuit shown below where, VI and V2 are inputs (with 0 V\nas digital 0 and 5 V as digital l) and VOUT is the output, is",
+      "imageUrl": "/data/images/EE-2017-S1/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "NOT\nVI",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "NOR\nQI",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "NAND",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "XOR",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q38",
+      "number": 38,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 38\nCorrect : 2 Wrong : -0.66\nThe input voltage VD c of the buck-boost convelter shown below valies from 32 V to 72 V.\nAssume that all components are ideal, inductor cun•ent is continuous, and output voltage is ripple\nfree. The range of duty ratio D of the convelter for which the magnitude of the steady-state output\nvoltage remains constant at 48 V is\nc\nDC\n3\n5\n3\n4",
+      "imageUrl": "/data/images/EE-2017-S1/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2\n3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q39",
+      "number": 39,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 39\nCorrect : 2 Wrong : -0.66\nA load is supplied by a 230 V, 50 Hz source. The active power P and the reactive power Q\nconsumed by the load are such that 1 kWÉP 2 kW and 1 k VAR CQ 2k VAR A capacitor\nconnected across the load for power factor colTection generates 1 k VAR reactive power. The worst\ncase power factor after power factor correction is",
+      "imageUrl": "/data/images/EE-2017-S1/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.447 lag",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.707 lag",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.894 lag",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q40",
+      "number": 40,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question INumDer : 4\nThe bus admittance matrix for a power system netvvork is\ncorrect\n: z wrong : -u.OO\n-j39.9\nj20\nj20\nj20\nj20\n—j39.9\nj20 pu.\nj20\n¯j39.9\nThere is a transmission line, connected between buses 1 and 3, which is represented by the circuit\nshown in figure.\nReactance\nis 0.05 pu\nSusceptance\nis 0.05 pu\nSusceptance\nis 0.05 pu\nIf this transmission line is removed from service, what is the modified bus admittance matlix?",
+      "imageUrl": "/data/images/EE-2017-S1/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "-ji9.9\nj20\n0\n-ji9.95\nj20\no\nj20\n¯j39.9\nj20\nj20\n—j39.9\nj20\nj20 pu\n—j19.9\nj20 pu\n—ji9.95",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "-j39.95\nj20\no\n—ji9.95\nj20\nj20\nj20\n—j39.9\nj20\nj20\n—j39.9\nj20\nj20 pu\n-j39.95\nj20\nj20 pu\n-ji9.95",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q41",
+      "number": 41,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 41\nCorrect : 2 Wrong : -0.66\nThe switch in the figure below was closed for a long time. It is opened at t = 0. The cun•ent in the\ninductor of 2 H for t 2 0, is",
+      "imageUrl": "/data/images/EE-2017-S1/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.5e-4t",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5e-4t",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.5e—O.25t",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5e—O.25t",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q42",
+      "number": 42,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 42\nCorrect : 2 Wrong : 0\nOnly one of the real roots of f (x) = x 6 —x —l lies in the intercal I x 2 and bisection method\nis used to find its value. For achieving an accuracy of 0.001 , the required minimum number of\niterations is",
+      "imageUrl": "/data/images/EE-2017-S1/q42.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10 to 10",
+        "nat": [
+          {
+            "min": 10.0,
+            "max": 10.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q43",
+      "number": 43,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 43\nCorrect : 2 Wrong : 0\nIn the circuit sli0'M1 below, the maximum power transfened to the resistor R is",
+      "imageUrl": "/data/images/EE-2017-S1/q43.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3.1",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.1
+          }
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q44",
+      "number": 44,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 44\nCorrect : 2 Wrong : 0\nThe magnitude of magnetic flux density (B) in micro Teslas (gT), at the center of a loop of wire\nwound as a regular hexagon of side length 1 m canying a cun•ent (1=1 A), and placed in vacuum as\nshown in the figure is\n(Give the answer up to two decimal places.)",
+      "imageUrl": "/data/images/EE-2017-S1/q44.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.65 to 0.75",
+        "nat": [
+          {
+            "min": 0.65,
+            "max": 0.75
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q45",
+      "number": 45,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 45\nCorrect : 2 Wrong : 0\nA 375 W, 230 V, 50 Hz, capacitor stalt single-phase induction motor has the following constants\nm = (12.50 +j15.75)Q (main winding),\nfor the main and auxilimy windings (at stalting): Z\nZa = (24.50 + j 12.75) Q (auxilia1Y winding). Neglecting the magnetizing branch, the value of the\ncapacitance (in IIF) to be added in series with the auxilia1Y winding to obtain maximum torque at\nstarting is",
+      "imageUrl": "/data/images/EE-2017-S1/q45.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "145 to 155",
+        "nat": [
+          {
+            "min": 145.0,
+            "max": 155.0
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q46",
+      "number": 46,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 46\nCorrect : 2 Wrong : 0\nTwo parallel connected, three-phase, 50Hz, 1 1 k V, star-connected synchronous machines A and B,\nare operating as synchronous condensers. They together supply 50 MVAR to a 11 kV glicl. CulTent\nsupplied by both the machines are equal. Synchronous reactances of machine A and machine B are\nIQ and 3Q, respectively. Assuming the magnetic circuit to be linear, the ratio of excitation cun•ent\nof machine A to that of machine B is\n. (Give the answer up to two decimal places.)",
+      "imageUrl": "/data/images/EE-2017-S1/q46.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.7 to 0.79",
+        "nat": [
+          {
+            "min": 0.7,
+            "max": 0.79
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q47",
+      "number": 47,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 47\nCorrect : 2 Wrong : 0\nA 220 V DC selies motor nms drawing a cun•ent of 30 A from the supply. Annature and field\ncircuit resistances are 0.4 Q and 0.1 Q, respectively. The load torque varies as the square of the\nspeed. The flux in the motor may be taken as being propoltional to the annature cun•ent. To reduce\nthe speed of the motor by 50%, the resistance in ohms that should be added in series with the\nannature is\n. (Give the answer up to two decimal places.)",
+      "imageUrl": "/data/images/EE-2017-S1/q47.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9.5 to 12",
+        "nat": [
+          {
+            "min": 9.5,
+            "max": 12.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q48",
+      "number": 48,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 48\nCorrect : 2 Wrong : 0\nA three-phase, three winding A/A/Y (1.1 kV/6.6 kV/400 V) transfonner is energized from AC\nmains at the 1.1 kV side. It supplies 900 kVA load at 0.8 power factor lag from the 6.6 kV winding\nand 300 kVA load at 0.6 power factor lag from the 400 V winding. The FXIS line cun•ent in ampere\ndrawn by the 1.1 kV winding from the mains is\n(Give the answer up to one decimal\nplace.)",
+      "imageUrl": "/data/images/EE-2017-S1/q48.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "620 to 630",
+        "nat": [
+          {
+            "min": 620.0,
+            "max": 630.0
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q49",
+      "number": 49,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 49\nCorrect : 2 Wrong : 0\nA separately excited DC generator supplies 150 A to a 145 V DC grid. The generator is nmning at\nSOO RPM. The annature resistance of the generator is 0. IQ . If the speed of the generator is\nincreased to 1000 RPM, the cun•ent in amperes supplied by the generator to the DC grid is\n. (Give the answer up to one decimal place.)",
+      "imageUrl": "/data/images/EE-2017-S1/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "548 to 552",
+        "nat": [
+          {
+            "min": 548.0,
+            "max": 552.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q50",
+      "number": 50,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 50\nCorrect : 2 Wrong : 0\nFor a system having transfer function G(s) =\n, a unit step input is applied at time t = O. The\nvalue of the response of the system at t = 1.5 sec (rounded off to three decimal places) is",
+      "imageUrl": "/data/images/EE-2017-S1/q50.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.550 to 0.556",
+        "nat": [
+          {
+            "min": 0.55,
+            "max": 0.556
+          }
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q51",
+      "number": 51,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 51\nCorrect : 2 Wrong : 0\nConsider a causal and stable LTI system with rational transfer fimction H(z), whose colTesponding\n5\nimpulse response begins at n = 0. Fulthermore, H(l) = —\n4\nThe poles of H(z) are\n= 1,2,3,4. The zeros of H(z) are all at z = 0. Let g[n] = jnh[n].\n1\n= —exp(j\nThe value of g [8] equals\n. (Give the answer up to three decimal places.)",
+      "imageUrl": "/data/images/EE-2017-S1/q51.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.09 to 0.1",
+        "nat": [
+          {
+            "min": 0.09,
+            "max": 0.1
+          }
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q52",
+      "number": 52,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 52\nCorrect : 2 Wrong : 0\nThe circuit shown in the figure uses matched transistors with a thennal voltage VT = 25 mV. The\nbase cun•ents of the transistors are negligible. The value of the resistance R in kQ that is required\nto provide 1 PA bias current for the differential amplifier block shown is\nanswer up to one decimal place.)\n12 Y\nDifferential\nAmplifier\n-12 v\n(Give the",
+      "imageUrl": "/data/images/EE-2017-S1/q52.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "170 to 174",
+        "nat": [
+          {
+            "min": 170.0,
+            "max": 174.0
+          }
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q53",
+      "number": 53,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 53\nCorrect : 2 Wrong : 0",
+      "imageUrl": "/data/images/EE-2017-S1/q53.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "220 to 230",
+        "nat": [
+          {
+            "min": 220.0,
+            "max": 230.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q54",
+      "number": 54,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 54\nCorrect : 2 Wrong : 0\nThe positive, negative, and zero sequence reactances of a wye-connected synchronous generator are\n0.2 pu, 0.2 pu, and 0.1 pu, respectively. The generator is on open circuit with a terminal voltage of\n1 pu. The minimum value of the inductive reactance, in pu, required to be connected between\nneutral and ground so that the fault cunent does not exceed 3.75 pu if a single line to ground fault\noccurs at the tenninals is\n(assume fault impedance to be zero). (Give the answer up to one\ndecimal place.)",
+      "imageUrl": "/data/images/EE-2017-S1/q54.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.1 to 0.1",
+        "nat": [
+          {
+            "min": 0.1,
+            "max": 0.1
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q55",
+      "number": 55,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Question Number : 55\nCorrect : 2 Wrong : 0\nThe figure shows the single line diagram of a power system with a double circuit transmission line.\nThe expression for electrical power is 1.5 sin 6, where 5 is the rotor angle. The system is operating\nat the stable equilibrium point with mechanical power equal to 1 pu. If one of the transmission line\ncircuits is removed, the maximum value of 6, as the rotor swmgs, is 1.221 radian. Ifthe expression\nfor electlical power with one transmission line circuit removed is Pmax sin 6, the value of Pm , in\n. (Give the answer up to three decimal places.)\npu is",
+      "imageUrl": "/data/images/EE-2017-S1/q55.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.20 to 1.24",
+        "nat": [
+          {
+            "min": 1.2,
+            "max": 1.24
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q56",
+      "number": 56,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 56\nCorrect : 1 Wrong : -0.33\nAfter Rajendra Chola retumed from his voyage to Indonesia, he\nThanjmur.",
+      "imageUrl": "/data/images/EE-2017-S1/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "was wishing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "is wishing",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "wished\nto visit the temple in",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "had wished",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q57",
+      "number": 57,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 57\nCorrect : 1 Wrong : -0.33\nResearch in the workplace reveals that people work for many reasons",
+      "imageUrl": "/data/images/EE-2017-S1/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "money beside",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "beside money",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "money besides",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "besides money",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q58",
+      "number": 58,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 58\nCorrect : 1 Wrong : -0.33\nRahul. Murali. Srinivas and Arul are seated around a squale table. Rahul is sitting to the left of\nMurali. Srinivas is sitting to the right of Anil. of the following pails are seated opposite each\nother?",
+      "imageUrl": "/data/images/EE-2017-S1/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Rahul and Murali",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Srinivas and Arul",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Srinivas and Murali",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Srinivas and Rahul",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q59",
+      "number": 59,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 59\nFind the smallest munber y such that y x 162 is a perfect cube.",
+      "imageUrl": "/data/images/EE-2017-S1/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "24",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "27",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "32\nCorrect : 1 Wrong : -0.33",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "36",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q60",
+      "number": 60,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Question Number : 60\nThe probability that a k-digit number does NOT contain the digits 0. 5. or 9 is",
+      "imageUrl": "/data/images/EE-2017-S1/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.3k",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.6k",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.7k\nCorrect : 1 Wrong : -0.33",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.9k",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q61",
+      "number": 61,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 61\nCorrect : 2 Wrong : -0.66\n\"The hold of the nationalist imagination on our colonial past is such that anything inadequately or\nImproperly nationalist is just not history.\"\nWllich of the following statements best reflects the author's opinion?",
+      "imageUrl": "/data/images/EE-2017-S1/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Nationalists are highly imaginative.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "History is viewed through the filter of nationalism.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Our colonial past never happened.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Nationalism has to be both adequately and properly imagined.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q62",
+      "number": 62,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 62\nCorrect : 2 Wrong : -0.66\nSix people are seated around a circular table. There are at least two men and two women. There are\nat least three right-handed persons. Every woman has a left-handed person to her immediate right.\nNone of the women are right-handed. The number of women at the table is",
+      "imageUrl": "/data/images/EE-2017-S1/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Cannot be determined",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q63",
+      "number": 63,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 63\n(x+y)—lx—yl\nThe expression\nis equal to\n2",
+      "imageUrl": "/data/images/EE-2017-S1/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "the maximum ofx and\nCorrect : 2 Wrong : -0.66",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "the minimum of x and y",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "none of the above",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q64",
+      "number": 64,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 64\nCorrect : 2 Wrong : -0.66\nAlun. Gulab. Neel and Shweta must choose one shirt each from a pile of four shirts coloured red.\npink. blue and white respectively. Arun dislikes the colour red and Shweta dislikes the colour\nwhite. Gulab and Neel like all the colours. In how many different ways can they choose the shirts\nso that no one has a shiit with a colour he or she dislikes?",
+      "imageUrl": "/data/images/EE-2017-S1/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "21",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "18",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "16",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "EE-2017-S1-Q65",
+      "number": 65,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Question Number : 65\nCorrect : 2 Wrong : 0.66\nA contour line joins locations having the same height above the mean sea level. The following is a\ncontour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot. If in a\nflood. the water level rises to 525 m, which of the villages P, Q, R, S, T get submerged?\nA60\n550\n600\nTo\n500",
+      "imageUrl": "/data/images/EE-2017-S1/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    }
+  ]
+}

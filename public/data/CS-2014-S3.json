@@ -1,0 +1,2707 @@
+{
+  "id": "CS-2014-S3",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2014,
+  "setLabel": "Set 3 (Session 9)",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "CS-2014-S3-Q03",
+      "CS-2014-S3-Q09",
+      "CS-2014-S3-Q12",
+      "CS-2014-S3-Q13",
+      "CS-2014-S3-Q14",
+      "CS-2014-S3-Q16",
+      "CS-2014-S3-Q17",
+      "CS-2014-S3-Q20",
+      "CS-2014-S3-Q25",
+      "CS-2014-S3-Q31",
+      "CS-2014-S3-Q32",
+      "CS-2014-S3-Q35",
+      "CS-2014-S3-Q46",
+      "CS-2014-S3-Q47",
+      "CS-2014-S3-Q48",
+      "CS-2014-S3-Q49",
+      "CS-2014-S3-Q50",
+      "CS-2014-S3-Q55",
+      "CS-2014-S3-Q56",
+      "CS-2014-S3-Q57",
+      "CS-2014-S3-Q58",
+      "CS-2014-S3-Q59",
+      "CS-2014-S3-Q60",
+      "CS-2014-S3-Q61",
+      "CS-2014-S3-Q62",
+      "CS-2014-S3-Q65"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "CS-2014-S3-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "W hile trying to collect an envelope from under the table, Mr. X fell down and\nI                                                         II                           III\nwas losing consciousness.\nIV\nWhich one of the above underlined parts of the sentence is NOT appropriate?",
+      "imageUrl": "/data/images/CS-2014-S3/q01.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "I",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "II",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "III",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "IV",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "I f she _______________ how to calibrate the instrument, she _______________ done the\nexperiment.",
+      "imageUrl": "/data/images/CS-2014-S3/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S3/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "sticky",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "well-connected",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "rambling",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "friendly",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.71,
+      "confidenceReasons": [
+        "short_or_empty_stem"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "W hich number does not belong in the series below?",
+      "imageUrl": "/data/images/CS-2014-S3/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T he table below has question-wise data on the pEerformance of students in an examination. The\nT\nmarks for each question are also listed. There is no negative or partial marking in the examination.\n1 2 A21 17 6\nAnswered Answered Not\nQ No. Marks\nCorrectly Wrongly Attempted\n3 G2 23 18 3\n2 3 15 27 2\n(",
+      "imageUrl": "/data/images/CS-2014-S3/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.34",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.74",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3.02",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3.91\nWhat is the average of the marks obtained by the class in the examination?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A  dance programme is scheduled for 10.00 a.m.  Some students are participating in the programme\nGinstruction you think that is appropriate for this is\nand they need to come an hour earlier than the start of the event. These students should be\naccompanied by a parent.  Other students and parents should come in time for the programme.  The",
+      "imageUrl": "/data/images/CS-2014-S3/q06.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Students should come at 9.00 a.m. and parents should come at 10.00 a.m.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Participating students should come at 9.00 a.m. accompanied by a parent, and other parents\nand students should come by 10.00 a.m.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Students who are not participating should come by 10.00 a.m. and they should not bring their\nparents.  Participating students should come at 9.00 a.m.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Participating students should come before 9.00 a.m.  Parents who accompany them should\ncome at 9.00 a.m.  All others should come at 10.00 a.m.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "B y the beginning of the 20th century, several hypotheses were being proposed, suggesting a\nparadigm shift in our understanding of the universe. However, the clinching evidence was provided\nby experimental measurements of the position of a star which was directly behind our sun.\nWhich of the following inference(s) may be drawn from the above passage?\n(i) Our understanding of the universe changes based on the positions of stars\n(ii) Paradigm shifts usually occur at the beginning of centuries\n(iii) Stars are important objects in the universe\n(iv) Experimental evidence was important in confirming this paradigm shift",
+      "imageUrl": "/data/images/CS-2014-S3/q07.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "(i), (ii) and (iv)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(iii) only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(i) and (iv)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(iv) only",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "T he Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international\ncomparison, the GDP is compared in US Dollars (USD) after conversion based on the market\nexchange rate.  During the period 2012-2013 the exchange rate for the USD increased from\nRs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013",
+      "imageUrl": "/data/images/CS-2014-S3/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S3/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "decreased by 20%",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "decreased by 11%\nT he ratio of male to female students in a college for five y ears is plotted in the following line graph.\n2012 to male students in 2011? E\nIf the number of female students in 2011 and 2012 is equal, what is the ratio of male students in\nT\nA\nG\n(\n9\n0\nA",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "C onsider the equation: (7526)8 − (Y)8 = (4364)8 , where (X)N stands for X to the base N. Find Y.",
+      "imageUrl": "/data/images/CS-2014-S3/q10.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1634",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1737",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3142",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3162",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q11",
+      "number": 1,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following  statements:\nP: Good mobile phones are not cheap\nQ: Cheap mobile phones are not good\nL: P implies Q\nM: Q implies P\nWhich one of the following about L, M, and N is CORRECT?  )\nN: P is equivalent to Q\n4",
+      "imageUrl": "/data/images/CS-2014-S3/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only L is TRUE.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only N is TRUE.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q12",
+      "number": 2,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S3/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "For any subsets ? and ? of ?, |?(? ∪ ?)| = |?(?)| + |?(?)|",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "L, M and N are TRUE.\nLet ? and ? be finite sets and ?: ? → ? be a function. W hich one of the following statements is\nE\nTRUE?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.14,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q13",
+      "number": 3,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Let ? be a group with 15 eleGments. Let ? be a subgroup of ?. It is known  that ? ≠ ? and that the\nsize of  ? is at least 4.  The size of  ? is __________.",
+      "imageUrl": "/data/images/CS-2014-S3/q13.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5 to 5",
+        "nat": [
+          {
+            "min": 5.0,
+            "max": 5.0
+          }
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q14",
+      "number": 4,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which o0ne of the following statements is TRUE about every ? × ? matrix with only real\nS\neigenvalues?\nC        of its eigenvalues is negative.",
+      "imageUrl": "/data/images/CS-2014-S3/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "If the trace of the matrix is positive and the determinant of the matrix is negative, at least one",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "If the trace of the matrix is positive, all its eigenvalues are positive.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "If the determinant of the matrix is positive, all its eigenvalues are positive.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "If the product of the trace and determinant of the matrix is positive, all its eigenvalues are\npositive.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.66,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q15",
+      "number": 5,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "If V1 and V2 are 4-dimensional subspaces of a 6-dimensional vector space V, then the smallest\npossible dimension of  V1 ∩ V2   is ______.",
+      "imageUrl": "/data/images/CS-2014-S3/q15.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2 to 2",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Vector Spaces & Rank",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q16",
+      "number": 6,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "If   ??? |? sin ?| ?? = ??, then the value of ? is equal to ______ .\n?",
+      "imageUrl": "/data/images/CS-2014-S3/q16.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4 to 4",
+        "nat": [
+          {
+            "min": 4.0,
+            "max": 4.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q17",
+      "number": 7,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following minterm expression for F:\n)\n? (?, ?, ?, ?) = ? 0, 2, 5, 7, 8, 10, 13, 15\n4\nThe minterms 2, 7, 8 and 13 are ‘do not care’ terms. The minimal sum-of-products form for F is",
+      "imageUrl": "/data/images/CS-2014-S3/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "??̅ + ??? 1\n0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "???̅ + ??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?????̅ + ????̅ + ???? + ???",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q18",
+      "number": 8,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following combinational function block involving four Boolean variables x, y, a,\n```text\nf (x, y, a, b) T\n        else y = b; A\n{\n        if (x is 1) y = a;\n}\n```\nWhich one of the following digital logic blocks is the most suitable for implementing this function?",
+      "imageUrl": "/data/images/CS-2014-S3/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q19",
+      "number": 9,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the fo3llowing processors (ns stands for nanoseconds). Assume that the pipeline registers\n0\nhave zero latency.\nPS2: Four-stage pipeline with stage latencies 1 ns, 1.5 ns, 1.5 ns, 1.5 ns.\nP1: Four-stage pipeline with stage latencies 1 ns, 2 ns, 2 ns, 1 ns.\nC\nP3: Five-stage pipeline with stage latencies 0.5 ns, 1 ns, 1 ns, 0.6 ns, 1 ns.\nP4: Five-stage pipeline with stage latencies 0.5 ns, 0.5 ns, 1 ns, 1 ns, 1.1 ns.\nWhich processor has the highest peak clock frequency?",
+      "imageUrl": "/data/images/CS-2014-S3/q19.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "P1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "P3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q20",
+      "number": 10,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Lett A be a squaare matrix of size ? × ?. Consider thhe followingg pseudocodee. What is thhe expected\nouttput?\n```text\nC = 1000;\nfor i = 1 to nn do\n    for j = 1 too n do\n      {\n        TTemp = A[[i][j] + C;\n        AA[i][j]= A[j][i];\n        AA[j][i] == Temp – C;\n    }\n        ooutput (AA[i][j]); )\nfor i = 1 to nn do\n                                                                4\n    for j = 1 too n do\n                                                        1\n```",
+      "imageUrl": "/data/images/CS-2014-S3/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ")  The matrixx A itself",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": ")  Transpose of the matrixx A\n2\nof A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": ")  Adding 1000 to the uppeer diagonal eelements and subtracting 1000 from lowwer diagonall elements",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": ")  None of the above",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.52,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q21",
+      "number": 11,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Thee minimumm number of arithmettic operatioons requiredd to evaluuate  the polynomial\n_______.",
+      "imageUrl": "/data/images/CS-2014-S3/q21.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "7 to 7",
+        "nat": [
+          {
+            "min": 7.0,
+            "max": 7.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q22",
+      "number": 12,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Connsider the following rootted tree with the vertex laabeled P as thhe root:\n(\n3\n0\nS\nC\nThee order in whhich the nodees are visitedd during an inn-order traveersal of the trree is",
+      "imageUrl": "/data/images/CS-2014-S3/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ")   SQPTRWWUV",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": ")   SQPTUWWRV",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": ")   SQPTWUUVR",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": ")   SQPTRUWWV",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q23",
+      "number": 13,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Suppose depth first search is executed on the graph below starting at some unknown vertex.\nAssume that a recursive call to visit a vertex is made only after first checking that the vertex\nhas not been visited earlier.  Then the maximum possible recursion depth (including the\ninitial call)  is  _________.",
+      "imageUrl": "/data/images/CS-2014-S3/q23.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "19 to 19",
+        "nat": [
+          {
+            "min": 19.0,
+            "max": 19.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q24",
+      "number": 14,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "element of the array as the pivot. Then the tightest upper bound for the worst case performance is",
+      "imageUrl": "/data/images/CS-2014-S3/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q25",
+      "number": 15,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "(A) ?(??) (B) ?(? log ?) (C)  Θ(? log ?) (D)  ?(??)\nThe length of the shortest string NOT in the langEuage (over Σ = {?, ?}) of the following regular\nexpression is ______________.",
+      "imageUrl": "/data/images/CS-2014-S3/q25.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q26",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let Σ be a finite non-emptGy alphabet and let 2∑∗  be the power set of Σ*.  Which one of the\n(\nfollowing is TRUE?",
+      "imageUrl": "/data/images/CS-2014-S3/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both 2∑∗ and Σ* are countable",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2∑∗ is countable and Σ* is uncountable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q27",
+      "number": 17,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "OSne of the purposes of using intermediate code in compilers is to\nC(B)  improve error recovery and error reporting.",
+      "imageUrl": "/data/images/CS-2014-S3/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "make parsing and semantic analysis simpler.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "increase the chances of reusing the machine-independent code optimizer in other compilers.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "improve the register allocation.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q28",
+      "number": 18,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which of the following statements are CORRECT?\n1) Static allocation of all data areas by a compiler makes it impossible to implement recursion.\n2) Automatic garbage collection is essential to implement recursion.\n3) Dynamic allocation of activation records is essential to implement recursion.\n4) Both heap and stack are essential to implement recursion.",
+      "imageUrl": "/data/images/CS-2014-S3/q28.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 and 2 only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 and 3 only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3 and 4 only",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1 and 3 only",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q29",
+      "number": 19,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": ")\nIn the context of modular software design, which one of the following combinations is desirable?",
+      "imageUrl": "/data/images/CS-2014-S3/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "High cohesion and high coupling",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "High cohesion and low coupling 4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Low cohesion and low coupling",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q30",
+      "number": 20,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently\nthe total number of page faults that will occur while pr ocessing the page reference string given\nUsed (LRU) page replacement policy. Assume that all the page frames are initially empty. What is\n4,  7,  6,  1,  7,  E6,  1,  2,  7,  2\nbelow?",
+      "imageUrl": "/data/images/CS-2014-S3/q30.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6 to 6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q31",
+      "number": 21,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "attributes in ??   G\nWhat is the optimized version of the relation algebra expression ???(???(???(???(?)))), where\n?1, ?2 are sets of attributes in ? with ?1⊂?2 and ?1, ?2 are Boolean expressions based on the\n(",
+      "imageUrl": "/data/images/CS-2014-S3/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "???(?(??⋀??)(?))",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "???(?(??⋁??)(?) )",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "???(?(??⋀3??)(?))",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "???(?(??⋁??)(?))",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q32",
+      "number": 22,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "C\nA prime attribute of a relation scheme ? is an attribute that appears",
+      "imageUrl": "/data/images/CS-2014-S3/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "in all candidate keys of  ?.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "in some candidate key of  ?.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "in a foreign key of  ?.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "only in the primary key of  ?.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q33",
+      "number": 23,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the following pairs of OSI protocol layer/sub-layer and its functionality, the INCORRECT pair\nis",
+      "imageUrl": "/data/images/CS-2014-S3/q33.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Network layer and Routing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Data Link Layer and Bit synchronization",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Transport layer and End-to-end process communication",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Medium Access Control sub-layer and Channel sharing",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q34",
+      "number": 24,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A bit-stuffing based framing protocol uses an 8-bit delimiter pattern of 01111110. If the output\n4",
+      "imageUrl": "/data/images/CS-2014-S3/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0111110100",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0111111101",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q35",
+      "number": 25,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2014-S3/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(i) only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(i) and (ii) only A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(ii) and (iii) only\n(",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0111111111\nHost A (on TCP/IP v4 network A) sends an IP datagram  D to host B (also on TCP/IP v4 network\nfollowing IP header field(s) may be different from Ethat of the original datagram D?\nB). Assume that no error occurred during the transmission of D. When D reaches B, which of the\nT\n(i) TTL   (ii) Checksum  (iii) Fragment Offset\n(i), (ii) and (iii) G",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.71,
+      "confidenceReasons": [
+        "short_or_empty_stem"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q36",
+      "number": 26,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "An IP router implementing Classless Inter-domain Routing (CIDR) receives a packet with address\nC Prefix\nOutput Interface\nIdentifier\n131.16.0.0/ 12 3\n131.28.0.0/ 14 5\n131.19.0.0/ 16 2\n131.22.0.0/ 15 1\nThe identifier of the output interface on which this packet will be forwarded is  ______.",
+      "imageUrl": "/data/images/CS-2014-S3/q36.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1 to 1",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q37",
+      "number": 27,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Every host in an IPv4 network has a 1-second resolution real-time clock with battery backup. Each\nhost needs to generate up to 1000 unique identifiers per second. Assume that each host has a\nglobally unique IPv4 address. Design a 50-bit globally unique ID for this purpose. After what\nperiod (in seconds) will the identifiers generated by a host wrap around?",
+      "imageUrl": "/data/images/CS-2014-S3/q37.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "256 to 256",
+        "nat": [
+          {
+            "min": 256.0,
+            "max": 256.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q38",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "An IP router with a Maximum Transmission Unit (MTU) of 1500 bytes has received an IP packet\nof size 4404 bytes with an IP header of length 20 bytes. The values of the  relevant fields in the\nheader of the third IP fragment  generated by the router for this packet are\n)\n4",
+      "imageUrl": "/data/images/CS-2014-S3/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "MF bit: 0, Datagram Length: 1444; Offset: 370",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "MF bit: 1, Datagram Length: 1424; Offset: 185",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "MF bit: 1, Datagram Length: 1500; Offset: 370",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q39",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "```text\nT1: r1(X); r1(Z); w1(X); w1(Z) 2\n```\nConsider the transactions T1, T2, and T3 and the schedules S1 and S2 given below.\n```text\nT2: r2(Y); r2(Z); w2(Z)\n                                                    E\nT3: r3(Y); r3(X); w3(Y)\n                                              T\nS1: r1(X); r3(Y); r3(X); r2(Y); r2(Z); w3(Y); w2(Z); r1(Z); w1(X); w1(Z)\nS2: r1(X); r3(Y); r2(Y); r3(X); r1(Z); r2(Z); w3(Y); w1(X); w2(Z); w1(Z)\n                                      A\n```\nWhich one of the following statements about the schedules is TRUE?",
+      "imageUrl": "/data/images/CS-2014-S3/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only S1 is conflict-serializable.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only S2 is conflict-serializable.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q40",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the re3lational schema given below, where eId of the relation dependent is a foreign\nassociate0d dependent in the dependent relation.\nkey referring to empId of the relation employee. Assume that every employee has at least one\n```text\neSmployee (empId, empName, empAge)\n```\nC\n```text\ndependent(depId, eId, depName, depAge)\n```\nConsider the following relational algebra query:\n```text\n∏empId(employee)-∏empId(employee⋈(empId = eID)∧(empAge  ≤ depAge)dependent)\n```\nThe above query evaluates to the set of empIds of employees whose age is greater than that of",
+      "imageUrl": "/data/images/CS-2014-S3/q40.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "some dependent.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "all dependents.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "some of his/her dependents.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "all of his/her dependents.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q41",
+      "number": 31,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A system contains three programs and each requires three tape units for its operation. The\nminimum number of tape units which the system must have such that deadlocks never arise\nis _________.",
+      "imageUrl": "/data/images/CS-2014-S3/q41.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "7 to 7",
+        "nat": [
+          {
+            "min": 7.0,
+            "max": 7.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q42",
+      "number": 32,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "An operating system uses shortest remaining time first scheduling algorithm for pre-emptive\nscheduling of processes. Consider the following set of processes with their arrival times and CPU\nburst times (in milliseconds):\n)\nProcess Arrival Time Burst Time\nP3 3 6 4\nP1 0 12\nP2 2 4\n1\nP4 8 5\nThe average waiting time (in milliseconds) of the processes is _________.",
+      "imageUrl": "/data/images/CS-2014-S3/q42.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5.5 to 5.5",
+        "nat": [
+          {
+            "min": 5.5,
+            "max": 5.5
+          }
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q43",
+      "number": 33,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a paging hardware with a TLB. Assume that the entire page table and all the pages are  in\nphysical memory. If the TLB hit ratio is 0.6, the effective memory access time (in milliseconds) is",
+      "imageUrl": "/data/images/CS-2014-S3/q43.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "122 to 122",
+        "nat": [
+          {
+            "min": 122.0,
+            "max": 122.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q44",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the basic block given below.\n```text\nd = b + c G\na = b + c\nc = a + d\na = e + b (\ne = d - b\n```\nblock respectiv3ely are\nThe minimum number of nodes and edges present in the DAG representation of the above basic",
+      "imageUrl": "/data/images/CS-2014-S3/q44.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "6 and 6",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "8 and 10",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9 and 12",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4 and 4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q45",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Which one of the following problems is undecidable?",
+      "imageUrl": "/data/images/CS-2014-S3/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Deciding if a given string is generated by a given context-free grammar.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Deciding if the language generated by a given context-free grammar is empty.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Deciding if the language generated by a given context-free grammar is finite.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q46",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following languages over the alphabet Σ = {0,1, ?}:\n?? = {0?1? | ? ≥  0}\n?? = {???? |? ∈ {0,1}∗}\n?? = {??? |? ∈ {0,1}∗}\nHere, ??   is the reverse of the string ?. Which of these languages are deterministic Context-free\nlanguages?",
+      "imageUrl": "/data/images/CS-2014-S3/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "None of the languages",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only ??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only ?? and ??",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "All the three languages",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q47",
+      "number": 37,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Suppose you want to move from 0 to 100 on the number line.  In each step, you either\n0\nmove right by a unit distance or you take a shortcut.  A shortcut is simply a pre-specified\npair of integers ?, ? with ? < ?.  Given a shortcut ?, ? if you are at position ? on the number\n2\nline, you may directly move to ?.    Suppose  ?(?)  denotes the smallest number of steps\nneeded to move from ? to 100.  Suppose further that there is at most 1 shortcut involving\n?(9) =  1 + min(?(?), ?(?)).  Then the value of th e product ?? is _____.\nany number, and in particular from 9 there is a shortcut to 15.   Let  y and z be such that",
+      "imageUrl": "/data/images/CS-2014-S3/q47.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "150 to 150",
+        "nat": [
+          {
+            "min": 150.0,
+            "max": 150.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q48",
+      "number": 38,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the decision problem 2CNFASAT defined as follows:\nG\n{ ? | ? is a satis?iable propositional formula in CNF with at most two literals per clause }\n(\nFor example, ? = (?? ˅ ??)⋀(?? ˅ ?????)⋀(?? ˅ ??) is a Boolean formula and it is in 2CNFSAT.\nThe decision problem  2CNFSAT is\n3",
+      "imageUrl": "/data/images/CS-2014-S3/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "NP-Complete.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "solv0able in polynomial time by reduction to directed graph reachability.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "solvable in constant  time since any input instance is satisfiable.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "NP-hard, but not NP-complete.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q49",
+      "number": 39,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Suppose we have a balanced binary search tree ? holding ? numbers.  We are given two\nnumbers ? and ? and wish to sum up all the numbers in ? that lie between  ? and ?.\nSuppose there are ? such numbers in ?.  If the tightest upper bound  on the time to\ncompute the sum is ?(?? log? ? + ?? log? ?), the value of ? + 10? + 100? + 1000? is\n____.",
+      "imageUrl": "/data/images/CS-2014-S3/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "110 to 110",
+        "nat": [
+          {
+            "min": 110.0,
+            "max": 110.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q50",
+      "number": 40,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple\nuniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?",
+      "imageUrl": "/data/images/CS-2014-S3/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(97 × 97 × 97)/100?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(99 × 98 × 97)/100?",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(97 × 96 × 95)/100?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(97 × 96 × 95)/(3! × 100?)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q51",
+      "number": 41,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the pseudocode given below. The function DoSomething() takes as argument a\npointer to the root of an arbitrary tree represented by the leftMostChild-rightSibling representation.\nEach node of the tree is of type treeNode.\n)\n```python\ntypedef struct treeNode* treeptr;\n{ 4\nstruct treeNode\n}; 1\n            treeptr leftMostChild, rightSibling;\n                                                                      0\nint DoSomething (treeptr tree)\n    if (tree != NULL) { 2\n{\n    int value=0;\n        if (tree->leftMostChild == NULL)\n        else E\n              value = 1;\n    } T\n              value =  DoSomething(tree->leftMostChild);\n        value = value + DoSomething(tree->rightSibling);\n} A\n    return(value);\n```\nreturned by the  function corGresponds to the\nWhen the pointer to the root of a tree is passed as the argument to DoSomething, the value\n(\n3",
+      "imageUrl": "/data/images/CS-2014-S3/q51.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "number of internal nodes in the tree.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "height of the tree.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "number of  nodes without a right sibling in the tree.\nS\nC",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "num0ber of leaf nodes in the tree.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q52",
+      "number": 42,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the C function given below. Assume that the array listA contains n (> 0) elements,\nsorted in ascending order.\n```text\nint ProcessArray(int *listA, int x, int n)\n{\n    int i, j, k;\n    i = 0;\n    j = n-1;\n    do {\n            k = (i+j)/2;\n            if (x <= listA[k])\n                i = k+1; )\n                j = k-1;\n                                                                                    4\n            if (listA[k] <= x)\n        }while (i <= j);\n        return(k); 1\n    if (listA[k] == x)\n        return -1; 0\n    else\n                                                                2\n}\n```",
+      "imageUrl": "/data/images/CS-2014-S3/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "It will run into an infinite loop when x is not Ein listA.\nWhich one of the following statements about the function ProcessArray is CORRECT?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "It is an implementation of binary search.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q53",
+      "number": 43,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "An instruction pipeline haGs five stages, namely, instruction fetch (IF), instruction decode and\n(WB) with stage latenc(ies 1 ns, 2.2 ns, 2 ns, 1 ns, and 0.75 ns, respectively (ns stands for\nregister fetch (ID/RF), instruction execution (EX), memory access (MEM), and register writeback\n(EX1, EX2) ea3ch of latency 1 ns. The new design has a total of eight pipeline stages. A program\nnanoseconds). To gain in terms of frequency, the designers have decided to split the ID/RF stage\ninto three stages (ID, RF1, RF2) each of latency 2.2/3 ns. Also, the EX stage is split into two stages\nat the end0 of the EX stage in the old design and at the end of the EX2 stage in the new design. The\nhas 20% branch instructions which execute in the EX stage and produce the next instruction pointer\nIF stage stalls after fetching a branch instruction until the next instruction pointer is computed. All\ninstructions other than the branch instruction have an average CPI of one in both the designs. The\nexecution times of this program on the old and the new design are P and Q nanoseconds,\nrespectively. The value of P/Q is __________.",
+      "imageUrl": "/data/images/CS-2014-S3/q53.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.50 to 1.60",
+        "nat": [
+          {
+            "min": 1.5,
+            "max": 1.6
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q54",
+      "number": 44,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The memory access time is 1 nanosecond for a read operation with a hit in cache, 5 nanoseconds\nfor a read operation with a miss in cache, 2 nanoseconds for a write operation with a hit in cache\nand 10 nanoseconds for a write operation with a miss in cache. Execution of a sequence of\ninstructions involves 100 instruction fetch operations, 60 memory operand read operations and 40\nmemory operand write operations. The cache hit-ratio is 0.9.  The average memory access time (in\nnanoseconds) in executing the sequence of instructions is   __________.",
+      "imageUrl": "/data/images/CS-2014-S3/q54.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.68 to 1.68",
+        "nat": [
+          {
+            "min": 1.68,
+            "max": 1.68
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q55",
+      "number": 45,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": ")\n4\n??????? = 0000. The state seequence for this circuit ffor the next 33 clock cy1cles  is\nThee above syynchronous sequential circuit built using JJK flip-flopps is initiaalized with\n0",
+      "imageUrl": "/data/images/CS-2014-S3/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ")  001, 010, 0011",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.25,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q56",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Witth respect too the numericcal evaluatioon ofT the defiinite integrall, ? = ?? ??? ??, where ?? and ? are\nA\n?\ngivven, which off the followinng statementts is/are TRUUE?\nII) Thee value of ? Gobtained using the Simppson’s rule iss always equual to the exaact value of\nI) Thee value of ? obtained usiing the trapezoidal rule iss always greater than or eequal to the\nexaact value of tthe definite inntegral.\nthe definite inteegral.",
+      "imageUrl": "/data/images/CS-2014-S3/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ")   I only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "II only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both I and III",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither I noor II",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q57",
+      "number": 47,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Thee value of thee integral givven below is\nS ?\n? ?? coss ? ??",
+      "imageUrl": "/data/images/CS-2014-S3/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": ")  −2?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "−?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Integral Calculus",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q58",
+      "number": 48,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Lett ? be a sammple space annd two mutuually exclusiive events ?? and ? be suuch that   ? ∪ ? = ?. If\n?(∙)  denotes thhe probabilityy of the evennt,  the maximmum value oof ?(?)?(?) is  ___________.",
+      "imageUrl": "/data/images/CS-2014-S3/q58.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.25 to 0.25",
+        "nat": [
+          {
+            "min": 0.25,
+            "max": 0.25
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q59",
+      "number": 49,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the set of all functions ?: {0,1, … ,2014} → {0,1, … ,2014} such that ???(?)? = ?,\nfor all 0 ≤ ? ≤ 2014. Consider the following statements:\n?. For each such function it must be the case that for every ?, ?(?) = ?.\n?. For each such function it must be the case that for some ?, ?(?) = ?.\n?. Each such function must be onto.\nWhich one of the following is CORRECT?",
+      "imageUrl": "/data/images/CS-2014-S3/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "?, ? and ? are true",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only ? and ? are true )",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only ? and ? are true 4\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Only ? is true",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q60",
+      "number": 50,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "There are two elements ?, ? in a group (?,∗) such that every element in the group can be\nE\nwhere ? is the identity element. The maxTimum number of elements in such a group is\n? ∗ ? = ? ∗ ? = ? ∗ ? ∗ ? ∗ ? = ? ∗ ? ∗ ? ∗ ? = ?\n__________.",
+      "imageUrl": "/data/images/CS-2014-S3/q60.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4 to 4",
+        "nat": [
+          {
+            "min": 4.0,
+            "max": 4.0
+          }
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q61",
+      "number": 51,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If ? is a forest with ? ve(rtices and ? connected components, how many edges does ? have?",
+      "imageUrl": "/data/images/CS-2014-S3/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "??/??",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "??/??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "? − ?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "? − ? + 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q62",
+      "number": 52,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "S\nLet  ? denote the minimum degree of a vertex in a graph.  For all planar graphs on ? vertices with\n? ≥ 3, which one of the following is TRUE?\nC ?\n?",
+      "imageUrl": "/data/images/CS-2014-S3/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "In any planar embedding, the number of faces is at least   + 2\n?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "In any planar embedding, the number of faces is less than   + 2\n?\n?",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "There is a planar embedding in which the number of faces is less than   + 2\n?\n?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "There is a planar embedding in which the number of faces is at most\n???",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2014-S3-Q63",
+      "number": 53,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The CORRECT formula for the sentence, “not all rainy days are cold” is",
+      "imageUrl": "/data/images/CS-2014-S3/q63.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "∀d (Rainy(d) ∧∼Cold(d))",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "∀d (∼Rainy(d) → Cold(d))",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "∃d (∼Rainy(d) → Cold(d))",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "∃d (Rainy(d) ∧∼Cold(d))",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q64",
+      "number": 54,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following relational schema:\n)\n4\n```text\nemployee(empId,empName,empDept)\ncustomer(custId,custName,salesRepId,rating)\n```\nemployee makes a sale to at least one customer. What does the following 1query return?\nsalesRepId is a foreign key referring to empId of the employee relation. Assume that each\n0\n```sql\nSELECT empName\n                            FROM customer C 2\nFROM employee E\nWHERE NOT EXISTS (SELECT custId\n                            WHERE C.salesRepId =  E.empId\n                                                    E\n                            AND C.rating <> ’GOOD’);\n                                              T\n```",
+      "imageUrl": "/data/images/CS-2014-S3/q64.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Names of all the employees with at least one of their customers having a ‘GOOD’ rating.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Names of all the employees with at most one of their customers having a ‘GOOD’ rating.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Names of all the employees with none of their customers having a ‘GOOD’ rating.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Names of all the employees with all their customers having a ‘GOOD’ rating.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2014-S3-Q65",
+      "number": 55,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following B(oolean expression for F over two variables P and Q:\nLet  ⊕ denote the Exclusive OR (XOR) operation. Let ‘1’ and ‘0’ denote the binary constants.\n3\n?(?, ?) = ?(1⨁?)⨁(?⨁?)? ⨁ ((?⨁?)⨁(?⨁0))\n0\nThe equivalent expression for F is\nS",
+      "imageUrl": "/data/images/CS-2014-S3/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "? + ?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "????+??????",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?⨁?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "????⨁?????\nC",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    }
+  ]
+}

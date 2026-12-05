@@ -1,0 +1,3083 @@
+{
+  "id": "CS-2011",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2011,
+  "setLabel": "Code A",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "CS",
+    "GA"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 65,
+    "lowConfidenceIds": [
+      "CS-2011-Q01",
+      "CS-2011-Q02",
+      "CS-2011-Q03",
+      "CS-2011-Q04",
+      "CS-2011-Q05",
+      "CS-2011-Q06",
+      "CS-2011-Q07",
+      "CS-2011-Q08",
+      "CS-2011-Q09",
+      "CS-2011-Q10",
+      "CS-2011-Q11",
+      "CS-2011-Q12",
+      "CS-2011-Q13",
+      "CS-2011-Q14",
+      "CS-2011-Q15",
+      "CS-2011-Q16",
+      "CS-2011-Q17",
+      "CS-2011-Q18",
+      "CS-2011-Q19",
+      "CS-2011-Q20",
+      "CS-2011-Q21",
+      "CS-2011-Q22",
+      "CS-2011-Q23",
+      "CS-2011-Q24",
+      "CS-2011-Q25",
+      "CS-2011-Q26",
+      "CS-2011-Q27",
+      "CS-2011-Q28",
+      "CS-2011-Q29",
+      "CS-2011-Q30",
+      "CS-2011-Q31",
+      "CS-2011-Q32",
+      "CS-2011-Q33",
+      "CS-2011-Q34",
+      "CS-2011-Q35",
+      "CS-2011-Q36",
+      "CS-2011-Q37",
+      "CS-2011-Q38",
+      "CS-2011-Q39",
+      "CS-2011-Q40",
+      "CS-2011-Q41",
+      "CS-2011-Q42",
+      "CS-2011-Q43",
+      "CS-2011-Q44",
+      "CS-2011-Q45",
+      "CS-2011-Q46",
+      "CS-2011-Q47",
+      "CS-2011-Q48",
+      "CS-2011-Q49",
+      "CS-2011-Q50",
+      "CS-2011-Q51",
+      "CS-2011-Q52",
+      "CS-2011-Q53",
+      "CS-2011-Q54",
+      "CS-2011-Q55",
+      "CS-2011-Q56",
+      "CS-2011-Q57",
+      "CS-2011-Q58",
+      "CS-2011-Q59",
+      "CS-2011-Q60",
+      "CS-2011-Q61",
+      "CS-2011-Q62",
+      "CS-2011-Q63",
+      "CS-2011-Q64",
+      "CS-2011-Q65"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (1-column) executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "CS-2011-Q01",
+      "number": 1,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nIn a compiler, keywords of a language are recognized during",
+      "imageUrl": "/data/images/CS-2011/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "parsing of the program",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "the code generation",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "the lexical analysis of the program",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "dataflow analysis",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q02",
+      "number": 2,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\nA layer-4 firewall (a device that can look at all protocol headers up to the transport layer) CANNOT",
+      "imageUrl": "/data/images/CS-2011/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "block entire HTTP traffic during 9:OOPM and 5:OOAM",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "block all ICMP traffic",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "stop incoming traffic from a specific IP address but allow outgoing traffic to the same IP\naddress",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "block TCP traffic from a specific user on a multi-user system during 9:00PM and 5:00AM",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q03",
+      "number": 3,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.3\nIf two fair coins are flipped and at least one of the outcomes is known to be a head, what is the\nprobability that both outcomes are heads?",
+      "imageUrl": "/data/images/CS-2011/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1/2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2/3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q04",
+      "number": 4,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4\nConsider different activities related to email.\nml: Send an email from a mail client to a mail server\nm2: Download an email from mailbox server to a mail client\nm3: Checking email in a web browser\nWhich is the application level protocol used in each activity?",
+      "imageUrl": "/data/images/CS-2011/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "mi: HTTP m2: SMTP m3: POP",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "mi: SMTP no: FTP m3: HTTP",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "mi: SMTP POP m3: HTTP",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "mi: POP no: SMTP m3: MAP",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q05",
+      "number": 5,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nA company needs to develop a strategy for software product development for which it has a choice\nof two programming languages LI and L2. The number of lines of code (LOC) developed using L2\nis estimated to be twice the LOC developed with LI. The product will have to be maintained for\nfive years. Various parameters for the company are given in the table below.\nParameter\nMan ears needed for develo ment\nDevelopment Cost per man year\nMaintenance time\nCost of maintenance per year\nLan ua e LI Lan ua e L2\nLocnoooo Locnoooo\n5 ears\n5 ears\n50,000\nTotal cost of the project includes cost of development and maintenance. What is the LOC for LI for\nwhich the cost of the project using LI is equal to the cost of the project using L2?",
+      "imageUrl": "/data/images/CS-2011/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4000",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5000",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4333",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4667",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q06",
+      "number": 6,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.6\nLet the time taken to switch between user and kernel modes of execution be tl while the time taken\nto switch between two processes be t2. Which of the following is TRUE?\n— t2",
+      "imageUrl": "/data/images/CS-2011/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "nothing can be said about the relation between t] and t2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Support Vector Machines & Kernels",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q07",
+      "number": 7,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "201 1\nA company needs to develop digital signal processing software for one of its newest inventions. The\nsoftware is expected to have 40000 lines of code. The company needs to determine the effort in\nperson-months needed to develop this software using the basic COCOMO model. The multiplicative\nfactor for this model is given as 2.8 for the software development on embedded systems, while the\nexponentiation factor is given as 1.20. What is the estimated effort in person -months?",
+      "imageUrl": "/data/images/CS-2011/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "234.25",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "932.50",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "287.80",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "122.40",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q08",
+      "number": 8,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.8\nWhich of the following pairs have DIFFERENT expressive power?",
+      "imageUrl": "/data/images/CS-2011/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Deterministic finite automata (DFA) and Non-deterministic finite automata (NFA)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Deterministic push down automata (DPDA) and Non-deterministic push down automata\n(NPDA)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Deterministic single-tape Turing machine and Non-deterministic single-tape Turing machine",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Single-tape Turing machine and multi-tape Turing machine",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q09",
+      "number": 9,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.9\nHTML (HyperText Markup Language) has language elements which permit certain actions other\nthan describing the structure of the web document. Which one of the following actions is NOT\nsupported by pure HTML (without any server or client side scripting) pages?",
+      "imageUrl": "/data/images/CS-2011/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Embed web objects from different sites into the same page",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Refresh the page automatically after a specified interval",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Automatically redirect to another page upon download",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Display the client time as part of the page",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q10",
+      "number": 10,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 10\nWhich one of the following is NOT desired in a good Software Requirement Specifications (SRS)\ndocument?",
+      "imageUrl": "/data/images/CS-2011/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Functional Requirements",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Non-Functional Requirements",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Goals of Implementation",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Algorithms for Software Implementation",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q11",
+      "number": 11,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "(2.11\nA computer handles several interrupt sources of which the following are relevant for this question.\n• Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)\n• Interrupt from Mouse (raises interrupt if the mouse is moved or a button is pressed)\n• Interrupt from Keyboard (raises interrupt when a key is pressed or released)\n• Interrupt from Hard Disk (raises interrupt when a disk read is completed)\nWhich one of these will be handled at the HIGHEST priority?",
+      "imageUrl": "/data/images/CS-2011/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Interrupt from Hard Disk",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Interrupt from Mouse",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Interrupt from Keyboard",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Interrupt from CPU temperature sensor",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q12",
+      "number": 12,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 12\ncs\nConsider a relational table with a single record for each registered student with the following\nattributes.\n1. Registration_Num: Unique registration number of each registered student\n2. UID: Unique identity number, unique at the national level for each citizen\n3. BankAccount_Num: Unique account number at the bank. A student can have multiple\naccounts or joint accounts. This attribute stores the primary account number.\n4. Name: Name of the student\n5. Hostel_Room: Room number of the hostel\nWhich of the following options is INCORRECT?",
+      "imageUrl": "/data/images/CS-2011/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "BankAccount_Num is a candidate key",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Registration_Num can be a primary key",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "UID is a candidate key if all students are from the same country",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "If S is a superkey such that S QUID is NULL then S IJUID is also a superkey",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q13",
+      "number": 13,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.13\nWhich one of the following circuits is NOT equivalent to a 2-input XNOR (exclusive NOR) gate?",
+      "imageUrl": "/data/images/CS-2011/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q14",
+      "number": 14,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 14\nThe simplified SOP (Sum of Product) form of the Boolean expression",
+      "imageUrl": "/data/images/CS-2011/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(F.Q+Ä)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(P+ö.k)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q15",
+      "number": 15,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.15\nThe minimum number of D flip-flops needed to design a mod-258 counter is",
+      "imageUrl": "/data/images/CS-2011/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "512",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "258",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q16",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.16\nCS-A\nA thread is usually defined as a \"light weight process\" because an operating system (OS) maintains\nsmaller data structures for a thread than for a process. In relation to this, which of the following is\nTRUE?",
+      "imageUrl": "/data/images/CS-2011/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "On per-thread basis, the OS maintains only CPU register state",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The OS does not maintain a separate stack for each thread",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "On per-thread basis, the OS does not maintain virtual memory state",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "On per-thread basis, the OS maintains only scheduling and accounting information",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q17",
+      "number": 17,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.17\nK4 and Q3 are graphs with the following structures.\nWhich one of the following statements is TRUE in relation to these graphs?",
+      "imageUrl": "/data/images/CS-2011/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "K4 is planar while Q3 is not",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Both K4 and Q3 are planar",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Q3 is planar while K3 is not",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither K4 nor Q3 is planar",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q18",
+      "number": 18,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.18\nand the\nIf the difference between the expectation of the square of a random variable E X\nsquare of the expectation of the random variable (E is denoted by R , then",
+      "imageUrl": "/data/images/CS-2011/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q19",
+      "number": 19,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.19\nThe lexical analysis for a modern computer language such as Java needs the power of which one of\nthe following machine models in a necessary and sufficient sense?",
+      "imageUrl": "/data/images/CS-2011/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Finite state automata",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Deterministic pushdown automata",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Non-deterministic pushdown automata",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Turing machine",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q20",
+      "number": 20,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.20\nLet the page fault service time be 10 ms in a computer with average memory access time being\n20 ns. If one page fault is generated for every 106 memory accesses, what is the effective access\ntime for the memory?",
+      "imageUrl": "/data/images/CS-2011/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "21 ns",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "30 ns",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "23 ns",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "35 ns",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q21",
+      "number": 21,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a hypothetical processor with an instruction of type LW RI, 20 (R2 ) , which during\nexecution reads a 32-bit word from memory and stores it in a 32-bit register RI. The effective\naddress of the memory location is obtained by the addition of a constant 20 and the contents of\nregister R2. Which of the following best reflects the addressing mode implemented by this\ninstruction for the operand in memory?",
+      "imageUrl": "/data/images/CS-2011/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Immediate Addressing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Register Addressing",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Register Indirect Scaled Addressing",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Base Indexed Addressing",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q22",
+      "number": 22,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.22\nWhat does the following fragment of C program print?\n\"GATE2011\" ;\nChar c [ ]\nchar *p\nprint f (\"%s\", p + p [3] — p ;",
+      "imageUrl": "/data/images/CS-2011/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "GATE2 011",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "E2011",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2011",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "011",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q23",
+      "number": 23,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.23\ncs\nA max-heap is a heap where the value of each parent is greater than or equal to the value of its\nchildren. Which of the following is a max-heap?\n10\n5\n1\n10",
+      "imageUrl": "/data/images/CS-2011/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10\n8\n8\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5\n6\n6\n6\n2\n0000",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5\n2\n8\n0000\n0000",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q24",
+      "number": 24,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.24\nLet P be a regular language and Q be a context-free language such thatQ P. (For example, let\nP be the language represented by the regular expression p q* and Q be {pnqn I n e N}). Then\nwhich of the following is ALWAYS regular?",
+      "imageUrl": "/data/images/CS-2011/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P nQ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P-Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q25",
+      "number": 25,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.25\nCS-A\nAn algorithm to find the length of the longest monotonically increasing sequence of numbers in an\narray A[O : n —l] is given below.\nLet Li denote the length of the longest monotonically increasing sequence starting at index i in\nthe array.\nInitialize Ln = 1\nFor all i such that0Si< n—2\n1\nif A[i] + 1]\nOtherwise\nFinally the length of the longest monotonically increasing sequence is Max (I-a, 11 , Ln )\nWhich of the following statements is TRUE?",
+      "imageUrl": "/data/images/CS-2011/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The aigorithm uses dynamic programming paradigm",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The algorithm has a linear complexity and uses branch and bound paradigm",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The algorithm has a non-linear polynomial complexity and uses branch and bound paradigm",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The algorithm uses divide and conquer paradigm.\ncs\n2011\nQ. 26 to Q. 55 carry two marks each.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q26",
+      "number": 26,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.26\nConsider the languages LI, L2 and L3 as given below.\np, qeN},\nI p, q eN and p = q} and\nL3 = I p, q, r e N and p = q = r} . Which of the following statements is NOT TRUE?",
+      "imageUrl": "/data/images/CS-2011/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Push Down Automata (PDA) can be used to recognize LI and L2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "LI is a regular language",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "All the three languages are context free",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Turing machines can be used to recognize all the languages\nConsider two binary operators 'T' and 'l' with the precedence of operator being lower than that",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q27",
+      "number": 27,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.27\nConsider two binary operators 'T' and 'l' with the precedence of operator being lower than that\nof the operator t. Operator T is right associative while operator I is left associative. Which one of\nthe following represents the parse tree for expression (713T4t312)?\n7\n3\n4\n2\n3\n7\n1\n2\n3\n4\n3",
+      "imageUrl": "/data/images/CS-2011/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2\n7\n3\n3\n4\n2\n3\n4\n3\n7",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q28",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\ncs\nOn a non-pipelined sequential processor, a program segment, which is a part of the interrupt service\nroutine, is given to transfer 500 bytes from an 1/0 device to memory.\nIni tialize the address register\nInitialize the count to 500\nLOOP: Load a byte from device\nStore in memory at address given by address register\nIncrement the address register\nDecrement the count\nIf count ! = 0 go to LOOP\nAssume that each statement in this program is equivalent to a machine instruction which takes one\nclock cycle to execute if it is a non-load/store instruction. The load-store instructions take two clock\ncycles to execute.\nThe designer of the system also has an alternate approach of using the DMA controller to\nimplement the same transfer. The DMA controller requires 20 clock cycles for initialization and\nother overheads. Each DMA transfer cycle takes two clock cycles to transfer one byte of data from\nthe device to the memory.\nWhat is the approximate speedup when the DMA controller based design is used in place of the\ninterrupt driven program based input-output?",
+      "imageUrl": "/data/images/CS-2011/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3.4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4.4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5.1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6.7",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q29",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.29\nWe are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many\nways can we populate the tree with the given set so that it becomes a binary search tree?",
+      "imageUrl": "/data/images/CS-2011/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q30",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.30\nWhich one of the following options is CORRECT given three positive integers x, y and z , and a\npredicate",
+      "imageUrl": "/data/images/CS-2011/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P (x) being true means that x is a prime number",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P (x) being true means that x is a number other than I",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "P (x) is always true irrespective of the value of x",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P (x) being true means that x has exactly two factors other than I and x",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q31",
+      "number": 31,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.31\nCS-A\nGiven i = JÄ , what will be the evaluation of the definite integral\ncos x + i sin x\ncos x— i sin x",
+      "imageUrl": "/data/images/CS-2011/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Integral Calculus",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q32",
+      "number": 32,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.32\nConsider a database table T containing two columns X and Y each of type integer. After the\ncreation of the table, one record (X=l, Y—I) is inserted in the table.\nLet MX and MY denote the respective maximum values of X and Y among all records in the table\nat any point in time. Using MX and MY, new records are inserted in the table 128 times with X and\nY values being MX+I, 2*MY+l respectively. It may be noted that each time after the insertion,\nvalues of MX and MY change.\nWhat will be the output of the following SQL query after the steps mentioned above are carried\nout?\n```sql\nSELECT Y FROM T WHERE X=7•,\n```",
+      "imageUrl": "/data/images/CS-2011/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "127",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "255",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "129",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "257\n, xn l. Let be the mean and Ox be",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q33",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\n, xn l. Let be the mean and Ox be\nConsider a finite sequence of random values X = [x x\nthe standard deviation of X. Let another finite sequence Y of equal length be derived from this\nas Yi = Xi +b , where a and b are positive constants. Let g be the mean and 0 be the standard\ndeviation of this sequence. Which one of the following statements is INCORRECT?",
+      "imageUrl": "/data/images/CS-2011/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Index position of mode of X in X is the same as the index position of mode of Y in Y.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Index position of median of X in X is the same as the index position of median of Y in Y.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "= aox + b\nA deck of 5 cards (each carrying a distinct number from I to 5) is shuffled thoroughly. Two cards",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q34",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.34\nA deck of 5 cards (each carrying a distinct number from I to 5) is shuffled thoroughly. Two cards\nare then removed one at a time from the deck. What is the probability that the two cards are\nselected with the number on the first card being one higher than the number on the second card?",
+      "imageUrl": "/data/images/CS-2011/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4/25",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1/4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2/5\nConsider the following table of arrival time and burst time for three processes PO, Pl and P2.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q35",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q35\nConsider the following table of arrival time and burst time for three processes PO, Pl and P2.\nProcess Arrival time Burst Time\nPO\n0 ms\n1 ms\n2 ms\n9 ms\n4 ms\n9 ms\nThe pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at\narrival or completion of processes. What is the average waiting time for the three processes?",
+      "imageUrl": "/data/images/CS-2011/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "5.0 ms",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4.33 ms",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6.33 ms",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7.33 ms",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q36",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.36\ncs\nConsider evaluating the following expression tree on a machine with load-store architecture in\nwhich memory can be accessed only through load and store instructions. The variables a, b, c, d\nand e are initially stored in memory. The binary operators used in this expression tree can be\nevaluated by the machine only when the operands are in registers. The instructions produce result\nonly in a register. If no intermediate results can be stored in memory, what is the minimum number\nof registers needed to evaluate this expression?\na\nb\nc",
+      "imageUrl": "/data/images/CS-2011/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q37",
+      "number": 37,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.37\nWhich of the given options provides the increasing order of asymptotic complexity of functions\nfpf2,f3 and f 4 ?\nf2(n) =\nf3(n) = n log2 n\nlog2 n",
+      "imageUrl": "/data/images/CS-2011/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q38",
+      "number": 38,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.38\nFour matrices MI , M , M 3 and M 4 of dimensions p X q, q x r, r Xs and s Xt respectively\ncan be multiplied in several ways with different number of total scalar multiplications. For example\nwhen multiplied as ((MI the total number of scalar multiplications is\npqr+ rst + prt . When multiplied as (((MI the total number of scalar\nmultiplications is pqr + prs+ pst .\nIf p = IO, q = 100, r = 20, s = 5, and t = 80 , then the minimum number of scalar multiplications\nneeded is",
+      "imageUrl": "/data/images/CS-2011/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "248000",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "44000",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "19000",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "25000",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q39",
+      "number": 39,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.39\nCS-A\nConsider a relational table r with sufficient number of records, having attributes A1 , A , ...,An and\nlet 1 S p S n. Two queries QI and Q2 are given below.\nOAP -c\nQI: z\nwhere c is a constant\nAI Ap(o\nwh\nQ2: IT\nere and c2 are constants\nThe database can be configured to do ordered indexing on A or hashing on A . • Which of the\nfollowing statements is TRUE?",
+      "imageUrl": "/data/images/CS-2011/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Ordered indexing will always outperform hashing for both queries",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Hashing will always outperform ordered indexing for both queries",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Hashing will outperform ordered indexing on QI, but not on Q2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Hashing will outperform ordered indexing on Q2, but not on QI",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q40",
+      "number": 40,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the matrix as given below.\n123\n003\nWhich one of the following options provides the CORRECT values of the eigenvalues of the\nmatrix?",
+      "imageUrl": "/data/images/CS-2011/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q41",
+      "number": 41,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q•41\nConsider an instruction pipeline with four stages (Sl, S2, S3 and S4) each with combinational\ncircuit only. The pipeline registers are required between each stage and at the end of the last stage.\nDelays for the stages and for the pipeline registers are as given in the figure.\nStage\nDelay\n5ns\nStage\nDelay\n6ns\nStage\nDelay\n11 ns\nStage\nDelay\n8ns\nc\nWhat is the approximate speed up of the pipeline in steady state under ideal conditions when\ncompared to the corresponding non-pipeline implementation?",
+      "imageUrl": "/data/images/CS-2011/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4.0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3.0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q42",
+      "number": 42,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.42\nDefinition of a language L with alphabet {a} is given as following.\nL 1k > 0, and n is a positive integer constant\nWhat is the minimum number of states needed in a DFA to recognize L?",
+      "imageUrl": "/data/images/CS-2011/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2k+l",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q43",
+      "number": 43,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.43\nAn 8KB direct-mapped write-back cache is organized as multiple blocks, each of size 32-bytes. The\nprocessor generates 32-bit addresses. The cache controller maintains the tag information for each\ncache block comprising of the following.\n1 Valid bit\nI Modified bit\nAs many bits as the minimum needed to identify the memory block mapped in the cache.\nWhat is the total size of memory needed at the cache controller to store meta-data (tags) for the\ncache?",
+      "imageUrl": "/data/images/CS-2011/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "4864 bits",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6144 bits",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6656 bits",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5376 bits",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q44",
+      "number": 44,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.44\nAn application loads 100 libraries at startup. Loading each library requires exactly one disk access.\nThe seek time of the disk to a random location is given as IO ms. Rotational speed of disk is\n6000 rpm. If all 100 libraries are loaded from random locations on the disk, how long does it take to\nload all libraries? (The time to transfer data from the disk block once the head has been positioned\nat the start of the block may be neglected.)",
+      "imageUrl": "/data/images/CS-2011/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.50 s",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.50 s",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.25 s",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1.00 s",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q45",
+      "number": 45,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.45\nA deterministic finite automaton (DFA) D with alphabet = {a,b} is given below.\nb\na\nb\nq\nWhich of the following finite state machines is a valid minimal DFA which accepts the same\nlanguage as D?",
+      "imageUrl": "/data/images/CS-2011/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a,b\nb\na\nq\na,b\nb\nb",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "b\na,b\nb\np\na\na,b\ns\na,b\nb\nq\na",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q46",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.46\nCS-A\nDatabase table by name Loan_Records is given below.\nBorrower\nRamesh\nSuresh\nMahesh\nBank _ Manager Loan_Amount\nSunderajan\nRamgopal\nSunderajan\n10000.00\n5000.00\n7000.00\nWhat is the output of the following SQL query?\nSELECT\n```sql\nFROM (\n(SELECT Borrower, Bank_Manager FROM Loan_Records) AS S\n```\nNATURAL JOIN\n```sql\n(SELECT Bank _ Manager, Loan_Amount FROM Loan_Records) AS T\n```",
+      "imageUrl": "/data/images/CS-2011/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q47",
+      "number": 47,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.47\n40 -12.0\nThe following is the comment written for a C function.\n/ * This function computes the roots of a quadratic equation\n0. The function stores two real roots",
+      "imageUrl": "/data/images/CS-2011/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "xA2 + b. x + c —\nin *rootl and *root 2 and returns the status of validity\nof roots. It handles four different kinds of cases .\n(i) When coefficient a is zero irrespective of discriminant\n(i i) When discriminant is positive\n(iii) When discriminant is zero\n( i v) When discriminant is negative .\nOnly in case (i i) and (iii), the stored roots are valid.\nOtherwise 0 is stored in the roots. The function returns\n0 when the roots are valid and -1 otherwise.\nThe function also ensures rootl >= root 2 .\nint get_QuadRoots (float a, float b, float c ,\nfloat *root 1, float *root 2) ;\nA software test engineer is assigned the job of doing black box testing. He comes up with the\nfollowing test cases, many of which are redundant.\nTest\nCase\nT3\nIn ut Set\nExpected Out ut Set\nrootl root2 Return Value\na\n0.0\n0.0\n1.0\n1.0\n1.0\nb\n0.0\n1.0\n2.0\n-2.0\n1.0\nc\n7.0\n3.0\n1.0\n9.0\n3.0\n4.0\n0.0\n0.0\n-1.0\n1.5\n3.0\n0.0\n0.0\n0.0\n-1.0\n1.5\n0.0\nWhich one of the following options provide the set of non-redundant tests using equivalence class\npartitioning approach from input perspective for black box testing?\nTl, T2, T3, T6",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Tl, T3, T4, T5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "T2, T4, T5, T6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "T2, T3, T4, T5\n201 1\ncs\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nConsider the following recursive C function that takes two arguments.\nunsigned int foo (unsigned int n, unsigned int r) {\n```text\nif (n>0) return ( (n%r) + foo (n/ r, r));\n```\nelse return 0;",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q48",
+      "number": 48,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.48 What is the return value of the function foo when it is called as foo (345, 10) ?",
+      "imageUrl": "/data/images/CS-2011/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "345",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q49",
+      "number": 49,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.49 What is the return value of the function foo when it is called as foo (513, 2 ) ?\nCommon Data for Questions 50 and 51:\nConsider the following circuit involving three D-type flip-flops used in a certain type of counter\nconfiguration.\nD\nclock\nD\nclock\nclock\no\nQ",
+      "imageUrl": "/data/images/CS-2011/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q50",
+      "number": 50,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.50\nIf at some instance prior to the occurrence of the clock edge, P, Q and R have a value 0, I and 0\nrespectively, what shall be the value of PQR after the clock edge?",
+      "imageUrl": "/data/images/CS-2011/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "OOO",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "001",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "010",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "011",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q51",
+      "number": 51,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.51\nCS-A\nIf all the flip-flops were reset to 0 at power on, what is the total number of distinct outputs (states)\nrepresented by PQR generated by the counter?\nLinked Answer Questions\nStatement for Linked Answer Questions 52 and 53:\nConsider a network with five nodes, Nl to N5, as shown below.\n3\n4\n2\n6\nThe network uses a Distance Vector Routing protocol. Once the routes have stabilized, the distance vectors\nat different nodes are as following.\nNl: (0, 1, 7, 8, 4)\nEach distance vector is the distance of the best known path at that instance to nodes, Nl to N5, where the\ndistance to itself is 0. Also, all links are symmetric and the cost is identical in both directions. In each\nround, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update\ntheir distance vectors. In between two rounds, any change in cost of a link will cause the two incident\nnodes to change only that entry in their distance vectors.",
+      "imageUrl": "/data/images/CS-2011/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q52",
+      "number": 52,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.52 The cost of link N2-N3 reduces to 2 (in both directions). After the next round of updates, what will\nbe the new distance vector at node, N3?",
+      "imageUrl": "/data/images/CS-2011/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q53",
+      "number": 53,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.53 After the update in the previous question, the link NI-N2 goes down. N2 will reflect this change\nimmediately in its distance vector as cost, 00. After the NEXT ROUND of update, what will be the\ncost to Nl in the distance vector of N3?",
+      "imageUrl": "/data/images/CS-2011/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "00\nStatement for Linked Answer Questions 54 and 55:\nv . Two nodes Vi,v. are\nAn undirected graph G(V,E) contains n (n > 2) nodes named v v\nconnected if and only if i —j 2 . Each edge (h, v J ) is assigned a weight i + j. A sample graph with\nn = 4 is shown below.\n4\n7\n5\n6\n3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q54",
+      "number": 54,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.54\nWhat will be the cost of the minimum spanning tree (MST) of such a graph with n nodes?",
+      "imageUrl": "/data/images/CS-2011/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "611-11",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q55",
+      "number": 55,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.55\nThe length of the path from to v6 in the MST of previous question with n = IO is",
+      "imageUrl": "/data/images/CS-2011/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "11",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "25",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "31",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "41\nQ. 56 — Q. 60 carry one mark each.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q56",
+      "number": 56,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.56\nWhich of the following options is the closest in the meaning to the word below:\nInexplicable",
+      "imageUrl": "/data/images/CS-2011/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Incomprehensible",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Indelible",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Inextricable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Infallible",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q57",
+      "number": 57,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.57\nIf Log (P) = (1/2)Log (Q) = (1/3) Log (R), then which of the following options is TRUE?",
+      "imageUrl": "/data/images/CS-2011/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Q3R2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q2 = PR",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "R3p",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "R = p2Q2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q58",
+      "number": 58,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.58\nChoose the most appropriate word(s) from the options given below to complete the following\nsentence.\nI contemplated",
+      "imageUrl": "/data/images/CS-2011/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "to visit",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "having to visit",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "visiting",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "for a visit\nSingapore for my vacation but decided against it.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q59",
+      "number": 59,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q,59\nChoose the most appropriate word from the options given below to complete the following\nsentence.\nIf you are trying to make a strong impression on your audience, you cannot do so by being\nunderstated, tentative or",
+      "imageUrl": "/data/images/CS-2011/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "hyperbolic",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "restrained",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "argumentative",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "indifferent",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q60",
+      "number": 60,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.60\nChoose the word from the options given below that is most nearly opposite in meaning to the given\nword:\nAmalgamate",
+      "imageUrl": "/data/images/CS-2011/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "merge",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "split",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "collect",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "separate\nQ. 61 to Q. 65 carry two marks each.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q61",
+      "number": 61,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.61 Few school curricula include a unit on how to deal with bereavement and grief, and yet all\nstudents at some point in their lives suffer from losses through death and parting.\nBased on the above passage which topic would not be included in a unit on bereavement?",
+      "imageUrl": "/data/images/CS-2011/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "how to write a letter of condolence",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "what emotional stages are passed through in the healing process",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "what the leading causes of death are",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "how to give support to a grieving friend\nCS-A",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q62",
+      "number": 62,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.62\nP, Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of\neach circle with its diameter printed in brackets represents the growth of a single microbe surviving\nhuman immunity system within 24 hours of entering the body. The danger to human beings varies\nproportionately with the toxicity, potency and growth attributed to a microbe shown in the figure\nbelow:\n3\no\no\n0)\no\no\n1 ooo\n800\n600\n400\n200\n0.2\nP (50 mm\nQ (40 mm)\nR (30 mm)\n0.6\nPotency\nS (20 mm)\n0.4\n0.8\n1\n(Probability that microbe will overcome human immunity system)\nA pharmaceutical company is contemplating the development of a vaccine against the most\ndangerous microbe. Which microbe should the company target in its first attempt?",
+      "imageUrl": "/data/images/CS-2011/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q63",
+      "number": 63,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.63\nThe variable cost (V) of manufacturing a product varies according to the equation V= 4q, where q\nis the quantity produced. The fixed cost (F) of production of same product reduces with q according\nto the equation F = 100/q. How many units should be produced to minimize the total cost (V+F)?",
+      "imageUrl": "/data/images/CS-2011/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q64",
+      "number": 64,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.64\nA transporter receives the same number of orders each day. Currently, he has some pending orders\n(backlog) to be shipped. If he uses 7 trucks, then at the end of the 4th day he can clear all the\norders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the 10th\nday. What is the minimum number of trucks required so that there will be no pending order at the\nend of the 5th day?",
+      "imageUrl": "/data/images/CS-2011/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2011-Q65",
+      "number": 65,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.65\nA container originally contains 10 litres of pure spirit. From this container I litre of spirit is\nreplaced with 1 litre of water. Subsequently, I litre of the mixture is again replaced with I litre of\nwater and this process is repeated one more time. How much spirit is now left in the container?",
+      "imageUrl": "/data/images/CS-2011/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "7.58 litres",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "7.84 litres",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7 litres",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7.29 litres\nEND OF THE QUESTION PAPER",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    }
+  ]
+}

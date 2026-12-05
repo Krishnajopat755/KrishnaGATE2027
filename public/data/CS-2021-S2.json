@@ -1,0 +1,2803 @@
+{
+  "id": "CS-2021-S2",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2021,
+  "setLabel": "Set 2",
+  "hasAnswerKey": true,
+  "session": "6",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 55,
+    "lowConfidenceIds": [
+      "CS-2021-S2-Q02",
+      "CS-2021-S2-Q05",
+      "CS-2021-S2-Q07",
+      "CS-2021-S2-Q09",
+      "CS-2021-S2-Q10",
+      "CS-2021-S2-Q11",
+      "CS-2021-S2-Q12",
+      "CS-2021-S2-Q13",
+      "CS-2021-S2-Q14",
+      "CS-2021-S2-Q15",
+      "CS-2021-S2-Q16",
+      "CS-2021-S2-Q17",
+      "CS-2021-S2-Q18",
+      "CS-2021-S2-Q19",
+      "CS-2021-S2-Q20",
+      "CS-2021-S2-Q21",
+      "CS-2021-S2-Q22",
+      "CS-2021-S2-Q23",
+      "CS-2021-S2-Q24",
+      "CS-2021-S2-Q25",
+      "CS-2021-S2-Q26",
+      "CS-2021-S2-Q27",
+      "CS-2021-S2-Q28",
+      "CS-2021-S2-Q29",
+      "CS-2021-S2-Q30",
+      "CS-2021-S2-Q31",
+      "CS-2021-S2-Q32",
+      "CS-2021-S2-Q33",
+      "CS-2021-S2-Q34",
+      "CS-2021-S2-Q35",
+      "CS-2021-S2-Q36",
+      "CS-2021-S2-Q37",
+      "CS-2021-S2-Q38",
+      "CS-2021-S2-Q39",
+      "CS-2021-S2-Q40",
+      "CS-2021-S2-Q41",
+      "CS-2021-S2-Q42",
+      "CS-2021-S2-Q43",
+      "CS-2021-S2-Q44",
+      "CS-2021-S2-Q45",
+      "CS-2021-S2-Q46",
+      "CS-2021-S2-Q47",
+      "CS-2021-S2-Q48",
+      "CS-2021-S2-Q49",
+      "CS-2021-S2-Q50",
+      "CS-2021-S2-Q51",
+      "CS-2021-S2-Q52",
+      "CS-2021-S2-Q53",
+      "CS-2021-S2-Q54",
+      "CS-2021-S2-Q55",
+      "CS-2021-S2-Q56",
+      "CS-2021-S2-Q57",
+      "CS-2021-S2-Q58",
+      "CS-2021-S2-Q59",
+      "CS-2021-S2-Q60",
+      "CS-2021-S2-Q61",
+      "CS-2021-S2-Q62",
+      "CS-2021-S2-Q63",
+      "CS-2021-S2-Q64",
+      "CS-2021-S2-Q65"
+    ],
+    "notes": [
+      "Mixed GA-digital (10 Qs) + CS-image OCR (55/55 Qs) pipeline executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "CS-2021-S2-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Gauri said that she can play the keyboard __________  her sister.",
+      "imageUrl": "/data/images/CS-2021-S2/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "as well as",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "as better as",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "as nicest as",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "as worse as",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A transparent square sheet shown above is folded along the dotted line. The folded\nsheet will look like ________.",
+      "imageUrl": "/data/images/CS-2021-S2/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "If  is the angle, in degrees, between the longest diagonal of the cube and any\none of the edges of the cube, then, cos  =",
+      "imageUrl": "/data/images/CS-2021-S2/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n√3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1\n√2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "√3\n2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "2 2\n 1   3\nIf  x −  −  x −  = x + 2, then the value of x is:\n 2   2",
+      "imageUrl": "/data/images/CS-2021-S2/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "8",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Pen : Write :: Knife : _________\nWhich one of the following options maintains a similar logical relation in the\nabove?",
+      "imageUrl": "/data/images/CS-2021-S2/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Vegetables",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sharp",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Cut",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Blunt\nanswer:  – 2/3).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Listening to music during exercise improves exercise performance and reduces\ndiscomfort. Scientists researched whether listening to music while studying can\nhelp students learn better and the results were inconclusive. Students who needed\nexternal stimulation for studying fared worse while students who did not need\nany external stimulation benefited from music.\nWhich one of the following statements is the CORRECT inference of the above\npassage?",
+      "imageUrl": "/data/images/CS-2021-S2/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Listening to music has no effect on learning and a positive effect on physical\nexercise.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Listening to music has a clear positive effect both on physical exercise and on\nlearning.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Listening to music has a clear positive effect on physical exercise. Music has a\npositive effect on learning only in some students.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Listening to music has a clear positive effect on learning in all students. Music\nhas a positive effect only in some students who exercise.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of\nthe given options for the missing piece when assembled will form a rectangle?\nThe piece can be moved, rotated or flipped to assemble with the above piece.",
+      "imageUrl": "/data/images/CS-2021-S2/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The number of students in three classes is in the ratio 3:13:6. If 18 students are\nadded to each class, the ratio changes to 15:35:21.\nThe total number of students in all the three classes in the beginning was:",
+      "imageUrl": "/data/images/CS-2021-S2/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "22",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "66",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "88",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "110",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "350\n296 300\n300\n240\n250\n210\n200\n200\n150\n100\n100\n50\n0\nYear 1 Year 2 Year 3\nNumber of units Net Profit ((I`N) R)\nThe number of units of a product sold in three different years and the respective\nnet profits are presented in the figure above. The cost/unit in Year 3 was  ` 1, which\nwas half the cost/unit in Year 2.  The cost/unit in Year 3 was one-third of the\ncost/unit in Year 1. Taxes were paid on the selling price at 10%, 13% and 15%\nrespectively for the three years. Net profit is calculated as the difference between\nthe selling price and the sum of cost and taxes paid in that year.\nThe ratio of the selling price in Year 2 to the selling price in Year 3 is ________.\nA) 4:3",
+      "imageUrl": "/data/images/CS-2021-S2/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1:1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3:4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1:2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Six students P, Q, R, S, T and U, with distinct heights, compare their heights\nand make the following observations.\nObservation I: S is taller than R.\nObservation II: Q is the shortest of all.\nObservation III: U is taller than only one student.\nObservation IV: T is taller than S but is not the tallest.\nThe number of students that are taller than R is the same as the number of\nstudents shorter than ______.",
+      "imageUrl": "/data/images/CS-2021-S2/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "T",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "R",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P\nComputer Science and Information Technology (CS, Set-2)\nanswer:  – 1/3).\nQ.16 – Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).\nanswer:  – 2/3).\nQ.48 – Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.7,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "multi_page_split"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q11",
+      "number": 1,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nLet G be a connected undirected weighted graph. Consider the following two state-\nments.\nSl : There exists a minimum weight edge in G which is present in every\nminimum spanning tree of G.\n: If every edge in G has distinct weight, then G has a unique minimum\nspanning tree.\nWhich one of the following options is correct?\nBoth Sl and S2 are true.",
+      "imageUrl": "/data/images/CS-2021-S2/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sl is true and S2 is false.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Sl is false and S2 is true.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both Sl and are false.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q12",
+      "number": 2,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\nLet H be a binary min-heap consisting of n elements implemented as an array. What\nis the worst case time complexity of an optimal algorithm to find the maximum\nelement in H?\n9(1)",
+      "imageUrl": "/data/images/CS-2021-S2/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(9(log n)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(9(n log n)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q13",
+      "number": 3,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "GATE\nGraduate Aptitude Test in Engineering 2021\n2021\nOrganising Institute - IIT Bombay\nComputer Science and Information Technology (CS, Set-2)\nQ.g\nConsider the following ANSI C program:\nint main() {\nInteger x;\n```text\nreturn O;\n```\nWhich one of the following phases in a seven-phase C compiler will throw an error?\nLexical analyzer",
+      "imageUrl": "/data/images/CS-2021-S2/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Syntax analyzer",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Semantic analyzer",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Machine dependent optimizer",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q14",
+      "number": 4,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4\nThe format of the single-precision floating-point representation of a real number as\nper the IEEE 754 standard is as follows:\nsign exponent mantissa\nWhich one of the following choices is correct with respect to the smallest normalized\npositive number represented using the standard?\nexponent = 00000000 and mantissa\n= 00000000000000000000000",
+      "imageUrl": "/data/images/CS-2021-S2/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "exponent = 00000000 and mantissa\n= 00000000000000000000001",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "exponent — 00000001 and mantissa\n= ooooooooooooooooooooooo",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "exponent 00000001 and mantissa\n00000000000000000000001\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q15",
+      "number": 5,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nWhich one of the following circuits implements the Boolean function given below?\nf(x, y, z) = mo-4-m1 + mg + m6, where mi is thei minterm.\n1 4x1\n2 Mux",
+      "imageUrl": "/data/images/CS-2021-S2/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x'\n2 Mux\n1 4x1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x'\n2 Mux",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2 Mux\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q16",
+      "number": 6,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.6\nConsider the following statements Sl and S2 about the relational data model:\nSl: A relation scheme can have at most one foreign key.\nS2: A foreign key in a relation scheme R cannot be used to refer to tuples of R.\nWhich one of the following choices is correct?\nBoth Sl and S2 are true.",
+      "imageUrl": "/data/images/CS-2021-S2/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sl is true and S2 is false.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Sl is false and S2 is true.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both Sl and S2 are false.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q17",
+      "number": 7,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.7\nConsider the three-way handshake mechanism followed during TCP connection es-\ntablishment between hosts P and Q. Let X and Y be two random 32-bit starting\nsequence numbers chosen by P and Q respectively. Suppose P sends a TCP connec-\ntion request message to Q with a TCP segn-lent having SYN bit 1, SEQ number\n— X, and ACK bit 0. Suppose Q accepts the connection request. Which one of\nthe following choices represents the information present in the TCP segment header\nthat is sent by Q to P?\nSYN bit\nSEQ number —\n- X+l, ACK blt\n0, ACK number —\n- Y, FIN bit = O",
+      "imageUrl": "/data/images/CS-2021-S2/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SYN bit\nSEQ number —\n- X+l, ACK blt\n= 0, ACK number —\n- Y, FIN bit 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "SYN blt\n= 1, SEQ number —\n— Y, ACK blt -\n— 1, ACK number —\n— X+l, FIN bit = O",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "SYN bit —\nSEQ number =\nY, ACK bit —\n— 1, ACK number =\nX, FIN bit = O",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q18",
+      "number": 8,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "GATE\nGraduate Aptitude Test in Engineering 2021\n2021\nOrganising Institute - IIT Bombay\nComputer Science and Information Technology (CS, Set-2)\nWhat is the worst-case number of arithmetic operations performed by recursive\nbinary search on a sorted array of size n?",
+      "imageUrl": "/data/images/CS-2021-S2/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "é(n2)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q19",
+      "number": 9,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.9\nLet L C {0, 1} * be an arbitrary regular language accepted by a minimal DFA with\nk states. Which one of the following languages must necessarily be accepted by a\nminimal DFA with k states?\nL - {01}",
+      "imageUrl": "/data/images/CS-2021-S2/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L u {01}",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q20",
+      "number": 10,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.10\nConsider the following ANSI C program.\n```c\n#include <stdio.\n```\nint main(){\nint arr [4] [5] ;\nint i, j;\n```text\nfor (i=0; i<4; i++){\nfor (j=0; j<5; j++){\n```\narr[i] [j]\n= 10*i + j;\nprintf (t' * (arr[l] + 9));\n```text\nreturn 0;\n```\nWhat is the output of the above program?\n14",
+      "imageUrl": "/data/images/CS-2021-S2/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "30\n2021\nGraduate Aptitude Test in Engineering 2021\nQ.II — Q.15 Multiple Select Question (MSQ), carry ONE mark each (no negative marks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q21",
+      "number": 11,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Q.II\nConsider the following sets, where n 2 2:\nSr: Set of all n x n matrices with entries from the set {a, b, c}\n,S2: Set of all functions from the set {0, 1, 2, ...,n2 — 1} to the set {0, 1, 2}\nWhich of the following choice(s) is/are correct?\nThere does not exist a bijection from Sl to S2.",
+      "imageUrl": "/data/images/CS-2021-S2/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There exists a surjection from Sl to SQ.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "There exists a bijection from Sl to SQ.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "There does not exist an injection from Sl to S2.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B; C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q22",
+      "number": 12,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Q.12\nLet LI be a regular language and 142 be a context-free language.\nWhich of the\nfollowing languages is/are context-free?\nLI nT2",
+      "imageUrl": "/data/images/CS-2021-S2/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "LI U (142 U G)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B; C; D",
+        "msq": [
+          [
+            "B",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q23",
+      "number": 13,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Q.13\nIn the context of compilers, which of the following is/are NOT an intermediate\nrepresentation of the source program?\nThree address code",
+      "imageUrl": "/data/images/CS-2021-S2/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A bstract Syntax Tree (AST)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Control Flow Graph (CFG)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Symbol table",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "msq": [
+          [
+            "D"
+          ]
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q24",
+      "number": 14,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Q.14\nWhich of the following statement(s) is/are correct in the context of CPU scheduling?\nTurnaround time includes waiting time.",
+      "imageUrl": "/data/images/CS-2021-S2/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The goal is to only maximize CPU utilization and minimize throughput.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Round-robin policy can be used even when the CPU time required by each of the\nprocesses is not known apriori.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Implementing preemptive scheduling needs hardware support.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; C; D",
+        "msq": [
+          [
+            "A",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q25",
+      "number": 15,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Q.15\nChoose the correct choice(s) regarding the following propositional logic assertion\ns:\nS is neither a tautology nor a contradiction.",
+      "imageUrl": "/data/images/CS-2021-S2/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S is a tautology.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S is a contradiction.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The antecedent of S is logically equivalent to the consequent of S.\n2021\nGraduate Aptitude Test in Engineering 2021\nQ.16 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B; D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q26",
+      "number": 16,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.16\nConsider a complete binary tree with 7 nodes. Let A denote the set of first 3\nelements obtained by performing Breadth-First Search (BFS) starting from the\nroot. Let B denote the set of first 3 elements obtained by performing Depth-First\nSearch (DFS) starting from the root.\nThe value of IA — 131 is",
+      "imageUrl": "/data/images/CS-2021-S2/q26.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1 to 1",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q27",
+      "number": 17,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.17\nConsider the following deterministic finite automaton (DFA).\n1\nstart\n1\n1\nThe number of strings of length 8 accepted by the above automaton is",
+      "imageUrl": "/data/images/CS-2021-S2/q27.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "256 to 256",
+        "nat": [
+          {
+            "min": 256.0,
+            "max": 256.0
+          }
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q28",
+      "number": 18,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.18\nIf and y are two decimal digits and (0.1101)2 = (0.8xy5)10, the decimal value of\nx + y is",
+      "imageUrl": "/data/images/CS-2021-S2/q28.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q29",
+      "number": 19,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.19\nConsider a set-associative cache of size 2KB (IKB = 210 bytes) with cache block\nsize of 64 bytes. Assume that the cache is byte-addressable and a 32-bit address is\nused for accessing the cache. If the width of the tag field is 22 bits, the associativity\nof the cache is\n2021\nGraduate Aptitude Test in Engineering 2021",
+      "imageUrl": "/data/images/CS-2021-S2/q29.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2 to 2",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q30",
+      "number": 20,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.20\nConsider a computer system with DMA support. The DMA module is transferring\none 8-bit character in one CPU cycle from a device to memory through cycle stealing\nat regular intervals. Consider a 2 NIHz processor. If 0.5% processor cycles are used\nfor DNIA, the data transfer rate of the device is\nbits per second.",
+      "imageUrl": "/data/images/CS-2021-S2/q30.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "80000 to 80000",
+        "nat": [
+          {
+            "min": 80000.0,
+            "max": 80000.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q31",
+      "number": 21,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.21\nA data file consisting of student-records is stored on a hard disk with block\nsize of 4096 bytes. The data file is sorted on the primary key RollNo. The size of\na record pointer for this disk is 7 bytes. Each student-record has a candidate key\nattribute called ANum of size 12 bytes. Suppose an index file with records consisting\nof two fields, ANum value and the record pointer to the corresponding student record,\nis built and stored on the same disk. Assume that the records of data file and index\nfile are not split across disk blocks. The number of blocks in the index file is",
+      "imageUrl": "/data/images/CS-2021-S2/q31.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "698 to 698",
+        "nat": [
+          {
+            "min": 698.0,
+            "max": 698.0
+          }
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q32",
+      "number": 22,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.22\nFor a given biased coin, the probability that the outcome of a toss is a head is 0.4.\nThis coin is tossed 1,000 times. Let X denote the random variable whose value\nis the number of times that head appeared in these 1,000 tosses. The standard\ndeviation of X (rounded to 2 decimal places) is",
+      "imageUrl": "/data/images/CS-2021-S2/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "15.00 to 16.00",
+        "nat": [
+          {
+            "min": 15.0,
+            "max": 16.0
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q33",
+      "number": 23,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.23\nConsider the following ANSI C function:\nint SomeFunction(int x, int y)\n```text\nif ( (x\n```\n1) II (y\n1)) return 1;\n```text\nif (x ==\n```\ny) return x;\n```text\nif (x > y) return SomeFunction(x — y, y) ;\nif (y > x) return SomeFunction(x, y — x) ;\n```\nThe value returned by SomeFunction(15, 255) is\n2021\nGraduate Aptitude Test in Engineering 2021",
+      "imageUrl": "/data/images/CS-2021-S2/q33.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "15 to 15",
+        "nat": [
+          {
+            "min": 15.0,
+            "max": 15.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q34",
+      "number": 24,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.24\nSuppose that P is a 4 x 5 matrix such that every solution of the equation Px = O\nis a scalar multiple of [2 5 4 g IJT. The rank of P is",
+      "imageUrl": "/data/images/CS-2021-S2/q34.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4 to 4",
+        "nat": [
+          {
+            "min": 4.0,
+            "max": 4.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q35",
+      "number": 25,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Suppose that f: R —s R is a continuous function on the interval [-3, 3] and\nQ.25\na differentiable function in the interval (-3, 3) such that for every x in the\ninterval, f '(x) 2. If f (-3) = 7, then f (3) is at most\nQ.26 — Q.39 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong\n2021\nGraduate Aptitude Test in Engineering 2021\nanswer:\n- 2/3).",
+      "imageUrl": "/data/images/CS-2021-S2/q35.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "19 to 19",
+        "nat": [
+          {
+            "min": 19.0,
+            "max": 19.0
+          }
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Differentiation & Gradients",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q36",
+      "number": 26,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.26\nConsider the string abbccddeee. Each letter in the string must be assigned a\nbinary code satisfying the following properties:\n1. For any two letters, the code assigned to one letter must not be a prefix of the\ncode assigned to the other letter.\n2. For any two letters of the same frequency, the letter which occurs earlier in the\ndictionary order is assigned a code whose length is at most the length of the\ncode assigned to the other letter.\nAmong the set of all binary code assignments which satisfy the above two properties,\nwhat is the minimum length of the encoded string?\n21",
+      "imageUrl": "/data/images/CS-2021-S2/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "23",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "25",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "30\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q37",
+      "number": 27,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.27\nAssume a two-level inclusive cache hierarchy, LI and 12, where L2 is the larger of\nthe two. Consider the following statements.\nRead misses in a write through LI cache do not result in writebacks\nof dirty lines to the L2.\nWrite allocate policy must be used in conjunction with write\nthrough caches and no-write allocate policy is used with writeback\ncaches.\nWhich of the following statements is correct?\nSl is true and S2 is false",
+      "imageUrl": "/data/images/CS-2021-S2/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sl is false and is true",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Sl is true and S2 is true",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Sl is false and is false\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q38",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\nSuppose we want to design a synchronous circuit that processes a string of 0's\nand I's. Given a string, it produces another string by replacing the first 1 in any\nsubsequence of consecutive 1 's by a 0. Consider the following example.\nInput sequence:\n00100011000011100\nOutput sequence: 00000001000001100\nA Mealy Machine is a state machine where both the next state and the output are\nfunctions of the present state and the current input.\nThe above mentioned circuit can be designed as a two-state Mealy machine. The\nstates in the Mealy machine can be represented using Boolean values 0 and 1. We\ndenote the current state, the next state, the next incoming bit, and the output bit\nof the Mealy machine by the variables s, t, b and y respectively.\nAssume the initial state of the Mealy machine is 0.\nWhat are the Boolean expressions corresponding to t and y in terms of s and b?\ny = sb",
+      "imageUrl": "/data/images/CS-2021-S2/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "y = sb",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "y = sb",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "y = sb\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q39",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.29\nIn an examination, a student can choose the order in which two questions (QuesA\nand QuesB) must be attempted.\n- If the first question is answered wrong, the student gets zero marks.\n- If the first question is answered correctly and the second question is not answered\ncorrectly, the student gets the marks only for the first question.\n- If both the questions are answered correctly, the student gets the sum of the\nmarks of the two questions.\nThe following table shows the probability of correctly answering a question and the\nmarks of the question respectively.\nquestion probability of answering correctly marks\nQuesA\n0.8\n10\nQuesB\n0.5\n20\nAssuming that the student always wants to maximize her expected marks in the\nexamination, in which order should she attempt the questions and what is the\nexpected marks for that order (assume that the questions are independent)?\nFirst QuesA and then QuesB. Expected marks 14.",
+      "imageUrl": "/data/images/CS-2021-S2/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "First QuesB and then QuesA. Expected marks 14.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "First QuesB and then QuesA. Expected marks 22.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "First QuesA and then QuesB. Expected marks 16.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q40",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.30\nConsider the following ANSI C code segment:\nz = x + 3 + y—>fl + y—>f2;\n```text\nfor (i = 0; i < 200 • 1\nif (z > i) {\n```\nq -q + y->fl;\n```text\nelse {\n```\nP -p + y->f2;\nAssume that the variable y points to a struct (allocated on the heap) containing\ntwo fields f1 and f 2, and the local variables x, y, z, p, q, and i are allotted\nregisters. Common sub-expression elimination (CSE) optimization is applied on\nthe code. The number of addition and dereference operations (of the form 1\nor y—>f2 ) in the optimized code, respectively, are:\n403 and 102",
+      "imageUrl": "/data/images/CS-2021-S2/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "203 and 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "303 and 102",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "303 and 2\nGATE\n2021\nGraduate Aptitude Test in Engineering 2021\nOrganising Institute - IIT Bombay\nComputer Science and Information Technology (CS, Set-2)\n(0.31\nThe relation scheme given below is used to store information about the employees of\na company, where empld is the key and deptld indicates the department to which\nthe employee is assigned. Each employee is assigned to exactly one department.\nemp (empld, name, gender, salary, deptld)\nConsider the following SQL query:\nselect deptld, count\nfrom emp\nwhere gender = \"female\" and salary > (select avg(salary) from emp)\ngroup by deptld;\nThe above query gives, for each department in the company, the number of\nfemale employees whose salary is greater than the average salary of\nemployees in the department.\nemployees in the company.\nfemale employees in the department.\nfemale employees in the company.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q41",
+      "number": 31,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "GATE\nGraduate Aptitude Test in Engineering 2021\n2021\nOrganising Institute - IIT Bombay\nComputer Science and Information Technology (CS, Set-2)",
+      "imageUrl": "/data/images/CS-2021-S2/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q42",
+      "number": 32,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.32\nLet S be the following schedule of operations of three transactions Tl, T2 and Tg\nin a relational database system:\nR2(Y), RI Rg(Z), RI W'I(X), R2(Z), W'2(Y), Rg(X), W'3(Z)\nConsider the statements P and Q below:\nP: S is conflict-serializable.\nQ: If Tg commits before Tl finishes, then S is recoverable.\nWhich one of the following choices is correct?\nBoth P and Q are true.",
+      "imageUrl": "/data/images/CS-2021-S2/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P is true and Q is false.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "P is false and Q is true.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both P and Q are false.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q43",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\nA bag has r red balls and b black balls. All balls are identical except for their\ncolours. In a trial, a ball is randomly drawn from the bag, its colour is noted and\nthe ball is placed back into the bag along with another ball of the same colour.\nNote that the number of balls in the bag will increase by one, after the trial. A\nsequence of four such trials is conducted. Which one of the following choices gives\nthe probability of drawing a red ball in the fourth trial?",
+      "imageUrl": "/data/images/CS-2021-S2/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(r\nr+b r+b+1J (r+b+2J\n3)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q44",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.34\nConsider the cyclic redundancy check (CRC) based error detecting scheme having\nthe generator polynomial x g + X +1. Suppose the message numgnunumo 11000\nis to be transmitted. Check bits ct2c1co are appended at the end of the message by\nthe transmitter using the above CRC scheme. The transmitted bit string is denoted\nby numgmenurnocytco. The value of the checkbit sequence c,ylco is\n101",
+      "imageUrl": "/data/images/CS-2021-S2/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "110",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "100",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "111\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q45",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.35\nConsider the following ANSI C program:\n```c\n#include <stdio.h>\n#include <stdlib.h>\n```\nstruct Node{\nint value;\nstruct Node *next;} ;\nint main(){\nstruct Node *boxE, *head,\n*boxN; int index — 0;\nboxE — head — (struct Node\n* ) malloc(sizeof (struct Node)) ;\nhead—>value — index;\n```text\nfor (index = 1; index 3;\n```\nindex++) {\nboxN = (struct Node *)\nmalloc (sizeof (struct Node)) ;\nboxE—>next — boxN ;\nboxN—>va1ue = index ;\nboxE = boxN;\n```text\nfor (index = 0; index 3;\n```\nindex++) {\nprintf ( 11 Value at index\n%d is index, head—>value) ;\nhead = ;\nprintf (\"Value at index\n%d is index+l, head—>value) ;\nWhich one of the statements below is correct about the program?\nUpon execution, the program creates a linked-list of five nodes.",
+      "imageUrl": "/data/images/CS-2021-S2/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Upon execution, the program goes into an infinite loop.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "It has a missing return which will be reported as an error by the compiler.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "It dereferences an uninitialized pointer that may result in a run-time error.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q46",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.36\nConsider the following two statements about regular languages:\nSl: Every infinite regular language contains an undecidable language as a subset.\n,S2: Every finite language is regular.\nWhich one of the following choices is correct?\nOnly Sl is true.",
+      "imageUrl": "/data/images/CS-2021-S2/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only S2 is true.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both Sl and S2 are true.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither Sl nor is true.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q47",
+      "number": 37,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.37\nFor two n-dimensional real vectors P and Q, the operation s(P, Q) is defined as\nfollows:\nLet C be a set of 10-dimensional non-zero real vectors such that for every pair of\ndistinct vectors P, Q e C, s(P, Q) 0. What is the maximum cardinality possible\nfor the set C?",
+      "imageUrl": "/data/images/CS-2021-S2/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "11",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "100\nGraduate Aptitude Test in Engineering 2021\n2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q48",
+      "number": 38,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.38\nFor a statement S in a program, in the context of liveness analysis, the following\nsets are defined:\nUSE(S)\nthe set of variables used in S\nIN(S)\nthe set of variables that are live at the entry of S\nOUT(S)\nthe set of variables that are live at the exit of S\nConsider a basic block that consists of two statements, Sl followed by SQ.\nWhich one of the following statements is correct?\nOUT(SI) IN(S2)",
+      "imageUrl": "/data/images/CS-2021-S2/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "OUT(SI) IN(SI) U USE(SI)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "OUT(SI)\n= IN(S2) u OUT(S2)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "OUT(SI)\n= USE(SI) u IN(S2)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q49",
+      "number": 39,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.39\nFor constants a 2 1 and b > 1, consider the following recurrence defined on the\nnon-negative integers:\nWhich one of the following options is correct about the recurrence T (n)?\nIf f (n) is n log2(n), then T (n) is log2(n)).",
+      "imageUrl": "/data/images/CS-2021-S2/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "If f(n) is\nthen T (n) is\nlog2(n)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "If f (n) is for some € > 0, then T (n) is",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "If f (n) is then T (n) is\n2021\nGraduate Aptitude Test in Engineering 2021\nQ.40 — Q.47 Multiple Select Question (MSQ), carry TWO mark each (no negative marks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q50",
+      "number": 40,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Suppose the following functional dependencies hold on a relation U with attributes\nQ.40\nP, Q, R, S, and T:\nRS -+ T\nWhich of the following functional dependencies can be inferred from the above\nfunctional dependencies?\nPS T",
+      "imageUrl": "/data/images/CS-2021-S2/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; C; D",
+        "msq": [
+          [
+            "A",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q51",
+      "number": 41,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "(2.41\nFor a string w, we define WR to be the reverse of w. For example, if w —\n— 01101\nthen WR = 10110.\nWhich of the following languages is/are context-free?\n{wxwRxR I w, x e {0,",
+      "imageUrl": "/data/images/CS-2021-S2/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "{wwR:rxR I w, x e {0,",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "{wxwR I w, x e {o,",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{wxxRwR I w, x e {O,\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B; C; D",
+        "msq": [
+          [
+            "B",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q52",
+      "number": 42,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "(2.42\nConsider the following multi-threaded code segment (in a mix of C and pseudo-\ncode), invoked by two processes Pl and P2, and each of the processes spawns two\nthreads Tl and T2:\nint x = 0;\n// global\nLock LI;\n// global\nmain() {\ncreate a thread to execute foo ( ) ;\n// Thread Tl\ncreate a thread to execute foo ( ) ;\n// Thread TQ\nwait for the two threads to finish execution;\nprint (x) ; }\nfoo() {\nint y — 0;\nAcquire LI ;\nRelease ;\nprint (y) ; }\nWhich of the following statement(s) is/are correct?\nBoth Pl and P2 will print the value of x as 2.",
+      "imageUrl": "/data/images/CS-2021-S2/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "At least one of Pl and P2 will print the value of x as 4.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "At least one of the threads will print the value of y as 2.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both Tl and T2, in both the processes, will print the value of y as 1.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q53",
+      "number": 43,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Q.43\nConsider a computer system with multiple shared resource types, with one instance\nper resource type. Each instance can be owned by only one process at a time.\nOwning and freeing of resources are done by holding a global lock (L). The following\nscheme is used to own a resource instance :\nfunction OWNRESOURCE(Resource R)\nAcquire lock L // a global lock\nif R is available then\nAcquire R\nRelease lock L\nelse\nif R is owned by another process P then\nTerminate P, after releasing all resources owned by P\nAcquire R\nRestart P\nRelease lock L\nend if\nend if\nend function\nWhich of the following choice(s) about the above scheme is/are correct?\nThe scheme ensures that deadlocks will not occur.",
+      "imageUrl": "/data/images/CS-2021-S2/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The scheme may lead to live-lock.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The scheme may lead to starvation.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The scheme violates the mutual exclusion property.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; B; C",
+        "msq": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q54",
+      "number": 44,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Q. 44\nIf the numerical value of a '2-byte unsigned integer on a little endian computer\nis 255 more than that on a big endian computer, which of the following choices\nrepresent(s) the unsigned integer on a little endian computer?\nox6665",
+      "imageUrl": "/data/images/CS-2021-S2/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ox0001",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Ox4243",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Ox0100\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q55",
+      "number": 45,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Q.45\nConsider a computer network using the distance vector routing algorithm in its\nnetwork layer. The partial topology of the network is as shown below.\nx\nz\nThe objective is to find the shortest-cost path from the router R to routers P and Q.\nAssume that R does not initially know the shortest routes to P and Q. Assume that\nR has three neighbouring routers denoted as X, Y, and Z. During one iteration,\nR measures its distance to its neighbours X, Y, and Z as 3, 2, and 5, respectively.\nRouter R gets routing vectors from its neighbours that indicate that the distance\nto router P from routers X, Y, and Z are 7, 6, and 5, respectively. The routing\nvector also indicates that the distance to router Q from routers X, Y, and Z are\n4, 6, and 8, respectively. Which of the following statement(s) is/are correct with\nrespect to the new routing table of R, after updation during this iteration?\nThe distance from R to P will be stored as 10.",
+      "imageUrl": "/data/images/CS-2021-S2/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The distance from R to Q will be stored as 7.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The next hop router for a packet from R to P is Y.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The next hop router for a packet from R to Q is Z.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B; C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q56",
+      "number": 46,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Q.46\nConsider the following directed graph:\ns\nWhich of the following is/are correct about the graph?\nThe graph does not have a topological order.",
+      "imageUrl": "/data/images/CS-2021-S2/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A depth-first traversal starting at vertex S classifies three directed edges as back\nedges.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The graph does not have a strongly connected component.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "For each pair of vertices u and v, there is a directed path from u to v.\n2021\nGraduate Aptitude Test in Engineering 2021",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; B",
+        "msq": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q57",
+      "number": 47,
+      "section": "CS",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Q.47\nWhich of the following regular expressions represent(s) the set of all binary numbers\nthat are divisible by three? Assume that the string € is divisible by three.\n(0 + 1(01*0)*1)*",
+      "imageUrl": "/data/images/CS-2021-S2/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2021\nGraduate Aptitude Test in Engineering 2021\nQ.48 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A; B; C",
+        "msq": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q58",
+      "number": 48,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.48\nConsider a three-level page table to translate a 39-bit virtual address to a physical\naddress as shown below.\n39-bit virtual address —\nLevel 1\nLevel 2\nI Level 3\nPage\nI offset\noffset\noffset\noffset\n9 bits\n9 bits\n9 bits\n12 bits\nThe page size is 4KB (1 KB 210 bytes) and page table entry size at every level\nis 8 bytes. A process P is currently using 2GB (IGB = 230 bytes) virtual memory\nwhich is mapped to 2GB of physical memory. The minimum amount of memory\nrequired for the page table of P across all levels is",
+      "imageUrl": "/data/images/CS-2021-S2/q58.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4108 to 4108",
+        "nat": [
+          {
+            "min": 4108.0,
+            "max": 4108.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q59",
+      "number": 49,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "(2.49\nConsider the following ANSI C program.\n```c\n#include <stdio.\n```\nint foo (int x, int y, int q)\n```text\nif ( (x <= 0) (y 0))\nreturn q;\nif (x 0)\nreturn foo (x, y—q, q) ;\nif (y 0)\nreturn foo (x—q, y, q) ;\nreturn foo(x, y—q, q) + foo (x-q,\n```\ny,\nint main()\nint r — ;\nprintf ( ll%d\", r) ;\n```text\nreturn 0;\n```\nThe output of the program upon execution is\n2021\nGraduate Aptitude Test in Engineering 2021",
+      "imageUrl": "/data/images/CS-2021-S2/q59.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "60 to 60",
+        "nat": [
+          {
+            "min": 60.0,
+            "max": 60.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q60",
+      "number": 50,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "(2.50\nLet S be a set consisting of 10 elements. The number of tuples of the form (A, B)\nsuch that A and B are subsets of S, and A C B is",
+      "imageUrl": "/data/images/CS-2021-S2/q60.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "59049 to 59049",
+        "nat": [
+          {
+            "min": 59049.0,
+            "max": 59049.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q61",
+      "number": 51,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.51\nConsider the following augmented grammar with O, <, a, b, c} as the set\nof terminals.\nLet 10\nThe number of items in the set",
+      "imageUrl": "/data/images/CS-2021-S2/q61.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8 to 8",
+        "nat": [
+          {
+            "min": 8.0,
+            "max": 8.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q62",
+      "number": 52,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "(2.52\nConsider a Boolean function f (w, x, y, z) such that\n1\nThe number of literals in the minimal sum-of-products expression of f is\n2021\nGraduate Aptitude Test in Engineering 2021",
+      "imageUrl": "/data/images/CS-2021-S2/q62.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6 to 6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q63",
+      "number": 53,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.53\nConsider a pipelined processor with 5 stages, Instruction Fetch (IF), Instruction\nDecode (ID), Execute (DC), Memory Access MEM), and Write Back (WB). Each stage\nof the pipeline, except the EX stage, takes one cycle. Assume that the ID stage\nmerely decodes the instruction and the register read is performed in the stage.\nThe EX stage takes one cycle for ADD instruction and two cycles for MUL instruction.\nIgnore pipeline register latencies.\nConsider the following sequence of 8 instructions:\nADD, MUL, ADD, MUL, ADD, MUL, ADD, MUL\nAssume that every MUL instruction is data-dependent on the ADD instruction just\nbefore it and every ADD instruction (except the first ADD) is data-dependent on the\nMUL instruction just before it. The Speedup is defined as follows:\nExecution time without operand forwarding\nSpeedup =\nExecution time with operand forwarding\nThe Speedup achieved in executing the given instruction sequence on the pipelined\nprocessor (rounded to 2 decimal places) is",
+      "imageUrl": "/data/images/CS-2021-S2/q63.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.87 to 1.88",
+        "nat": [
+          {
+            "min": 1.87,
+            "max": 1.88
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q64",
+      "number": 54,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "(2.54\nConsider a network using the pure ALOHA medium access control protocol, where\n106\neach frame is of length 1,000 bits. The channel transmission rate is 1 Mbps\nbits per second). The aggregate number of transmissions across all the nodes (in-\ncluding new frame transmissions and retransmitted frames due to collisions) is\nmodelled as a Poisson process with a rate of 1,000 frames per second. Throughput\nis defined as the average number of frames successfully transmitted per second. The\nthroughput of the network (rounded to the nearest integer) is\n2021\nGraduate Aptitude Test in Engineering 2021",
+      "imageUrl": "/data/images/CS-2021-S2/q64.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "130 to 140",
+        "nat": [
+          {
+            "min": 130.0,
+            "max": 140.0
+          }
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    },
+    {
+      "id": "CS-2021-S2-Q65",
+      "number": 55,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.55\nIn a directed acyclic graph with a source vertex s, the quality-score of a directed\npath is defined to be the product of the weights of the edges on the path. Further,\nfor a vertex v other than s, the quality-score of v is defined to be the maximum\namong the quality-scores of all the paths from s to v. The quality-score of s is\nassumed to be 1.\ng\n1\n1\n9\n9\n9\nd\n1\n9\n1\n1\n1\n9\n1\na\nThe sum of the quality-scores of all the vertices in the graph shown above is\nEND OF QUESTION PAPER",
+      "imageUrl": "/data/images/CS-2021-S2/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "929 to 929",
+        "nat": [
+          {
+            "min": 929.0,
+            "max": 929.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "mixed_cs_ocr_cropped"
+      ]
+    }
+  ]
+}

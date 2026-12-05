@@ -1,0 +1,2522 @@
+{
+  "id": "CS-2016-S1",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2016,
+  "setLabel": "Set 1",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "CS-2016-S1-Q01",
+      "CS-2016-S1-Q02",
+      "CS-2016-S1-Q03",
+      "CS-2016-S1-Q04",
+      "CS-2016-S1-Q05",
+      "CS-2016-S1-Q06",
+      "CS-2016-S1-Q07",
+      "CS-2016-S1-Q08",
+      "CS-2016-S1-Q09",
+      "CS-2016-S1-Q48",
+      "CS-2016-S1-Q60"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "CS-2016-S1-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/CS-2016-S1/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "I n a process, the number of cycles to failure decreases exponentially with an increase in load. At a",
+      "imageUrl": "/data/images/CS-2016-S1/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q11",
+      "number": 1,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Let p,q,r,s represent the following propositions.\np: x ∈ {8,9,10,11,12}\nq: x is a composite number\nr: x is a perfect square\ns: x is a prime number\nThe integer x ≥ 2 which satisfies ¬((p ⇒ q)∧(¬r ∨¬s)) is .",
+      "imageUrl": "/data/images/CS-2016-S1/q11.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "11.0 : 11.0",
+        "nat": [
+          {
+            "min": 11.0,
+            "max": 11.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q12",
+      "number": 2,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let an be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of\nthe following is the recurrence relation for an?",
+      "imageUrl": "/data/images/CS-2016-S1/q12.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "an = an−1 +2an−2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "an = an−1 +an−2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "an = 2an−1 +an−2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "an = 2an−1 +2an−2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q13",
+      "number": 3,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "sin(x−4)\nlim = .\nx→4 x−4",
+      "imageUrl": "/data/images/CS-2016-S1/q13.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.0 : 1.0",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q14",
+      "number": 4,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A probability density function on the interval [a,1] is given by 1/x2 and outside this interval\nthe value of the function is zero. The value of a is .",
+      "imageUrl": "/data/images/CS-2016-S1/q14.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.5 : 0.5",
+        "nat": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q15",
+      "number": 5,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "√\nTwo eigenvalues of a 3 × 3 real matrix P are (2 + −1) and 3. The determinant of P is\n.\nCS(Set A) 1/17",
+      "imageUrl": "/data/images/CS-2016-S1/q15.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "15.0 : 15.0",
+        "nat": [
+          {
+            "min": 15.0,
+            "max": 15.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q16",
+      "number": 6,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the Boolean operator # with the following properties:\nx#0 = x, x#1 = x¯, x#x = 0 and x#x¯ = 1. Then x#y is equivalent to",
+      "imageUrl": "/data/images/CS-2016-S1/q16.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "xy¯+x¯y",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "xy¯+x¯y¯",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x¯y+xy",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "xy+x¯y¯",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q17",
+      "number": 7,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The 16-bit 2’s complement representation of an integer is 1111 1111 1111 0101; its decimal\nrepresentation is .",
+      "imageUrl": "/data/images/CS-2016-S1/q17.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "-11.0 : -11.0",
+        "nat": [
+          {
+            "min": -11.0,
+            "max": -11.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q18",
+      "number": 8,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "We want to design a synchronous counter that counts the sequence 0-1-0-2-0-3 and then\nrepeats. The minimum number of J-K flip-flops required to implement this counter is\n.",
+      "imageUrl": "/data/images/CS-2016-S1/q18.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3.0 : 4.0",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 4.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q19",
+      "number": 9,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A processor can support a maximum memory of 4 GB, where the memory is word-addressable\n(a word consists of two bytes). The size of the address bus of the processor is at least\nbits.",
+      "imageUrl": "/data/images/CS-2016-S1/q19.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "31.0 : 31.0",
+        "nat": [
+          {
+            "min": 31.0,
+            "max": 31.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q20",
+      "number": 10,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are\nperformed efficiently. Which one of the following statements is CORRECT (n refers to the\nnumber of items in the queue)?",
+      "imageUrl": "/data/images/CS-2016-S1/q20.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both operations can be performed in O(1) time",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "At most one operation can be performed in O(1) time but the worst case time for\nthe other operation will be Ω(n)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The worst case time complexity for both operations will be Ω(n)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Worst case time complexity for both operations will be Ω(logn)\nCS(Set A) 2/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q21",
+      "number": 11,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider the following directed graph:\nb c\na f\nd e\nThe number of different topological orderings of the vertices of the graph is .",
+      "imageUrl": "/data/images/CS-2016-S1/q21.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6.0 : 6.0",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q22",
+      "number": 12,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following C program.\n```text\nvoid f(int, short);\nvoid main()\n```\n{\nint i = 100;\nshort s = 12;\nshort *p = &s;\n__________ ; // call to f()\n}\nWhich one of the following expressions, when placed in the blank above, will NOT result in\na type checking error?",
+      "imageUrl": "/data/images/CS-2016-S1/q22.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "f(s,*s)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "i = f(i,s)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "f(i,*s)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "f(i,*p)\nCS(Set A) 3/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q23",
+      "number": 13,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The worst case running times of Insertion sort, Merge sort and Quick sort, respectively, are:",
+      "imageUrl": "/data/images/CS-2016-S1/q23.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(nlogn), Θ(nlogn), and Θ(n2)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Θ(n2), Θ(n2), and Θ(nlogn)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Θ(n2), Θ(nlogn), and Θ(nlogn)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Θ(n2), Θ(nlogn), and Θ(n2)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q24",
+      "number": 14,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let G be a weighted connected undirected graph with distinct positive edge weights. If every\nedge weight is increased by the same value, then which of the following statements is/are\nTRUE?\nP: Minimum spanning tree of G does not change\nQ: Shortest path between any pair of vertices does not change",
+      "imageUrl": "/data/images/CS-2016-S1/q24.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "P only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Neither P nor Q",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both P and Q\nCS(Set A) 4/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q25",
+      "number": 15,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider the following C program.\n```c\n#include<stdio.h>\nvoid mystery(int *ptra, int *ptrb) {\n        int *temp;\n        temp = ptrb;\n        ptrb = ptra;\n        ptra = temp;\n```\n}\nint main() {\nint a=2016, b=0, c=4, d=42;\nmystery(&a, &b);\n```text\nif (a < c)\n        mystery(&c, &a);\n```\nmystery(&a, &d);\nprintf(\"%d\\n\", a);\n}\nThe output of the program is .",
+      "imageUrl": "/data/images/CS-2016-S1/q25.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2016.0 : 2016.0",
+        "nat": [
+          {
+            "min": 2016.0,
+            "max": 2016.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q26",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which of the following languages is generated by the given grammar?\nS −→ aS | bS | ε",
+      "imageUrl": "/data/images/CS-2016-S1/q26.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "{anbm | n,m ≥ 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "{w ∈ {a,b}∗ | w has equal number of a’s and b’s }",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "{an | n ≥ 0}∪{bn | n ≥ 0}∪{anbn | n ≥ 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{a,b}∗\nCS(Set A) 5/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q27",
+      "number": 17,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which of the following decision problems are undecidable?\nI. Given NFAs N1 and N2, is L(N1)∩L(N2) = Φ?\nII. Given a CFG G = (N,Σ,P,S) and a string x ∈ Σ∗, does x ∈ L(G)?\nIII. Given CFGs G1 and G2, is L(G1) = L(G2)?\nIV. Given a TM M, is L(M) = Φ?",
+      "imageUrl": "/data/images/CS-2016-S1/q27.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "I and IV only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "II and III only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "III and IV only",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "II and IV only",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q28",
+      "number": 18,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following regular expressions represents the language: the set of all binary\nstrings having two consecutive 0s and two consecutive 1s?",
+      "imageUrl": "/data/images/CS-2016-S1/q28.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "(0+1)∗0011(0+1)∗ +(0+1)∗1100(0+1)∗",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(0+1)∗(00(0+1)∗11+11(0+1)∗00)(0+1)∗",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(0+1)∗00(0+1)∗ +(0+1)∗11(0+1)∗",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "00(0+1)∗11+11(0+1)∗00",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q29",
+      "number": 19,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider the following code segment.\nx = u - t;\ny = x * v;\nx = y + w;\ny = t - z;\ny = x * y;\nThe minimum number of total variables required to convert the above code segment to static\nsingle assignment form is .\nCS(Set A) 6/17",
+      "imageUrl": "/data/images/CS-2016-S1/q29.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10.0 : 10.0",
+        "nat": [
+          {
+            "min": 10.0,
+            "max": 10.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q30",
+      "number": 20,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths\nsubmitted at the same time to a computer system. Which one of the following process\nscheduling algorithms would minimize the average waiting time in the ready queue?",
+      "imageUrl": "/data/images/CS-2016-S1/q30.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Shortest remaining time first",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Round-robin with time quantum less than the shortest CPU burst",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Uniform random",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Highest priority first with priority proportional to CPU burst length",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q31",
+      "number": 21,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which of the following is NOT a superkey in a relational schema with attributes\nV, W, X, Y, Z and primary key V Y?",
+      "imageUrl": "/data/images/CS-2016-S1/q31.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "VXYZ",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "VWXZ",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "VWXY",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "VWXYZ",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q32",
+      "number": 22,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following is NOT a part of the ACID properties of database transactions?",
+      "imageUrl": "/data/images/CS-2016-S1/q32.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Atomicity",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Consistency",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Isolation",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Deadlock-freedom\nCS(Set A) 7/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q33",
+      "number": 23,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A database of research articles in a journal uses the following schema.\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE)\nThe primary key is (VOLUME, NUMBER, STARTPAGE, ENDPAGE) and the following\nfunctional dependencies exist in the schema.\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE) → TITLE\n(VOLUME, NUMBER) → YEAR\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE) → PRICE\nThe database is redesigned to use the following schemas.\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, PRICE)\n(VOLUME, NUMBER, YEAR)\nWhich is the weakest normal form that the new database satisfies, but the old one does not?",
+      "imageUrl": "/data/images/CS-2016-S1/q33.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1NF",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2NF",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3NF",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "BCNF",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q34",
+      "number": 24,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which one of the following protocols is NOT used to resolve one form of address to another\none?",
+      "imageUrl": "/data/images/CS-2016-S1/q34.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "DNS",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ARP",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "DHCP",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "RARP",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q35",
+      "number": 25,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which of the following is/are example(s) of stateful application layer protocols?\n(i) HTTP\n(ii) FTP\n(iii) TCP\n(iv) POP3",
+      "imageUrl": "/data/images/CS-2016-S1/q35.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "(i) and (ii) only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(ii) and (iii) only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(ii) and (iv) only",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(iv) only\nCS(Set A) 8/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q36",
+      "number": 26,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The coefficient of x12 in (x3 +x4 +x5 +x6 +···)3 is .",
+      "imageUrl": "/data/images/CS-2016-S1/q36.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10.0 : 10.0",
+        "nat": [
+          {
+            "min": 10.0,
+            "max": 10.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q37",
+      "number": 27,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the recurrence relation a1 = 8, an = 6n2 +2n+an−1. Let a99 = K ×104. The value\nof K is .",
+      "imageUrl": "/data/images/CS-2016-S1/q37.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "197.9 : 198.1",
+        "nat": [
+          {
+            "min": 197.9,
+            "max": 198.1
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q38",
+      "number": 28,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A function f : ℕ+ → ℕ+, defined on the set of positive integers ℕ+, satisfies the following\nproperties:\nf(n) = f(n/2) if nis even\nf(n) = f(n+5) if nis odd\nLet R = {i|∃j : f(j) = i} be the set of distinct values that f takes. The maximum possible size\nof R is .",
+      "imageUrl": "/data/images/CS-2016-S1/q38.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.0 : 2.0",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q39",
+      "number": 29,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the following experiment.\nStep 1. Flip a fair coin twice.\nStep 2. If the outcomes are (TAILS, HEADS) then output Y and stop.\nStep 3. If the outcomes are either (HEADS, HEADS) or (HEADS, TAILS), then output N and\nstop.\nStep 4. If the outcomes are (TAILS, TAILS), then go to Step 1.\nThe probability that the output of the experiment is Y is (up to two decimal places)\n.\nCS(Set A) 9/17",
+      "imageUrl": "/data/images/CS-2016-S1/q39.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.33 : 0.34",
+        "nat": [
+          {
+            "min": 0.33,
+            "max": 0.34
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q40",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the two cascaded 2-to-1 multiplexers as shown in the figure.\nR\n0 0 2−to−1 0 2−to−1 X\nR 1  MUX 1  MUX\ns s\nP Q\nThe minimal sum of products form of the output X is",
+      "imageUrl": "/data/images/CS-2016-S1/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P¯Q¯ +PQR",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P¯Q+QR",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "PQ+P¯Q¯R",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Q¯ R¯ +PQR",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q41",
+      "number": 31,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The size of the data count register of a DMA controller is 16 bits. The processor needs to\ntransfer a file of 29,154 kilobytes from disk to main memory. The memory is byte addressable.\nThe minimum number of times the DMA controller needs to get the control of the system bus\nfrom the processor to transfer the file from the disk to main memory is .",
+      "imageUrl": "/data/images/CS-2016-S1/q41.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "456.0 : 456.0",
+        "nat": [
+          {
+            "min": 456.0,
+            "max": 456.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q42",
+      "number": 32,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The stage delays in a 4-stage pipeline are 800, 500, 400 and 300 picoseconds. The first\nstage (with delay 800 picoseconds) is replaced with a functionally equivalent design involving\ntwo stages with respective delays 600 and 350 picoseconds. The throughput increase of the\npipeline is percent.",
+      "imageUrl": "/data/images/CS-2016-S1/q42.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "33.0 : 34.0",
+        "nat": [
+          {
+            "min": 33.0,
+            "max": 34.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q43",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a carry lookahead adder for adding two n-bit integers, built using gates of fan-in at\nmost two. The time to perform addition using this adder is",
+      "imageUrl": "/data/images/CS-2016-S1/q43.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Θ(1)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Θ(log(n))\n√",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Θ( n)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Θ(n)\nCS(Set A) 10/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q44",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The following function computes the maximum value contained in an integer array p[] of size\nn (n >= 1).\nint max(int *p, int n) {\nint a=0, b=n-1;\n```text\nwhile (__________) {\n      if (p[a] <= p[b]) { a = a+1; }\n      else { b = b-1; }\n```\n}\n```text\nreturn p[a];\n```\n}\nThe missing loop condition is",
+      "imageUrl": "/data/images/CS-2016-S1/q44.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "a != n",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "b != 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "b > (a + 1)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "b != a",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q45",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "What will be the output of the following C program?\n```c\nvoid count(int n){\n        static int d=1;\n        printf(\"%d \", n);\n        printf(\"%d \", d);\n        d++;\n        if(n>1) count(n-1);\n        printf(\"%d \", d);\n```\n}\n```text\nvoid main(){\n        count(3);\n```\n}",
+      "imageUrl": "/data/images/CS-2016-S1/q45.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "3 1 2 2 1 3 4 4 4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3 1 2 1 1 1 2 2 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3 1 2 2 1 3 4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3 1 2 1 1 1 2\nCS(Set A) 11/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q46",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "What will be the output of the following pseudo-code when parameters are passed by reference\nand dynamic scoping is assumed?\na=3;\n```python\nvoid n(x) {x = x * a; print(x);}\nvoid m(y) {a = 1; a = y - a; n(a); print(a);}\nvoid main() {m(a);}\n```",
+      "imageUrl": "/data/images/CS-2016-S1/q46.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "6, 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6, 6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4, 2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4, 4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q47",
+      "number": 37,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "An operator delete(i) for a binary heap data structure is to be designed to delete the item in\nthe i-th node. Assume that the heap is implemented in an array and i refers to the i-th index\nof the array. If the heap tree has depth d (number of edges on the path from the root to the\nfarthest leaf), then what is the time complexity to re-fix the heap efficiently after the removal\nof the element?",
+      "imageUrl": "/data/images/CS-2016-S1/q47.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "O(1)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "O(d) but not O(1)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "O(2d) but not O(d)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "O(d 2d) but not O(2d)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q48",
+      "number": 38,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the weighted undirected graph with 4 vertices, where the weight of edge {i, j} is\ngiven by the entry Wij in the matrix W.\n 0 2 8 5 \n 2 0 5 8 \nW =  \n 8 5 0 x \n5 8 x 0\nThe largest possible integer value of x, for which at least one shortest path between some pair\nof vertices will contain the edge with weight x is .",
+      "imageUrl": "/data/images/CS-2016-S1/q48.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "12.0 : 12.0",
+        "nat": [
+          {
+            "min": 12.0,
+            "max": 12.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q49",
+      "number": 39,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Let G be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2,\n3, 4, 5, and 6. The maximum possible weight that a minimum weight spanning tree of G can\nhave is .\nCS(Set A) 12/17",
+      "imageUrl": "/data/images/CS-2016-S1/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "7.0 : 7.0",
+        "nat": [
+          {
+            "min": 7.0,
+            "max": 7.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q50",
+      "number": 40,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "G = (V,E) is an undirected simple graph in which each edge has a distinct weight, and e is a\nparticular edge of G. Which of the following statements about the minimum spanning trees\n(MSTs) of G is/are TRUE?\nI. If e is the lightest edge of some cycle in G, then every MST of G includes e\nII. If e is the heaviest edge of some cycle in G, then every MST of G excludes e",
+      "imageUrl": "/data/images/CS-2016-S1/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "I only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "II only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "both I and II",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "neither I nor II",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q51",
+      "number": 41,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Let Q denote a queue containing sixteen numbers and S be an empty stack. Head(Q) returns\nthe element at the head of the queue Q without removing it from Q. Similarly Top(S) returns\nthe element at the top of S without removing it from S. Consider the algorithm given below.\n```text\nwhile Q is not Empty do\n```\nif S is Empty OR Top(S) ≤ Head(Q) then\nx := Dequeue(Q);\nPush(S,x);\nelse\nx := Pop(S);\nEnqueue(Q,x);\nend\nend\nThe maximum possible number of iterations of the while loop in the algorithm is\n.",
+      "imageUrl": "/data/images/CS-2016-S1/q51.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "256.0 : 256.0",
+        "nat": [
+          {
+            "min": 256.0,
+            "max": 256.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q52",
+      "number": 42,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following context-free grammars:\nG1: S → aS|B, B → b|bB\nG2: S → aA|bB, A → aA|B|ε, B → bB|ε\nWhich one of the following pairs of languages is generated by G1 and G2, respectively?",
+      "imageUrl": "/data/images/CS-2016-S1/q52.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "{ambn|m > 0 or n > 0} and {ambn|m > 0 and n > 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "{ambn|m > 0 and n > 0} and {ambn|m > 0 or n ≥ 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "{ambn|m ≥ 0 or n > 0} and {ambn|m > 0 and n > 0}",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{ambn|m ≥ 0 and n > 0} and {ambn|m > 0 or n > 0}\nCS(Set A) 13/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q53",
+      "number": 43,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the transition diagram of a PDA given below with input alphabet Σ = {a,b} and\nstack alphabet Γ = {X,Z}. Z is the initial stack symbol. Let L denote the language accepted\nby the PDA.\na,X/XX\na,Z/XZ b,X/ε\nb,X/ε ε,Z/Z\nWhich one of the following is TRUE?",
+      "imageUrl": "/data/images/CS-2016-S1/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "L = {anbn|n ≥ 0} and is not accepted by any finite automata",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L = {an|n ≥ 0}∪{anbn|n ≥ 0} and is not accepted by any deterministic PDA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "L is not accepted by any Turing machine that halts on every input",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "L = {an|n ≥ 0}∪{anbn|n ≥ 0} and is deterministic context-free",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q54",
+      "number": 44,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let X be a recursive language and Y be a recursively enumerable but not recursive language.\nLet W and Z be two languages such that Y reduces to W, and Z reduces to X (reduction means\nthe standard many-one reduction). Which one of the following statements is TRUE?",
+      "imageUrl": "/data/images/CS-2016-S1/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "W can be recursively enumerable and Z is recursive.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "W can be recursive and Z is recursively enumerable.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "W is not recursively enumerable and Z is recursive.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "W is not recursively enumerable and Z is not recursive.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q55",
+      "number": 45,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The attributes of three arithmetic operators in some programming language are given below.\nOperator Precedence Associativity Arity\n+ High Left Binary\n− Medium Right Binary\n∗ Low Left Binary\nThe value of the expression 2−5+1−7∗3 in this language is .\nCS(Set A) 14/17",
+      "imageUrl": "/data/images/CS-2016-S1/q55.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9.0 : 9.0",
+        "nat": [
+          {
+            "min": 9.0,
+            "max": 9.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q56",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals\n{S, A} and terminals {a, b}.\nS −→ aA { print 1 }\nS −→ a { print 2 }\nA −→ Sb { print 3 }\nUsing the above SDTS, the output printed by a bottom-up parser, for the input aab is:",
+      "imageUrl": "/data/images/CS-2016-S1/q56.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 3 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 2 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2 3 1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "syntax error",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q57",
+      "number": 47,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a computer system with 40-bit virtual addressing and page size of sixteen\nkilobytes. If the computer system has a one-level page table per process and each page table\nentry requires 48 bits, then the size of the per-process page table is megabytes.",
+      "imageUrl": "/data/images/CS-2016-S1/q57.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "384.0 : 384.0",
+        "nat": [
+          {
+            "min": 384.0,
+            "max": 384.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q58",
+      "number": 48,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a disk queue with requests for I/O to blocks on cylinders 47, 38, 121, 191, 87, 11,\n92, 10. The C-LOOK scheduling algorithm is used. The head is initially at cylinder number\n63, moving towards larger cylinder numbers on its servicing pass. The cylinders are numbered\nfrom 0 to 199. The total head movement (in number of cylinders) incurred while servicing\nthese requests is .",
+      "imageUrl": "/data/images/CS-2016-S1/q58.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "346.0 : 346.0",
+        "nat": [
+          {
+            "min": 346.0,
+            "max": 346.0
+          }
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q59",
+      "number": 49,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a computer system with ten physical page frames. The system is provided with\nan access sequence (a1,a2,...,a20,a1,a2,...,a20), where each ai is a distinct virtual page\nnumber. The difference in the number of page faults between the last-in-first-out page\nreplacement policy and the optimal page replacement policy is .\nCS(Set A) 15/17",
+      "imageUrl": "/data/images/CS-2016-S1/q59.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.0 : 1.0",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q60",
+      "number": 50,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following proposed solution for the critical section problem. There are n\nprocesses: P0...Pn−1. In the code, function pmax returns an integer not smaller than any\nof its arguments. For all i, t[i] is initialized to zero.\nCode for Pi:\ndo {\nc[i]=1; t[i] = pmax(t[0],...,t[n-1])+1; c[i]=0;\nfor every j ?= i in {0,...,n-1} {\n```text\nwhile (c[j]);\nwhile (t[j] != 0 && t[j]<=t[i]);\n```\n}\nCritical Section;\nt[i]=0;\nRemainder Section;\n} while (true);\nWhich one of the following is TRUE about the above solution?",
+      "imageUrl": "/data/images/CS-2016-S1/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "At most one process can be in the critical section at any time",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The bounded wait condition is satisfied",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The progress condition is satisfied",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "It cannot cause a deadlock",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.74,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q61",
+      "number": 51,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following two phase locking protocol. Suppose a transaction T accesses (for\nread or write operations), a certain set of objects {O1,...,Ok}. This is done in the following\nmanner:\nStep 1. T acquires exclusive locks to O1, ..., Ok in increasing order of their addresses.\nStep 2. The required operations are performed.\nStep 3. All locks are released.\nThis protocol will",
+      "imageUrl": "/data/images/CS-2016-S1/q61.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "guarantee serializability and deadlock-freedom",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "guarantee neither serializability nor deadlock-freedom",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "guarantee serializability but not deadlock-freedom",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "guarantee deadlock-freedom but not serializability\nCS(Set A) 16/17",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q62",
+      "number": 52,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider that B wants to send a message m that is digitally signed to A. Let the pair of private\nand public keys for A and B be denoted by Kx− and Kx+ for x = A,B, respectively. Let Kx(m)\nrepresent the operation of encrypting m with a key Kx and H(m) represent the message digest.\nWhich one of the following indicates the CORRECT way of sending the message m along\nwith the digital signature to A?",
+      "imageUrl": "/data/images/CS-2016-S1/q62.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "{m,K+(H(m))}",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "{m,K−(H(m))}",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "{m,K−(H(m))}",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{m,K+(m)}\nB B A A",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "CS-2016-S1-Q63",
+      "number": 53,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "An IP datagram of size 1000 bytes arrives at a router. The router has to forward this packet on\na link whose MTU (maximum transmission unit) is 100 bytes. Assume that the size of the IP\nheader is 20 bytes.\nThe number of fragments that the IP datagram will be divided into for transmission is\n.",
+      "imageUrl": "/data/images/CS-2016-S1/q63.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "13.0 : 13.0",
+        "nat": [
+          {
+            "min": 13.0,
+            "max": 13.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q64",
+      "number": 54,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "For a host machine that uses the token bucket algorithm for congestion control, the token\nbucket has a capacity of 1 megabyte and the maximum output rate is 20 megabytes per second.\nTokens arrive at a rate to sustain output at a rate of 10 megabytes per second. The token bucket\nis currently full and the machine needs to send 12 megabytes of data. The minimum time\nrequired to transmit the data is seconds.",
+      "imageUrl": "/data/images/CS-2016-S1/q64.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.1 : 1.1",
+        "nat": [
+          {
+            "min": 1.1,
+            "max": 1.1
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "CS-2016-S1-Q65",
+      "number": 55,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames\nare of size 1000 bytes and the transmission rate at the sender is 80 Kbps (1Kbps = 1000\nbits/second). Size of an acknowledgement is 100 bytes and the transmission rate at the receiver\nis 8 Kbps. The one-way propagation delay is 100 milliseconds.\nAssuming no frame is lost, the sender throughput is bytes/second.\nCS(Set A) 17/17",
+      "imageUrl": "/data/images/CS-2016-S1/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2500.0 : 2500.0",
+        "nat": [
+          {
+            "min": 2500.0,
+            "max": 2500.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    }
+  ]
+}

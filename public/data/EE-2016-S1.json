@@ -1,0 +1,2602 @@
+{
+  "id": "EE-2016-S1",
+  "paper": "EE",
+  "paperName": "Electrical Engineering",
+  "year": 2016,
+  "setLabel": "Set 1",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "EE-1"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "EE-2016-S1-Q01",
+      "EE-2016-S1-Q02",
+      "EE-2016-S1-Q03",
+      "EE-2016-S1-Q04",
+      "EE-2016-S1-Q05",
+      "EE-2016-S1-Q06",
+      "EE-2016-S1-Q08",
+      "EE-2016-S1-Q09",
+      "EE-2016-S1-Q10",
+      "EE-2016-S1-Q11",
+      "EE-2016-S1-Q13",
+      "EE-2016-S1-Q14",
+      "EE-2016-S1-Q15",
+      "EE-2016-S1-Q16",
+      "EE-2016-S1-Q17",
+      "EE-2016-S1-Q18",
+      "EE-2016-S1-Q19",
+      "EE-2016-S1-Q21",
+      "EE-2016-S1-Q23",
+      "EE-2016-S1-Q32",
+      "EE-2016-S1-Q34",
+      "EE-2016-S1-Q35",
+      "EE-2016-S1-Q37",
+      "EE-2016-S1-Q38",
+      "EE-2016-S1-Q39",
+      "EE-2016-S1-Q40",
+      "EE-2016-S1-Q41",
+      "EE-2016-S1-Q43",
+      "EE-2016-S1-Q44",
+      "EE-2016-S1-Q45",
+      "EE-2016-S1-Q47",
+      "EE-2016-S1-Q48",
+      "EE-2016-S1-Q49",
+      "EE-2016-S1-Q54",
+      "EE-2016-S1-Q55",
+      "EE-2016-S1-Q62",
+      "EE-2016-S1-Q63"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "EE-2016-S1-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "C omputers were invented for performing only high-end useful computations. However, it is no",
+      "imageUrl": "/data/images/EE-2016-S1/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "",
+      "imageUrl": "/data/images/EE-2016-S1/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.53,
+      "confidenceReasons": [
+        "short_or_empty_stem",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q11",
+      "number": 1,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The maximum value attained by the function ?(?) = \t?(? − 1)(? − 2)  in the interval [1, 2] is\n_____.",
+      "imageUrl": "/data/images/EE-2016-S1/q11.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.0 : 0.0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q12",
+      "number": 2,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider a 3 × 3 matrix with every element being equal to 1. Its only non-zero eigenvalue is ____.",
+      "imageUrl": "/data/images/EE-2016-S1/q12.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3.0 : 3.0",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q13",
+      "number": 3,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The Laplace Transform of ?(?) =\t??? sin(5?) ?(?) is\n? ? ??? ?",
+      "imageUrl": "/data/images/EE-2016-S1/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "???????? ???? ???????? ???",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q14",
+      "number": 4,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A function ?(?), such that ?(0) = \t1 and ?(1) = \t3???, is a solution of the differential equation\n??? ??\n+ \t2 + \t? = 0. Then ?(2) is\n??? ??",
+      "imageUrl": "/data/images/EE-2016-S1/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "5???",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5???",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7???",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7???",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q15",
+      "number": 5,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The value of the integral\n2? + 5\n? ??\n? ?? − ?? (?? − 4? + 5)\n?\nover the contour |?| = 1, taken in the anti-clockwise direction, would be\n???? ???? ?? ??",
+      "imageUrl": "/data/images/EE-2016-S1/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "?? ?? ?? ??",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q16",
+      "number": 6,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "?(?) ?\nThe transfer function of a system is  = . The steady state output y(t) is ?\t???(2? + ?) for\n?(?) ???\nthe input ???(2?). The values of A and ?, respectively are",
+      "imageUrl": "/data/images/EE-2016-S1/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "? , −45",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "? ,+45",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "√2,\t−45",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "√2,+45\n√? √?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q17",
+      "number": 7,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "???\nThe phase cross-over frequency of the transfer function ?(?) =  in rad/s is\n(???)?",
+      "imageUrl": "/data/images/EE-2016-S1/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "√3  ?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "√?",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3√3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q18",
+      "number": 8,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a continuous-time system with input ?(?) and output ?(?) given by\n?(?) = ?(?) cos(?)\nThis system is",
+      "imageUrl": "/data/images/EE-2016-S1/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "linear and time-invariant",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "non-linear and time-invariant",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "linear and time-varying",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "non-linear and time-varying",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q19",
+      "number": 9,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "?? ??\nThe value of  ∫ ? \t?(2? − 2)\td?, where ?(?) is the Dirac delta function, is\n??\n? ? ? ?",
+      "imageUrl": "/data/images/EE-2016-S1/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "?? ? ?? ???",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.39,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q20",
+      "number": 10,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A temperature in the range of −40˚ C to 55˚ C is to be measured with a resolution of 0.1˚ C. The\nminimum number of ADC bits required to get a matching dynamic range of the temperature sensor\nis",
+      "imageUrl": "/data/images/EE-2016-S1/q20.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "12",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q21",
+      "number": 11,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following circuit which uses a 2-to-1 multiplexer as shown in the figure below. The\nBoolean expression for output F in terms of A and B is\n0\nF\nY\nS\n1\nA\nB",
+      "imageUrl": "/data/images/EE-2016-S1/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A ⊕ ?",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?????+?????",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "? + ?",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "????⊕??????",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q22",
+      "number": 12,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A transistor circuit is given below. The Zener diode breakdown voltage is 5.3 V as shown. Take\nbase to emitter voltage drop to be 0.6 V. The value of the current gain β is _________.\n10 V\n4.7 k 220  \n0.5 mA\n5.3 V\n470 ",
+      "imageUrl": "/data/images/EE-2016-S1/q22.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "18.0 : 20.0",
+        "nat": [
+          {
+            "min": 18.0,
+            "max": 20.0
+          }
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q23",
+      "number": 13,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In cylindrical coordinate system, the potential produced by a uniform ring charge is given by\n? = ?(?, ?), where f is a continuous function of r and z. Let ??⃗ be the resulting electric field. Then\nthe magnitude of ∇ × ??⃗",
+      "imageUrl": "/data/images/EE-2016-S1/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "increases with ?.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "is 0.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "is 3.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "decreases with ?.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q24",
+      "number": 14,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A soft-iron toroid is concentric with a long straight conductor carrying a direct current I. If the\nrelative permeability µr of soft-iron is 100, the ratio of the magnetic flux densities at two adjacent\npoints located just inside and just outside the toroid, is _______.",
+      "imageUrl": "/data/images/EE-2016-S1/q24.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "99.0 : 101.0",
+        "nat": [
+          {
+            "min": 99.0,
+            "max": 101.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q25",
+      "number": 15,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "RA and RB are the input resistances of circuits as shown below. The circuits extend infinitely in the\ndirection shown. Which one of the following statements is TRUE?\n2 2 2\nRA\n1 1 1\n2 2 2\nRB\n1 1 1 1",
+      "imageUrl": "/data/images/EE-2016-S1/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "RA=RB",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "RA=RB=0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "RA< RB",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "RB= RA /(1+RA)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q26",
+      "number": 16,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In a constant V/f induction motor drive, the slip at the maximum torque",
+      "imageUrl": "/data/images/EE-2016-S1/q26.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "is directly proportional to the synchronous speed.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "remains constant with respect to the synchronous speed.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "has an inverse relation with the synchronous speed.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "has no relation with the synchronous speed.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q27",
+      "number": 17,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "In the portion of a circuit shown, if the heat generated in 5 Ω resistance is 10 calories per second,\nthen heat generated by the 4 Ω resistance, in calories per second, is _______.\n4 6\n5",
+      "imageUrl": "/data/images/EE-2016-S1/q27.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.9 : 2.1",
+        "nat": [
+          {
+            "min": 1.9,
+            "max": 2.1
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q28",
+      "number": 18,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "In the given circuit, the current supplied by the battery, in ampere, is  _______.\nI1 1 1 I2\n1V 1\nI\n2",
+      "imageUrl": "/data/images/EE-2016-S1/q28.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.5 : 0.5",
+        "nat": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q29",
+      "number": 19,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In a 100 bus power system, there are 10 generators. In a particular iteration of Newton Raphson\nload flow technique (in polar coordinates), two of the PV buses are converted to PQ type. In this\niteration,",
+      "imageUrl": "/data/images/EE-2016-S1/q29.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "the number of unknown voltage angles increases by two and the number of unknown voltage\nmagnitudes increases by two.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "the number of unknown voltage angles remains unchanged and the number of unknown voltage\nmagnitudes increases by two.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "the number of unknown voltage angles increases by two and the number of unknown voltage\nmagnitudes decreases by two.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "the number of unknown voltage angles remains  unchanged and the number of unknown\nvoltage magnitudes decreases by two.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "Load Flow, Fault Analysis & Stability",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q30",
+      "number": 20,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The magnitude of three-phase fault currents at buses A and B of a power system are 10 pu and 8 pu,\nrespectively. Neglect all resistances in the system and consider the pre-fault system to be unloaded.\nThe pre-fault voltage at all buses in the system is 1.0 pu. The voltage magnitude at bus B during a\nthree-phase fault at bus A is 0.8 pu. The voltage magnitude at bus A during a three-phase fault at\nbus B, in pu, is ________.",
+      "imageUrl": "/data/images/EE-2016-S1/q30.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.83 : 0.85",
+        "nat": [
+          {
+            "min": 0.83,
+            "max": 0.85
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q31",
+      "number": 21,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a system consisting of a synchronous generator working at a lagging power factor, a\nsynchronous motor working at an overexcited condition and a directly grid-connected induction\ngenerator. Consider capacitive VAr to be a source and inductive VAr to be a sink of reactive power.\nWhich one of the following statements is TRUE?",
+      "imageUrl": "/data/images/EE-2016-S1/q31.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Synchronous motor and synchronous generator are sources and induction generator is a sink of\nreactive power.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Synchronous motor and induction generator are sources and synchronous generator is a sink of\nreactive power.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Synchronous motor is a source and induction generator and synchronous generator are sinks of\nreactive power.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "All are sources of reactive power.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q32",
+      "number": 22,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A buck converter, as shown in Figure (a) below, is working in steady state. The output voltage and\nthe inductor current can be assumed to be ripple free. Figure (b) shows the inductor voltage v?\nduring a complete switching interval. Assuming all devices are ideal, the duty cycle of the buck\nconverter is ________.\nM vL\n30V\n+ vL - +\n+\nV D C V R TON TOFF\ng o\n- 0\nt\n-\n 20V\nTS\n(a) (b)",
+      "imageUrl": "/data/images/EE-2016-S1/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.39 : 0.41",
+        "nat": [
+          {
+            "min": 0.39,
+            "max": 0.41
+          }
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.6,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q33",
+      "number": 23,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A steady dc current of 100 A is flowing through a power module (S, D) as shown in Figure (a). The\nV-I characteristics of the IGBT (S) and the diode (D) are shown in Figures (b) and (c), respectively.\nThe conduction power loss in the power module (S, D), in watts, is ________.\nI (A) ID (A)\nS\nS dV/dI=0.02 dV/dI=0.01\nD Vo=0.7V\nVo=1V\nVS(Volt) VD (Volt)\n100 A\nV-I characteristic of IGBT V-I characteristic of diode\n(a) (b) (c)",
+      "imageUrl": "/data/images/EE-2016-S1/q33.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "169.0 : 171.0",
+        "nat": [
+          {
+            "min": 169.0,
+            "max": 171.0
+          }
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q34",
+      "number": 24,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A 4-pole, lap-connected, separately excited dc motor is drawing a steady current of 40 A while\nrunning at 600 rpm. A good approximation for the waveshape of the current in an armature\nconductor of the motor is given by\n40A\nI\n10A I\nt t",
+      "imageUrl": "/data/images/EE-2016-S1/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "I 10A\nI\n10A\nT=25ms\nT=25ms\nt\nt\nT=25ms\nT=25ms -10A\n-10A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q35",
+      "number": 25,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "If an ideal transformer has an inductive load element at port 2 as shown in the figure below, the\nequivalent inductance at port 1 is\nn:1\nL\nPort 1 Port 2",
+      "imageUrl": "/data/images/EE-2016-S1/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "??",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "??? ? ??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "? ?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.25,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q36",
+      "number": 26,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Candidates were asked to come to an interview with 3 pens each. Black, blue, green and red were\nthe permitted pen colours that the candidate could bring. The probability that a candidate comes\nwith all 3\tpens having the same colour is _____.",
+      "imageUrl": "/data/images/EE-2016-S1/q36.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.2 : 0.2",
+        "nat": [
+          {
+            "min": 0.2,
+            "max": 0.2
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q37",
+      "number": 27,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "\nLet S nn where |?| < 1. The value of ? in the range 0 < ? < 1, such that ? = 2?\nn0\nis _______.",
+      "imageUrl": "/data/images/EE-2016-S1/q37.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.28 : 0.31",
+        "nat": [
+          {
+            "min": 0.28,
+            "max": 0.31
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q38",
+      "number": 28,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let the eigenvalues of a 2 x 2 matrix A be 1, -2 with eigenvectors x1 and x2 respectively. Then the\neigenvalues and eigenvectors of the matrix ?? − 3? + 4? would, respectively, be",
+      "imageUrl": "/data/images/EE-2016-S1/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2, 14; x1, x2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2, 14; x1+ x2, x1- x2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2, 0; x1, x2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2, 0; x1+ x2, x1- x2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q39",
+      "number": 29,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let A be a 4 × 3 real matrix with rank 2. Which one of the following statement is TRUE?",
+      "imageUrl": "/data/images/EE-2016-S1/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Rank of ??? is less than 2.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Rank of ??? is equal to 2.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Rank of ??? is greater than 2.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Rank of ??? can be any number between 1 and 3.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q40",
+      "number": 30,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following asymptotic Bode magnitude plot (ω is in rad/s).\n)\nB\nd\n(\ne\nd\nu\nti\nn\ng\na\nm\n12 dB\n20 dB/dec\n- 40 dB/dec\n0 dB\n0.5 8 \nWhich one of the following transfer functions is best represented by the above Bode magnitude\nplot?\n??",
+      "imageUrl": "/data/images/EE-2016-S1/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(???.??)(???.???)?\n?(???.??)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "?(???.???)\n??",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(????)(????)\n??",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(????)(????)?",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q41",
+      "number": 31,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the following state-space representation of a linear time-invariant system.\n1 0 ? 1 1\n?̇(?) =\t? ? \t?(?),\t\t\t?(?) =\t? ?(?),\t\t\t? =\t? ?\t\tand\t\t?(0) =\t? ?\n0 2 1 1\nThe value of ?(?) for ? = log? 2 is __________.",
+      "imageUrl": "/data/images/EE-2016-S1/q41.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5.9 : 6.1",
+        "nat": [
+          {
+            "min": 5.9,
+            "max": 6.1
+          }
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q42",
+      "number": 32,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "s  3\nLoop transfer function of a feedback system isG(s)H(s)  . Take the Nyquist contour in\ns2(s 3)\nthe clockwise direction. Then, the Nyquist plot of G(s)H (s) encircles 1 j0",
+      "imageUrl": "/data/images/EE-2016-S1/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "once in clockwise direction",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "twice in clockwise direction",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "once in anticlockwise direction",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "twice in anticlockwise direction",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q43",
+      "number": 33,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Given the following polynomial equation\n?? + 5.5\t?? + 8.5\t? + 3 = 0,\nthe number of roots of the polynomial, which have real parts strictly less than −1, is  ________ .",
+      "imageUrl": "/data/images/EE-2016-S1/q43.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.0 : 2.0",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q44",
+      "number": 34,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Suppose ??(?) and ??(?) have the Fourier transforms as shown below.\nX (j) X 2(j)\n1\n1 1\n0.5 0.5\n0.3 0.3\n1 0 1 2  2 1 0 1 \nWhich one of the following statements is TRUE?",
+      "imageUrl": "/data/images/EE-2016-S1/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "??(?) and ??(?) are complex and ??(?)??(?) is also complex with nonzero imaginary part",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "??(?) and ??(?) are real and ??(?)??(?) is also real",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "??(?) and ??(?) are complex but ??(?)??(?) is real",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "??(?) and ??(?) are imaginary but ??(?)??(?) is real",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q45",
+      "number": 35,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The output of a continuous-time, linear time-invariant system is denoted by ?{?(?)} where ?(?) is\nthe input signal. A signal ?(?) is called eigen-signal of the system T , when ?{?(?)} = \t?\t?(?),\nwhere ? is a complex number, in general, and is called an eigenvalue of T. Suppose the impulse\nresponse of the system T is real and even. Which of the following statements is TRUE?",
+      "imageUrl": "/data/images/EE-2016-S1/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "cos(?) is an eigen-signal but sin(?) is not",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "cos(?) and sin(?) are both eigen-signals but with different eigenvalues",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "sin(?) is an eigen-signal but cos(?) is not",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "cos(?) and sin(?) are both eigen-signals with identical eigenvalues",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q46",
+      "number": 36,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The current state QA QB of a two JK flip-flop system is 00. Assume that the clock rise-time is much\nsmaller than the delay of the JK flip-flop. The next state of the system is\n5 V\nQA QB\nJ J\nQA\nK K\nCLK",
+      "imageUrl": "/data/images/EE-2016-S1/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "00",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "01",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "11",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q47",
+      "number": 37,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A 2-bit flash Analog to Digital Converter (ADC) is given below. The input is 0 ≤ VIN ≤ 3 Volts.\nThe expression for the LSB of the output B0 as a Boolean function of X2, X1, and X0 is\n3 V\n100 \nX 2\n200  B\nDigital 1\nX 1 Circuit B0\n200 \n100  X 0\nVIN",
+      "imageUrl": "/data/images/EE-2016-S1/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "??[???????⊕????????]",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "???[???????⊕????????]",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "??[?? ⊕ ??]",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "???[?? ⊕ ??]",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q48",
+      "number": 38,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Two electric charges ? and −2? are placed at (0,0) and (6,0) on the x-y plane. The equation of the\nzero equipotential curve in the x-y plane is",
+      "imageUrl": "/data/images/EE-2016-S1/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "? = −2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "? = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "?? + ?? = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(? + 2)? + ?? = 16",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q49",
+      "number": 39,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "In the circuit shown, switch S2 has been closed for a long time. At time ? = 0 switch S1 is closed.\nAt ? = 0?, the rate of change of current through the inductor, in amperes per second, is _____.\nS1 1 S2\n2\n3V 1H\n3V",
+      "imageUrl": "/data/images/EE-2016-S1/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.9 : 2.1",
+        "nat": [
+          {
+            "min": 1.9,
+            "max": 2.1
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.44,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q50",
+      "number": 40,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A three-phase cable is supplying 800 kW and 600 kVAr to an inductive load. It is intended to\nsupply an additional resistive load of 100 kW through the same cable without increasing the heat\ndissipation in the cable, by providing a three-phase bank of capacitors connected in star across the\nload. Given the line voltage is 3.3 kV, 50 Hz, the capacitance per phase of the bank, expressed in\nmicrofarads, is ________.",
+      "imageUrl": "/data/images/EE-2016-S1/q50.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "47.0 : 49.0",
+        "nat": [
+          {
+            "min": 47.0,
+            "max": 49.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q51",
+      "number": 41,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A 30 MVA, 3-phase, 50 Hz, 13.8 kV, star-connected synchronous generator has positive, negative\nand zero sequence reactances, 15%, 15% and 5% respectively. A reactance (Xn) is connected\nbetween the neutral of the generator and ground. A double line to ground fault takes place\ninvolving phases ‘b’ and ‘c’, with a fault impedance of j0.1 p.u. The value of Xn (in p.u.) that will\nlimit the positive sequence generator current to 4270 A is _________.",
+      "imageUrl": "/data/images/EE-2016-S1/q51.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.05 : 1.15",
+        "nat": [
+          {
+            "min": 1.05,
+            "max": 1.15
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q52",
+      "number": 42,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If the star side of the star-delta transformer shown in the figure is excited by a negative sequence\nvoltage, then",
+      "imageUrl": "/data/images/EE-2016-S1/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "VAB leads Vab by 60º",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "VAB lags Vab by 60º",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "VAB leads Vab by 30º",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "VAB lags Vab by 30º",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q53",
+      "number": 43,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A single-phase thyristor-bridge rectifier is fed from a 230 V, 50 Hz, single-phase AC mains. If it is\ndelivering a constant DC current of 10 A, at firing angle of 30o, then value of the power factor at\nAC mains is",
+      "imageUrl": "/data/images/EE-2016-S1/q53.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.87",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.9",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.78",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.45",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q54",
+      "number": 44,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The switches T1 and T2 in Figure (a) are switched in a complementary fashion with sinusoidal\npulse width modulation technique. The modulating voltage ??(?) = 0.8\tsin\t(200??) V and the\ntriangular carrier voltage (??) are as shown in Figure (b). The carrier frequency is 5 kHz. The peak\nvalue of the 100 Hz component of the load current (iL), in ampere, is ________ .\n+ vc\nT1\nVdc/2=250V\niL\n1\n0.8\nt\nXL=16 at\nR=12 T2\n100 Hz\n+\nvm\nVdc/2=250V\n(b)\n-\n(a)",
+      "imageUrl": "/data/images/EE-2016-S1/q54.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9.9 : 10.1",
+        "nat": [
+          {
+            "min": 9.9,
+            "max": 10.1
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q55",
+      "number": 45,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The voltage (??) across and the current (??) through a semiconductor switch during a turn-ON\ntransition are shown in figure. The energy dissipated during the turn-ON transition, in mJ, is\n_______.\nv 600 V\ns\n0\nt\n50 A\nis\n100 A\n0\nt\nT1=1s T2=1s",
+      "imageUrl": "/data/images/EE-2016-S1/q55.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "74.0 : 76.0",
+        "nat": [
+          {
+            "min": 74.0,
+            "max": 76.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.43,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q56",
+      "number": 46,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A single-phase 400 V, 50 Hz transformer has an iron loss of 5000 W at the rated condition. When\noperated at 200 V, 25 Hz, the iron loss is 2000 W. When operated at 416 V, 52 Hz, the value of the\nhysteresis loss divided by the eddy current loss is ______.",
+      "imageUrl": "/data/images/EE-2016-S1/q56.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.4 : 1.5",
+        "nat": [
+          {
+            "min": 1.4,
+            "max": 1.5
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q57",
+      "number": 47,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A DC shunt generator delivers 45 A at a terminal voltage of 220 V. The armature and the shunt\nfield resistances are 0.01 Ω and 44 Ω respectively.  The stray losses are 375 W. The percentage\nefficiency of the DC generator is ____________.",
+      "imageUrl": "/data/images/EE-2016-S1/q57.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "86.0 : 88.0",
+        "nat": [
+          {
+            "min": 86.0,
+            "max": 88.0
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q58",
+      "number": 48,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A three-phase, 50 Hz salient-pole synchronous motor has a per-phase direct-axis reactance (Xd) of\n0.8 pu and a per-phase quadrature-axis reactance (Xq) of 0.6 pu. Resistance of the machine is\nnegligible. It is drawing full-load current at 0.8 pf (leading). When the terminal voltage is 1 pu,\nper-phase induced voltage, in pu, is _________.",
+      "imageUrl": "/data/images/EE-2016-S1/q58.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.58 : 1.62",
+        "nat": [
+          {
+            "min": 1.58,
+            "max": 1.62
+          }
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q59",
+      "number": 49,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A single-phase, 22 kVA, 2200 V/ 220 V, 50 Hz, distribution transformer is to be connected as an\nauto-transformer to get an output voltage of 2420 V. Its maximum kVA rating as an auto-\ntransformer is",
+      "imageUrl": "/data/images/EE-2016-S1/q59.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "22",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "24.2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "242",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2420",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electrical Machines",
+      "topic": "Transformers, Induction, Synchronous & DC Machines",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q60",
+      "number": 50,
+      "section": "EE-1",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A single-phase full-bridge voltage source inverter (VSI) is fed from a 300 V battery. A pulse of\n120o duration is used to trigger the appropriate devices in each half-cycle. The rms value of the\nfundamental component of the output voltage, in volts, is",
+      "imageUrl": "/data/images/EE-2016-S1/q60.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "234",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "245",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "300",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "331",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Power Electronics",
+      "topic": "Converters, Rectifiers & Inverters",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q61",
+      "number": 51,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A single-phase transmission line has two conductors each of 10 mm radius. These are fixed at a\ncenter-to-center distance of 1 m in a horizontal plane. This is now converted to a three-phase\ntransmission line by introducing a third conductor of the same radius. This conductor is fixed at an\nequal distance D from the two single-phase conductors. The three-phase line is fully transposed.\nThe positive sequence inductance per phase of the three-phase system is to be 5% more than that of\nthe inductance per conductor of the single-phase system. The distance D, in meters, is _______.",
+      "imageUrl": "/data/images/EE-2016-S1/q61.png",
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.41 : 1.47",
+        "nat": [
+          {
+            "min": 1.41,
+            "max": 1.47
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EE-2016-S1-Q62",
+      "number": 52,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "In the circuit shown below, the supply voltage is 10 sin(1000?) volts. The peak value of the steady\nstate current through the 1 Ω resistor, in amperes, is ______.\n4\n2F\n250F 500mH\n1\n5\n4mH\n10sin(1000t)",
+      "imageUrl": "/data/images/EE-2016-S1/q62.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.0 : 1.0",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.6,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q63",
+      "number": 53,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A dc voltage with ripple is given by ?(?) = [100 + 10sin(??) − 5\tsin\t(3??)] volts.\nMeasurements of this voltage ?(?), made by moving-coil and moving-iron voltmeters, show\nreadings of V1 and V2 respectively. The value of  V2 − V1, in volts, is _________.",
+      "imageUrl": "/data/images/EE-2016-S1/q63.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.30 : 0.33",
+        "nat": [
+          {
+            "min": 0.3,
+            "max": 0.33
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.57,
+      "confidenceReasons": [
+        "stacked_or_special_math",
+        "unresolved_pdf_glyphs"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q64",
+      "number": 54,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "The circuit below is excited by a sinusoidal source. The value of R, in Ω, for which the admittance\nof the circuit becomes a pure conductance at all frequencies is  _____________.\n100F R\n0.02H R",
+      "imageUrl": "/data/images/EE-2016-S1/q64.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "14.0 : 14.2",
+        "nat": [
+          {
+            "min": 14.0,
+            "max": 14.2
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EE-2016-S1-Q65",
+      "number": 55,
+      "section": "EE-1",
+      "type": "NAT",
+      "marks": 2,
+      "text": "In the circuit shown below, the node voltage VA is ___________ V.",
+      "imageUrl": "/data/images/EE-2016-S1/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "11.25 : 11.50",
+        "nat": [
+          {
+            "min": 11.25,
+            "max": 11.5
+          }
+        ]
+      },
+      "subject": "Power Systems",
+      "topic": "General Electrical Engineering",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    }
+  ]
+}

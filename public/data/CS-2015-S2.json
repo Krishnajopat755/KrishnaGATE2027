@@ -1,0 +1,2687 @@
+{
+  "id": "CS-2015-S2",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2015,
+  "setLabel": "Set 2",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 65,
+    "lowConfidenceIds": [
+      "CS-2015-S2-Q01",
+      "CS-2015-S2-Q02",
+      "CS-2015-S2-Q03",
+      "CS-2015-S2-Q04",
+      "CS-2015-S2-Q05",
+      "CS-2015-S2-Q06",
+      "CS-2015-S2-Q07",
+      "CS-2015-S2-Q08",
+      "CS-2015-S2-Q09",
+      "CS-2015-S2-Q10",
+      "CS-2015-S2-Q11",
+      "CS-2015-S2-Q12",
+      "CS-2015-S2-Q13",
+      "CS-2015-S2-Q14",
+      "CS-2015-S2-Q15",
+      "CS-2015-S2-Q16",
+      "CS-2015-S2-Q17",
+      "CS-2015-S2-Q18",
+      "CS-2015-S2-Q19",
+      "CS-2015-S2-Q20",
+      "CS-2015-S2-Q21",
+      "CS-2015-S2-Q22",
+      "CS-2015-S2-Q23",
+      "CS-2015-S2-Q24",
+      "CS-2015-S2-Q25",
+      "CS-2015-S2-Q26",
+      "CS-2015-S2-Q27",
+      "CS-2015-S2-Q28",
+      "CS-2015-S2-Q29",
+      "CS-2015-S2-Q30",
+      "CS-2015-S2-Q31",
+      "CS-2015-S2-Q32",
+      "CS-2015-S2-Q33",
+      "CS-2015-S2-Q34",
+      "CS-2015-S2-Q35",
+      "CS-2015-S2-Q36",
+      "CS-2015-S2-Q37",
+      "CS-2015-S2-Q38",
+      "CS-2015-S2-Q39",
+      "CS-2015-S2-Q40",
+      "CS-2015-S2-Q41",
+      "CS-2015-S2-Q42",
+      "CS-2015-S2-Q43",
+      "CS-2015-S2-Q44",
+      "CS-2015-S2-Q45",
+      "CS-2015-S2-Q46",
+      "CS-2015-S2-Q47",
+      "CS-2015-S2-Q48",
+      "CS-2015-S2-Q49",
+      "CS-2015-S2-Q50",
+      "CS-2015-S2-Q51",
+      "CS-2015-S2-Q52",
+      "CS-2015-S2-Q53",
+      "CS-2015-S2-Q54",
+      "CS-2015-S2-Q55",
+      "CS-2015-S2-Q56",
+      "CS-2015-S2-Q57",
+      "CS-2015-S2-Q58",
+      "CS-2015-S2-Q59",
+      "CS-2015-S2-Q60",
+      "CS-2015-S2-Q61",
+      "CS-2015-S2-Q62",
+      "CS-2015-S2-Q63",
+      "CS-2015-S2-Q64",
+      "CS-2015-S2-Q65"
+    ],
+    "notes": [
+      "Hybrid image-rendered questions: cropped via PDF markers and read via batched OCR."
+    ]
+  },
+  "questions": [
+    {
+      "id": "CS-2015-S2-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "We\nour friend's birthday and we\nmake it up to him",
+      "imageUrl": "/data/images/CS-2015-S2/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "convletely forgot don't just know",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "forgot completely don't just know",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "convletely forgot just don't know",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "forgot convletely just don't know\nhow to",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Choose the statement where underlined word is used correctly",
+      "imageUrl": "/data/images/CS-2015-S2/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The industrialist had a personnel jet-",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "I V.T1te my expa-rence m my personnel diary",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "All personnel are berng given the day off",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Being religious is a personnel aspect.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a function (x) = 1— on—I x 1 . The value of x at which the function attains a\nmaxtmutu and the maximum value of the function are:",
+      "imageUrl": "/data/images/CS-2015-S2/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "-1,2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A garnc term that includes various items of clothing such as a skllt, a pair of trousers and a shiit is",
+      "imageUrl": "/data/images/CS-2015-S2/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "fabric",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "textile",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "fibre",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "apparel",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Based on the given statements, select the most appropriate option to solve the given question.\nWhat will be the total weight of 10 poles each ofsame weight?",
+      "imageUrl": "/data/images/CS-2015-S2/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Statements:\n(I) One fourth of the weight ofa pole is 5 Kg.\n(IP) The total weight of these poles is 160 kg more than the total weight oftwo poles-\nStatement I alone is not suffcient.\nStatement alone is not suffcient.\nEither I or alone is suffcient-\nBoth statements I and II together are not sufficient.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Ifthe list of letters, P, R, S, T, U is an arithmetic sequence, which of the following are also in\narithmetic sequence?\n1.\nIL\nP-3, R-3, S-3, T-3, U-3\n111.",
+      "imageUrl": "/data/images/CS-2015-S2/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "landll\nLandin",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "landlll",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Four branches of a company are located at M, N, O, and P. M is north of N at a distance of4 kin; P\nis south of O at a distance of 2 knx N is southeast of O by 1 kill WIIat is the distance baween M\nand P in km?",
+      "imageUrl": "/data/images/CS-2015-S2/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "5.34",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6.74",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "28.5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "45.49",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Ina triangle PQR, PS is the angle bisector of APR and LQPS = 600- What is the length of PS?\ns\n(q+r)\n(B)\n(D)",
+      "imageUrl": "/data/images/CS-2015-S2/q08.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8",
+        "nat": [
+          {
+            "min": 8.0,
+            "max": 8.0
+          }
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If p, q, r, s are distinct integets such that:\nf (p, q, r, s) = max (p, q, r, s)\ng (p, q, r, s) =min(p, q, r, s)\nh (p, q, r, s) = remainder of (p x q)/ (r x s) if (p x q) > (r x s) orremamderof(r x (p x q) if\n(rx s) > (p x q)\nAlso a filnction fgh (p, q, r, s) = f (p, q, r, s) x g (p, q, r, s) x h (p, q, r, s)\nAlso the same operations are valid with two vanable årnctions of the form f (p, q)-\nWhat is the value offg (h (2,5,7,3), 4,6,8)?",
+      "imageUrl": "/data/images/CS-2015-S2/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Out of the following four sentences, select the most suitable sentence with respect to grammar and\nusage:",
+      "imageUrl": "/data/images/CS-2015-S2/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Since the repott lacked needed information, it was of no use to them",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The report was useless to them because there were no needed information m it.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Since the report did not contain the needed information, it was not real useful to them",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Since the report lacked needed information, it would not had been useful to them\nComputer Science and Information Technology",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q11",
+      "number": 11,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following transaction mvolvmg two bank accounts x and y.\nx — 50; write read (y); y:= y + 50; write (y)\nread (x); x\nThe constraint that the sum ofthe accounts x and y should remain constant is that of",
+      "imageUrl": "/data/images/CS-2015-S2/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Atonucity",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Consistency",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Isolation",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Durablllty",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q12",
+      "number": 12,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Consider two decision problems QI, Q2 such that QI reduces in polynomial time to 3-SAT and\n3-SAT reduces m polynomial ume to (22. Then which one of the followmg is consistent with the\nabove statement?\n(A) QI is m NP, is NP hard-\n(B) is m NP, QI is NPhard.\n(C) Both QI and are NP\n(D) Both QI and are NP hard",
+      "imageUrl": "/data/images/CS-2015-S2/q12.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2048",
+        "nat": [
+          {
+            "min": 2048.0,
+            "max": 2048.0
+          }
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Search Algorithms & Heuristics",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q13",
+      "number": 13,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the followmg two statements-\nS 1: If a candidate is known to be corrupt, then he will not be elected\nS2: If a candidate is kind, he will be elected\nWllich one of the followmg statements follows from Sl and S2 as per sound Inference rules of\nlogic?",
+      "imageUrl": "/data/images/CS-2015-S2/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "If a person is known to be corrupt, he is kind",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "If a person is not Imown to be conupt, he is not kind",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "If a person is kind, he is not known to be conupt",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "If a person is not kind, he is not known to be conupt",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q14",
+      "number": 14,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A software requirements specification (SRS) document should avoid discussing which one of the\nfollowmg?\n(A) User Interface issues\n(B) Non-functional requirements\n(C) DesiP1 specification\n(D) Interfaces with third party software",
+      "imageUrl": "/data/images/CS-2015-S2/q14.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "36",
+        "nat": [
+          {
+            "min": 36.0,
+            "max": 36.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q15",
+      "number": 15,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The larger of the two eigenvalues of the matrix",
+      "imageUrl": "/data/images/CS-2015-S2/q15.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6",
+        "nat": [
+          {
+            "min": 6.0,
+            "max": 6.0
+          }
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q16",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "With reference to the B+ tree index of order 1 shown below, the nummum number of nodes\n(mcluding the Root node) that must be fetched m order to satisfy the followmg query: \"Get all\nrecords with a search key greater than or equal to 7 and less than 15\" is\n11\n13\n13\n17\n15\n17",
+      "imageUrl": "/data/images/CS-2015-S2/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q17",
+      "number": 17,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The nummum number of JK flip-flops required to construct a synchronous counter with the count\nsequence is",
+      "imageUrl": "/data/images/CS-2015-S2/q17.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q18",
+      "number": 18,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "A link has a transmission speed of 106 bits/sec- It uses data packets of size 1000 bytes eacll\nAssume that the acknowledgment has negligible transnussion delay, and that its propagation delay\nis the same as the data propagation delay- Also assume that the processmg delays at nodes are\nnegligible. The efficiency of the stop-and-wait protocol in this setup is exactly 25%. The value of\nthe one-way propagation delay (in milliseconds) is",
+      "imageUrl": "/data/images/CS-2015-S2/q18.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "14",
+        "nat": [
+          {
+            "min": 14.0,
+            "max": 14.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q19",
+      "number": 19,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The number of divisors of 2100 is",
+      "imageUrl": "/data/images/CS-2015-S2/q19.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "22",
+        "nat": [
+          {
+            "min": 22.0,
+            "max": 22.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q20",
+      "number": 20,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A binary tree T has 20 leaves- The number of nodes in T having two children is",
+      "imageUrl": "/data/images/CS-2015-S2/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q21",
+      "number": 21,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following C firnction.\nint fun (int n) {\nint\nif return x;\n```text\nfor (k=l; k<n; ++k)\n                            x = x + fun (k)\nreturn x;\n```\nThe retum value of fun ( 5) is\nfun (n—k) ;",
+      "imageUrl": "/data/images/CS-2015-S2/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q22",
+      "number": 22,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the basic COCOMO model where E is the effort applied in person-months, D is the\ndevelopment time in chronological months, KLOC is the estimated number of delivered Imes of\ncode (m thousands) and (1b, bb, Cb, db have their usual meanmgs- The basic COCOMO equations\nare of the forn\n— (KLOC) exp(bb) , D = O (E) exp(db)\n— ab (KLOC) exp(bb) , E = % (D) exp(db)\n= ab exp(bb) , D = cb(KLOC) exp(db)\n= ab exp(db), D = Cb (KLOC) exp(bb)",
+      "imageUrl": "/data/images/CS-2015-S2/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q23",
+      "number": 23,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Wllich one of the following statements is NOT correct about I--ITTP cookies?\n(A) A cookle is a piece of code that has the potential to compronuse the security of an Internet user\n(B) A cookie gains entry to the user's work area through an HTTP header\n(C) A cookie has an expiry date and time\n(D) Cookies can be used to track the browsing pattem of a user at a particular site",
+      "imageUrl": "/data/images/CS-2015-S2/q23.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "19",
+        "nat": [
+          {
+            "min": 19.0,
+            "max": 19.0
+          }
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q24",
+      "number": 24,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "In the context of abstract-syntax-tree (AST) and control-flow-graph (CFG), which one of the\nfollowmg is TRIJE?\n(B)\n(C)\n(D)\nIn both AST and CFG, let node N2 be the successor ofnode Nl. In the input prop-aru the code\nconesponding to N2 is present after the code conesponding to Nl\nFor any Input program, neither AST nor CFG will contain a cycle\nThe maxtmum number of successors of a node in an AST and a CFG depends on the input\nprogam\nEach node m AST and CFG corresponds to at most one statement in the Input program",
+      "imageUrl": "/data/images/CS-2015-S2/q24.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "51",
+        "nat": [
+          {
+            "min": 51.0,
+            "max": 51.0
+          }
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q25",
+      "number": 25,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following fimction written 111 the C programmmg language.\n```text\nvoid foo (char {\n                    if (\n                                        foo (a+l) ;\n                                        putchar ( ;\n```\nThe output ofthe above fimction on Input \"ABCD EFGI--I\" is",
+      "imageUrl": "/data/images/CS-2015-S2/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "ABCD EFGH",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ABCD",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "HGFE DCBA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "DCBA",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q26",
+      "number": 26,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let R be the relation on the set of positive integers such that aRb if and only if a and b are distinct\nand have a common divisor other than L W'hlch one of the following statements about R is true?",
+      "imageUrl": "/data/images/CS-2015-S2/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "R is symmetric and reflexive but not transitive",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "R is reflexive but not symmetric and not transitive",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "R is transitive but not reflexrve and not symmetric",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "R is synunetric but not reflexive and not transitive",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q27",
+      "number": 27,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a complete binary tree where the left and the right subtrees of the root are max-heaps- The\nlower bound for the number of operations to convert the tree to a heap IS",
+      "imageUrl": "/data/images/CS-2015-S2/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Q(log n)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "logn)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Q(n2)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q28",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The cardmallty of the power set of { 0, 1, 2, .\n10 } is",
+      "imageUrl": "/data/images/CS-2015-S2/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q29",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Match the followmg:\nLexical analysis\nP.\nQ. Parsmg\nRegister allocation\nExpression evaluation\nS.",
+      "imageUrl": "/data/images/CS-2015-S2/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P-2, Q-4, R-1, S-3\n1- Graph coloring\n2- DFA nummization\n3. Post-order traversal\n4- Production tree",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q30",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Identi$' the corect order m which a server process must Invoke the firnction calls accept,\nbind, listen, and recv according to socket APL",
+      "imageUrl": "/data/images/CS-2015-S2/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "listen, accept, bmd, recv",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "bmd, listen, accept, recv",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "bmd, accept, listen, recv",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "accept, listen, bmd, recv",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q31",
+      "number": 31,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the followmg statements.\nL\n11.\nThe complement of evety Turmg decidable language is Turing decidable\nThere exists some language which is in NP but is not Turing decidable\nIf L is a language m NP, L is Turing decidable\nWluch of the above statements is/are true?",
+      "imageUrl": "/data/images/CS-2015-S2/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "only 11",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only 111",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Onlylandll",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Only land 111",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q32",
+      "number": 32,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "An unordered list contams n distmct elements. The number of compansons to find an element 111\nthis list that is neither maximum nor nummum is\n(A) 001 log n)\n(C) O(log n)\n(D) 6(1)",
+      "imageUrl": "/data/images/CS-2015-S2/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5",
+        "nat": [
+          {
+            "min": 5.0,
+            "max": 5.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q33",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A system has 6 identical resources and N processes competmg for them Each process can request\natmost 2 resources- W111ch one of the following values of N could lead to a deadlock?",
+      "imageUrl": "/data/images/CS-2015-S2/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q34",
+      "number": 34,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Assume that for a certam processor, a read request takes 50 nanoseconds on a cache nuss and 5\nnanoseconds on a cache hit- Suppose while nxnn.mg a program, it was obsened that 80% of the\nprocessor's read requests result m a cache hit- The average read access time in nanoseconds IS",
+      "imageUrl": "/data/images/CS-2015-S2/q34.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "12",
+        "nat": [
+          {
+            "min": 12.0,
+            "max": 12.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q35",
+      "number": 35,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A computer system Implements a 40-bit virtual address, page Size of 8 kilobytes, and a 128-ent1Y\ntranslation look-aside buffer (TLB) orgamzed into 32 sets each havmg four ways- Assume that the\nTLB tag does not store any process id. The nummum length of the TLB tag m bits is",
+      "imageUrl": "/data/images/CS-2015-S2/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q36",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let f (x) = x and A denote the area of the region bounded by f (x) and the X-axis, when x\nvanes from —1 to L Wluch of the following statements is/are TRIJE?\nf is continuous in [—1, 1]\n1)\nII) f is not bounded m [—1, 1]\nIII) A is nonzero and finite",
+      "imageUrl": "/data/images/CS-2015-S2/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "111 only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "11 and LI only",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "L 11 and 111",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Limits, Continuity & Extrema",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q37",
+      "number": 37,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "3\nPerform the following operations on the matrix 7\n13\n(i) Add the third row to the second row\n4\n9\n2\n45\n105\n195\n(li) Subtract the third column from the first colunn\nThe detemunant of the resultant matrix is",
+      "imageUrl": "/data/images/CS-2015-S2/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q38",
+      "number": 38,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A graph is self-complementary if it is isomorphic to its complement- For all self-complementary\ngraphs on n vettlces, n IS\nA multiple of 4",
+      "imageUrl": "/data/images/CS-2015-S2/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Even",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Odd\nCongruent to 0 mod 4, or, 1 mod 4.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q39",
+      "number": 39,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the Intermediate code given below-\n(1)\n(2)\n(3)\n(4)\n(5)\n(6)\n(7)\n(8)\n(9)\n(10)\n(11)\n1\na[t41 =\n-1\nif goto (3)\ni=i+1\nif i<5 goto (2)\nThe number of nodes and edges in the control-flow-graph constmcted for the above code,\nrespectively, are",
+      "imageUrl": "/data/images/CS-2015-S2/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "5 and 7",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6and7",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5 and 5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7 and8",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q40",
+      "number": 40,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider six memory partitions of sizes 200 KB, 400 KB, 600 KB, 500 KB, 300 KB and 250 KB,\nwhere KB refers to kilobyte. These partitions need to be allotted to four processes of sizes 357 KB,\n210 K.B, 468 KB and 491 KB m that order. If the best fit algorithm is used, which partltions are\nNOT allotted to any process?",
+      "imageUrl": "/data/images/CS-2015-S2/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "200 KB and 300 KB",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "200 KB and 250 KB",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "250 KB and 300 KB",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "300 KB and 400 KB",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q41",
+      "number": 41,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A Young tableau a 2D an-ay of Integers increasmg from left to right and from top to bottom Any\nunfilled entnes are marked with T, and hence there cannot be any entry to the nght of, or below a\noo- The following Young tableau consists of umque entries.\n3\n10\n31\n4 6 23\n12 18 25\nT 00 T\nWhen an element is removed from a Young tableau, other elements should be moved into its place\nso that the resulting table is still a Young tableau (unfilled entries may be filled in with a T)- The\nnummum number of entries (other than 1) to be shifted, to remove 1 from the given Young tableau\nis",
+      "imageUrl": "/data/images/CS-2015-S2/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q42",
+      "number": 42,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider two relations with the tuples (1 ,5), (3,7) and R2(A,C) = (1,7), (4,9). Assume that\nR(A,B,C) is the filll natural outer join of RI and R2- Consider the following tuples of the form\n(A,B,C): a = (1,5,null), b = (1,null,7), c = (3, null, 9), d = (4,7,null), e = (1,5,7), f = (3,7,null), g =\n(4,null, 9). W111ch one of the following statements is corect?\n(A) R contains a, b, e, f, g but not c, d.\n(B) R contains all of a, b, c, d, e, f, g.\n(C) R contains e, f, g but not a, b.\n(D) R contains e but not f g.",
+      "imageUrl": "/data/images/CS-2015-S2/q42.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6.1 to 6.2",
+        "nat": [
+          {
+            "min": 6.1,
+            "max": 6.2
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q43",
+      "number": 43,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "vauch one of the following hash functions on Integers will distribute keys most unifonnly over 10\nbuckets numbered 0 to 9 for i rangmg from 0 to 2020?\n(A) h(i) = i2 mod 10\n= i3 mod 10\n= (12* i) mod 10",
+      "imageUrl": "/data/images/CS-2015-S2/q43.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "36",
+        "nat": [
+          {
+            "min": 36.0,
+            "max": 36.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q44",
+      "number": 44,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Assume that the bandwidth for a TCP connection is 1048560 bits /sec. Let u be the value of RTT in\nmilliseconds (rounded off to the nearest integer) after which the TCP window scale option is\nneeded. Let 13 be the maximum possible window size with window scale option. Then the values of\nu and ß are",
+      "imageUrl": "/data/images/CS-2015-S2/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "63 milliseconds, 65535 x 214",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "63 milliseconds, 65535 x 216",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "500 milliseconds, 65535 x 214",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "500 milliseconds, 65535 x 216",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q45",
+      "number": 45,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the alphabet = {0, 1}, the null/empty stnng A and the sets of strings Xo, Xl, and X2\ngenerated by the conespondmg non-ternunals of a regular grammar- Xo, Xl, and X2 are related as\nfollows.\nW111ch one of the following choices precisely represents the strings in YEO?\n(D) 10(0+ + 110(0+",
+      "imageUrl": "/data/images/CS-2015-S2/q45.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q46",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Given below are some algorithms, and some algorithm design paradigms\n1. Dijkstra's Shortest Path\n2. Floyd-Warshall algorithm to compute all\npairs shortest path\n3. Brna1Y search on a sorted array\n4. Backtracking search on a graph\ni- Divide and Conquer\nii. Dynanuc Programmmg\niii Greedy design\niv- Depth-first search\nv. Breadth-first search\nMatch the above algorithms on the left to the conesponding design paradigm they follow.",
+      "imageUrl": "/data/images/CS-2015-S2/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "I-iii, 2-i@ 3-i, 4-v-",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "I-ili, 2-ii, 3-i, 4-iv-",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "I-ili, 2-11, 3-i, 4-v.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q47",
+      "number": 47,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The number of mm-temms after numnuzmg the following Boolean expression is\n[D' + AB' +A'c +AC'D + A'c'D]'",
+      "imageUrl": "/data/images/CS-2015-S2/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q48",
+      "number": 48,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the C program below.\n```c\n#include <stdio.h>\n```\nint stkTop;\nint stkFunc (int opcode,\nstatic int size=0,\nswitch (opcode) {\nint val)\nstkTop=0 ;\ncase —L: size = val; break;\ncase 0: if\ndefault: if\n```text\nreturn —1;\n```\nint main ( )\nint B[20];\nstkFunc (\n-1, 10);\nstkFunc (\nstkFunc (\no, 10);\n(stkTop < size) A [stkTop++]\n( stkTop )\n```text\nreturn A [——stkTopJ ;\n```\nstkTop = —1;\n= val;\nbreak;\nprintf\nstkFunc (1,\nThe value prmted by the above program is\nO)\n+ stkFunc (1,",
+      "imageUrl": "/data/images/CS-2015-S2/q48.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5",
+        "nat": [
+          {
+            "min": 5.0,
+            "max": 5.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q49",
+      "number": 49,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The secant method is used to find the root of an equation f(x) = 0. It is staffed from bevo distinct\nestimates xa and for the root- It is an iterative procedure involving linear Interpolation to a root.\nThe iteration stops iff(xy) is very small and then is the solution. The procedure is given below.\nObserve that there is an expression which is missmg and is marked by Which is the suitable\nexpression that is to be put in place of ? so that it follows all steps of the secant method?\nSecant\nInitialize: xa, Xb, 8, N\n```text\nwhile (i < N\n                                  = xt\n                                                        and\n                                                        1\n                                                                              Ifbl\n```\nend while\nif Ifbl > 8 then\n// 8 — convergence indicator\n— maximum no. of iterations\ndo\nupdate counter\nmissing expression for\nintermediate value\nreset xa\nreset Xb\n// function value at new\n// loop is terminated with i=N\nwrite \"Non—convergence\"\nwrite \"return XB\"\nend if\n—f (xa) ) / (x.xa)\n(fb\n(fa—f (xa) ) fa / (Xb—xa)\n(Xb—xa) fb / (fb—f (xa) )\n— (Xb—Xa) fa / (G—f (xa) )",
+      "imageUrl": "/data/images/CS-2015-S2/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q50",
+      "number": 50,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The number of onto ftnctions (surjective ftnctions) from set X = (1, 2, 3, 4) to set Y = (a, b, c) is",
+      "imageUrl": "/data/images/CS-2015-S2/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q51",
+      "number": 51,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following routing table at an IP router:\nNetwork No.\n128.96.170.0\n128.96.168.0\n128.96.166.0\n128.96.164.0\n0.0.0.0\nNet -Mask\n255.255.254.0\n255.255.254.0\n255.255.254.0\n255.255.252.0\nDefault\nNext Ho\nInterface 0\nInterface 1\nFor each IP address m Group I identi$' the corect choice of the next hop from Group usmg the\nentnes from the routing table above.\nGroup I\ni) 128.96.171.92\nii) 128.96.167.151\niii) 128.96.163.151\niv) 128.96.165.121",
+      "imageUrl": "/data/images/CS-2015-S2/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "i-a, II-c, Ill-e, iv-d",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "i-a, ii-d, iii-b, iv-e",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "i-b, ii-c, lii-d, iv-e\nGroup II\na) Interface 0\nb) Interface 1\nc) R2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "i-b, ii-c, lil-e, iv-d",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q52",
+      "number": 52,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a processor with byte-addressable memory. Assume that all registers, including Program\nCounter (PC) and Program Status Word (PSW), are of size 2 bytes. A stack m the main memory is\nnnplemented from memcny location (0100)16 and it grows upward- The stack pomter (SP) pomts to\nthe top element of the stack The current value of SP is (016E) 16. The CALL instruction is of two\nwords, the first word is the op-code and the second word is the startmg address of the subroutine\n(one word = 2 bytes). The CALL instruction is implemented as follows:\n• Store the cument value of PC in the stack\n• Store the value of PSW register in the stack\n• Load the starting address of the subroutme m PC\nThe content of PC just before the fetch ofa CALL instruction is (5FA0) 16. After execution of the\nCALL instruction, the value of the stack pomter is\n(A) (016A)16\n(B) (016C)16\n(C) (0170) 16\n(D) (0172) 16",
+      "imageUrl": "/data/images/CS-2015-S2/q52.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "15",
+        "nat": [
+          {
+            "min": 15.0,
+            "max": 15.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q53",
+      "number": 53,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "WTich one of the following assertions conceming code Inspection and code walkthrough is true?\n(A) Code Inspection is can-led out once the code has been umt tested\n(B) Code Inspection and code walkthrough are synonyms\n(C) Adherence to coding standards is checked during code Inspection\n(D) Code walkthrough is usually camed out by an Independent test team",
+      "imageUrl": "/data/images/CS-2015-S2/q53.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "13",
+        "nat": [
+          {
+            "min": 13.0,
+            "max": 13.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q54",
+      "number": 54,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the sequence ofmachine instructions given below:\nMUL\nADD\nSUB\nRS, RO, RI\nR6, R2, R-3\nR7, RS, R6\nIn the above sequence, RO to R8 are general purpose registers. In the instructions shown, the first\nregister stores the result of the operation performed on the second and the third registers. This\nsequence of instructions is to be executed in a pipelined instruction processor with the followmg 4\nstages: (1) Instmctron Fetch and Decode (IF), (2) Operand Fetch (OF), (3) Perform Operation (PO)\nand (4) Write back the result (WB)- The IF, OF and WB stages take 1 clock cycle each for any\ninstruction. The PO stage takes 1 clock cycle for ADD or SIB instmction, 3 clock cycles for MUL\nInstruction and 5 clock cycles for DIV instructiom The pipelined processor uses operand\nforwarding from the PO stage to the OF stage. The number of clock cycles taken for the execution\nof the above sequence of instructions is",
+      "imageUrl": "/data/images/CS-2015-S2/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q55",
+      "number": 55,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Suppose you are provided with the following function declaration in the C programnung language.\nint partition (int a [J, int n) ;\nThe function treats the first element of a [ J as a pivot, and rearranges the array so that all elements\nless than or equal to the pivot is m the left part of the array, and all elements greater than the pivot\nis m the nght part. In addition, it moves the pivot so that the pivot is the last element of the left part\nThe retum value is the number of elements m the left pan.\nThe followmg partially given function m the C propamnung language is used to find the kth\nsmallest element m an array a [ of size n using the partition function- We assume k n.\nint kth smallest (int a [J, int n, int k)\nint left end = partition (a, n) ;\n```text\nif ( left end+l k ) {\n                return a [left end] ;\nif ( left end+l > k ) {\n                return kth smallest (\n                return kth smallest (\n```\nThe missmg argument lists are respectively\n(B)\n(C)\n(D)\n(a, left end, k) and (a+left end+l, n—left end—I,\nk—left end—I)\n(a, left end, k) and (a, n—left end—I, k—left end—I)\n(a+left end+l, n—left end—I, k—left end—I) and (a,\nleft end, k)\n(a, n—left end—I, k—left end—I) and Ta, left end,\nk)",
+      "imageUrl": "/data/images/CS-2015-S2/q55.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q56",
+      "number": 56,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a Simple checkpomting protocol and the following set of operations in the log-\n(start, T4); (wnte, T4, y, 2, 3); (start, Tl); (comnut, T4); (write, T 1, z, 5, 7);\n(checkpomt);\n(start, T2); (wnte, T2, x, 1, 9); (comnut, T2); (start, T3), ('ATite, T3, z, 7, 2);\nIf a crash happens now and the system tries to recover usmg both undo and redo operations, what\nare the contents of the undo list and the redo list?",
+      "imageUrl": "/data/images/CS-2015-S2/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Undo: T3, Tl-, Redo: T2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Undo: T3, Tl; Redo: T2, T4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Undo: none; Redo: T2, T4, T3, Tl",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Undo: T3, Tl, T4; Redo: T2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q57",
+      "number": 57,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A computer system Implements 8 kilobyte pages and a 32-bit physical address space. Each page\ntable entry contams a valid bit, a dirty bit, three pemussion bits, and the translation. If the\nmaxtmum size of the page table of a process is 24 megabytes, the length of the virtual address\nsupported by the system is\nbits.",
+      "imageUrl": "/data/images/CS-2015-S2/q57.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q58",
+      "number": 58,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A half adder is unplemented with XOR and gates. A full adder is Implemented with two half\nadders and one OR gate. The propagation delay of an XOR gate is twrce that of an AND/OR gate-\nThe propagation delay of an AND/OR gate is 12 microseconds. A 4-bit ripple-cany binary adder is\nImplemented by usmg four full adders. The total propagation time of tlus 4-bit binary adder in\nnucroseconds is",
+      "imageUrl": "/data/images/CS-2015-S2/q58.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "36",
+        "nat": [
+          {
+            "min": 36.0,
+            "max": 36.0
+          }
+        ]
+      },
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q59",
+      "number": 59,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a typical disk that rotates at 15000 rotations per nunute (RPM) and has a transfer rate of\nbytes/sec- Ifthe average seek time of the disk is twice the average rotational delay and the\ncontroller's transfer time is 10 times the disk transfer time, the average time (in nulliseconds) to\nread or wnte a 512-byte sector of the disk is",
+      "imageUrl": "/data/images/CS-2015-S2/q59.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.95",
+        "nat": [
+          {
+            "min": 0.95,
+            "max": 0.95
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q60",
+      "number": 60,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In a connected graph, a bndge is an edge whose removal disconnects a gaph. one of the\nfollowmg statements is hue?",
+      "imageUrl": "/data/images/CS-2015-S2/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A tree has no bridges",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A bridge cannot be part of a simple cycle",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Every edge of a clique with srze 2 3 is a bridge (A clique is any complete subgraph of a graph)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A graph With bridges cannot have a cycle",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q61",
+      "number": 61,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "W%ch of the following languages is/are regular\nLI: w, x € {a, b} * and IWI, > O}, w is the reverse of string w\nL-z: {an bm I m * n and m, n 0}\n1.3: {/lßcr Ip, q, r 2 0}",
+      "imageUrl": "/data/images/CS-2015-S2/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "LI and L3 only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L2 only",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "L2 and I-a only",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "u only",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q62",
+      "number": 62,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Host A sends a UDP datagram contaming 8880 bytes of user data to host B over an Ethemet LAN.\nEthemet frames may cany data up to 1500 bytes (i.e. MTU=1500 bytes). Size of UDP header is 8\nbytes and size of IP header is 20 bytes. There is no option field in IP header. How many total\nnumber of IP fragments will be transnutted and what will be the contents of offset field m the last\nfragment?",
+      "imageUrl": "/data/images/CS-2015-S2/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "6 and 925",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6 and 7400",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "7 and 1110",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "7 and 8880",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q63",
+      "number": 63,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The number of states in the minimal detemunistic fimte automaton conesponding to the regular\nexpression (0 + is",
+      "imageUrl": "/data/images/CS-2015-S2/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q64",
+      "number": 64,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let X and Y denote the sets containing 2 and 20 distinct objects respectively and Fdenote the set of\nall possible ftnctions defined from X to Y. Let f be randomly chosen from F. The probability of f\nbemg one-to-one IS",
+      "imageUrl": "/data/images/CS-2015-S2/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    },
+    {
+      "id": "CS-2015-S2-Q65",
+      "number": 65,
+      "section": "CS",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Wluch one of the following well fonned fonnulae is a tautology?\n(A) Vx 3)' ++ By Vx R(x,y)\n(B) (Vx [By R(x,y) —+ S(x,y)]) —i Vx3y S(x,y)\n(C) [Vx By (P(x,y) —+ R(x, y)] ++ [Vx By V R(x,y)]\n(D) Vx Vy VxYy P(y, x)",
+      "imageUrl": "/data/images/CS-2015-S2/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "19.2",
+        "nat": [
+          {
+            "min": 19.2,
+            "max": 19.2
+          }
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "hybrid_image_ocr"
+      ]
+    }
+  ]
+}

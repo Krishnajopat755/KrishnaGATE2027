@@ -1,0 +1,3061 @@
+{
+  "id": "CS-2006",
+  "paper": "CS",
+  "paperName": "Computer Science & Information Technology",
+  "year": 2006,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 136,
+  "questionCount": 74,
+  "sections": [
+    "CS"
+  ],
+  "verification": {
+    "questionCount": 74,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 74,
+    "lowConfidenceIds": [
+      "CS-2006-Q01",
+      "CS-2006-Q02",
+      "CS-2006-Q03",
+      "CS-2006-Q04",
+      "CS-2006-Q05",
+      "CS-2006-Q06",
+      "CS-2006-Q07",
+      "CS-2006-Q08",
+      "CS-2006-Q09",
+      "CS-2006-Q10",
+      "CS-2006-Q11",
+      "CS-2006-Q12",
+      "CS-2006-Q13",
+      "CS-2006-Q14",
+      "CS-2006-Q15",
+      "CS-2006-Q16",
+      "CS-2006-Q17",
+      "CS-2006-Q18",
+      "CS-2006-Q19",
+      "CS-2006-Q20",
+      "CS-2006-Q21",
+      "CS-2006-Q22",
+      "CS-2006-Q23",
+      "CS-2006-Q24",
+      "CS-2006-Q25",
+      "CS-2006-Q26",
+      "CS-2006-Q27",
+      "CS-2006-Q28",
+      "CS-2006-Q29",
+      "CS-2006-Q30",
+      "CS-2006-Q31",
+      "CS-2006-Q32",
+      "CS-2006-Q33",
+      "CS-2006-Q34",
+      "CS-2006-Q35",
+      "CS-2006-Q36",
+      "CS-2006-Q37",
+      "CS-2006-Q38",
+      "CS-2006-Q39",
+      "CS-2006-Q40",
+      "CS-2006-Q41",
+      "CS-2006-Q42",
+      "CS-2006-Q43",
+      "CS-2006-Q44",
+      "CS-2006-Q45",
+      "CS-2006-Q46",
+      "CS-2006-Q47",
+      "CS-2006-Q48",
+      "CS-2006-Q49",
+      "CS-2006-Q50",
+      "CS-2006-Q51",
+      "CS-2006-Q52",
+      "CS-2006-Q53",
+      "CS-2006-Q54",
+      "CS-2006-Q55",
+      "CS-2006-Q56",
+      "CS-2006-Q57",
+      "CS-2006-Q58",
+      "CS-2006-Q59",
+      "CS-2006-Q60",
+      "CS-2006-Q61",
+      "CS-2006-Q62",
+      "CS-2006-Q63",
+      "CS-2006-Q64",
+      "CS-2006-Q65",
+      "CS-2006-Q66",
+      "CS-2006-Q67",
+      "CS-2006-Q68",
+      "CS-2006-Q69",
+      "CS-2006-Q70",
+      "CS-2006-Q71",
+      "CS-2006-Q72",
+      "CS-2006-Q73",
+      "CS-2006-Q74"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (2-column) executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "CS-2006-Q01",
+      "number": 2,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "2.\nLet X, Y, Z be sets of sizes x. y and z\nrespectively, Let W X Y and E be the\nset of all subsets of W, Ihe number of\nfimcuons from Z to E is:",
+      "imageUrl": "/data/images/CS-2006/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q02",
+      "number": 3,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "3.\nS\nlite set t I, 2. 3, 5, 7, 8, 9} under\nmulttphcanon modulo 10 not a group.\nGiven below are four plausible reasons.\nWhich one of them ts false•p\na It is not closed",
+      "imageUrl": "/data/images/CS-2006/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 does not have an inverse\nA Partial Order but not a Total Order\ne A Total Order\nAn Equ] valence Relation\nFor vshich one of the Collomng reasons\ndoes Internet Protocol (IP) use the time-10-\nlive (TIL) field jn the IP datagram header'?\na, Ensure packets reach destination\nWithin that time\nDiscard packets that reach jater than\nthat time\ne Prevent packets front looping\nindefinitely",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3 does not hmean Inverse\nd, 8 does not havean imerse\nrelauon R is defined on ordered patrs of\njntegers as follo»s:\n(s,y) R (u,v) < u Then R is:\nNeither a Partial Order nor an\nEquivalence Relation",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q03",
+      "number": 6,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "6.\nConsider three CPU-intensive processes,\nWhich require 10.20 and 30 time umts and\narnve at times 0. 2 and 6,\nmany context switches are needed if\nihe operating system implements a shortest\nremaining tune first scheduling algorithm?\nDo nol count the context at time\nzero and at the end.",
+      "imageUrl": "/data/images/CS-2006/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q04",
+      "number": 7,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "7\nConsider the follomng grammar\nF id\nConsider the following LR(O) items\ncorresponding to the grammar above\ni. s.s•æ\n3. E.F+E\nGiven the items above. v,hich two of them\nWill appear in the same set in the canonical\nsets-of-Itents for the grammar?",
+      "imageUrl": "/data/images/CS-2006/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 and 3\ne I uld3\nd None of the abcne",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q05",
+      "number": 8,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "8.\nYou are gtven a free runmng clock mth a\nduty cycle of 50% and a digital waveform\nf vshjch changes only at the negative edge\nof the clock, Which of the followtng\ncircuits (using clocked D flip-flops)\ndelay the phase off by 1800?\nelk\nb,\nclk\nd,\nclk",
+      "imageUrl": "/data/images/CS-2006/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q06",
+      "number": 9,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "9.\nA CPU has 24-bit instructions. A program\nstarts at address SOO (in decimal)e 9,11ich\nonc of the following is u legal program\ncounter (all values tn decimal)?",
+      "imageUrl": "/data/images/CS-2006/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SOO",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "600",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "700",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q07",
+      "number": 10,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "10.\nIn a binary max heap contaming n\nnumbers. the smallest element can be\nfound in time",
+      "imageUrl": "/data/images/CS-2006/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0 (log n)\nO(togjogn)\nConsider a weighted complete graph G on\nthe vertex set\nsuch that\nthe weight of the edge (ve v)) is 2i-jf.\nv,etght of a minimum spanning tree of G\nis:\nb, 2n-2\n2\nTO implement Dijkstra's shortest path\nalgorithm on unweighted graphs so that it\nruns in linear time. the data structure to be\nused is;\nWeue\nb, Stack\nHeap\nTree",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q08",
+      "number": 13,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "13.\nA scheme for storing btnary trees in an\narray X ts as töllows. indexing Ot' X starts",
+      "imageUrl": "/data/images/CS-2006/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q09",
+      "number": 16,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "16.\nLet S be an NP-completc problem and Q\nand R be two other problems not to\nbe in NP. Q is polynomial time reducible\nto S and S is polynomial-time reducible to\none of the töllowing statements\nis true?\na, R is NP-comptcte",
+      "imageUrl": "/data/images/CS-2006/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "R is NV-hard\nQis NY-complete",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Q is NP-hard",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q10",
+      "number": 17,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "17.\nAn element tn an array X is called a leader\nif it is greater than all elements to the right\nof it in X. best algorithm to find all\nleaders in an array\na,\nb,",
+      "imageUrl": "/data/images/CS-2006/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Solves it in jincar tune using a to\nright pass of the array\nSolves it in linear time using a right to\nJen pass of the array\nSolves it using divtdc and conquer in\ntime log n)\nSolves it tn time O (oz)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q11",
+      "number": 18,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "18.\nWc are given a set X {.81. xn) where\nXi = 2', A sample S X is drawn by\nselecting cach xi independently with\nprobability Pi tr2.T1xc expected value of\nthe smallest number in sample S is:\nn. m 0} and -\nn, 0}. of these\nlanguages arc NOT context frcc?",
+      "imageUrl": "/data/images/CS-2006/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "LI only",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L. only\ng, Li and L:",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1.2 and LJ",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q12",
+      "number": 20,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "20.\nConsider the follouing iog sequalee of\ntwo transactions on a bank account. with\ninitial balance 12000. that transfer to\na mortgage payment and then apply a 59b\ninterest.\nL\nTl start\nTl Bold- 10000\nTl M old—0 new—2000\n3,\nTl commit\n5. 12start\nT2 B 10000 new= 10500\n6.\n'12 commit\n7.\nSuppose the database system crashes just\nbefore log record 7 is written. When the\nsystcrn is restarted. Which onc statcmcnt is\ntruc of the tceosæry procedure?",
+      "imageUrl": "/data/images/CS-2006/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "We must redo log rceord 6 to set to",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "We must undo log record 6 to set B to\n10000 and then redo log records 2 and\n3\nWe need not redo log records 2 and 3\nbecause transaction TI has committed\nd, We can apply redo and undo\noperations in arbitrary order because\nthey are idempotent.\nMARKS QUESTIONS (21.78)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q13",
+      "number": 21,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "21. For each elemcni in a sci of size 20. an\nunbiased coin is tossed. 2neoin tosses\narc independenL An element is chosen if\nthe conoponding coin toss Were bead.\n'Ibe probability that exactly n elements arc\nehos<l is:\n2n\nn",
+      "imageUrl": "/data/images/CS-2006/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\nn\n1\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q14",
+      "number": 22,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "22.\nLet E, F and G be finite sets\nLet X - (E (F.G) and Y • (E.\n(E-F). one of thc\n(EnG)) -\nf0110\"ing is true?\nX -Y-CandY-.X-Ø",
+      "imageUrl": "/data/images/CS-2006/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q15",
+      "number": 23,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "23.\nF is an n n real matrix. bisann , 1 real\nvector. Suppose there are two n\nvectors. u and v such that u V. and Fu\nb, FV = be Which one of the töllowing\nstatements is false?\na, Determinant of F is zero",
+      "imageUrl": "/data/images/CS-2006/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "arc an infinite number of\nsolutions to Fx b\ne. There is anx O such that Fx • O",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "must have two identical rows",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q16",
+      "number": 24,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "24.\nGiven a set of elements N • {1, 2\nand two arbitrary Subsets A N and B\nN how many Of the permutations from\nN and N satisfy = minin(B)),\nwhere min(S) is the smallest integer in the\nset of integcts, S and ft(S) is thc set of\nintcgcrs obtained by applymg pennutation\nto each elements of S?\n(n-lAwB')lAtlBt\ne,",
+      "imageUrl": "/data/images/CS-2006/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q17",
+      "number": 25,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "25.\nS 2, 3. m > 3. Let Xi,\nXn be subsets of S each of size 3. Define a\nfunction f from S to the set of natural\nnumbers as. Ili) IS the number Of sets X,\nthat contain thc clement i. That is f(i) =\nE •r (t) is",
+      "imageUrl": "/data/images/CS-2006/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3m",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "30",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q18",
+      "number": 26,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "26.\nWhieb one of the first order predicate\ncalculus statements given below cone.:tly\nexpresses thc following English statement?\nTigas and lions attack if they are hungry\nor threatened.",
+      "imageUrl": "/data/images/CS-2006/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Vxl(tigcrix) lion(s))\nthreatened(s)) —Y\nb, lion(.x)) {(hungryfx)\nthreatened(s)) s attacks(s)!\ne. v lion(s)) —s {(attaeks(x)\n(huntry(x)) J,\nd, v lion(s))\nthreatened(s)) attacks(s)} I",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q19",
+      "number": 27,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "27.\nConsider the following propositional\nStatements:\none of the following is true?",
+      "imageUrl": "/data/images/CS-2006/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Pl is a tautology, but not P2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P2is a tautoloyv, but 00t Pl\ne. Pl and P2 are both tautologies\nd- Both P) and P2 are not tautologies",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Artificial Intelligence",
+      "topic": "Logic & Knowledge Representation",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q20",
+      "number": 28,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "28.\nA logical binary relations O. is defined as\nfollows:\n'l •rue\nTrue\nFalse\nF alsc\nTrue\nFalse\nTrue\nFalse\nAOB\nTrue\nTruc\nFalse\nTrue\nLet bc thc unaty negation (NOT\noperator, higbcr precedence thcn\nWhich one of the following is equtvalent",
+      "imageUrl": "/data/images/CS-2006/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q21",
+      "number": 29,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "29.\nIfs ts a string over (0 1 then let nds)\ndenote the number of ()-s in s and til(s) the\nnumber of I-s in s. one of the\nfollowing languages is not regular?\n( O is a 3-digit\nprime}",
+      "imageUrl": "/data/images/CS-2006/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L {s (0 for every prefix s' of\ns. ino(s€) —\ne. L • {s E (0 'no(s) -nt(sy\n(0 mod 7- mfs)\nmod 01",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q22",
+      "number": 30,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "30.\nFor HO Ict d(s) denote the decimal\nvalue Of s (e.g. Let\nIF = 2 and d(s) mod\nonc of thc following statcmcnts is\ntruc?",
+      "imageUrl": "/data/images/CS-2006/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "L is recursively enumerable, but not\nrecursive",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "L is recursive. but not context-free\ne. L is eq:mtext-free, but not regular\nd, L is regular",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q23",
+      "number": 31,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "31.\nLet SHAMS be the problem of finding a\nHamiltonian cycle in a graph C — (V. E)\nWith i VI divisible by 3 and DHAM; be the\nproblem of determining if a Hamiltonian\ncycle exists in such graphs. one of\nthe following is true?",
+      "imageUrl": "/data/images/CS-2006/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both and are NP-\nhard",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "is but is\ne. is not\nNeither DHAM, nor SIIAMs is SP-\nhard",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Discrete Mathematics",
+      "topic": "Discrete Structures & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q24",
+      "number": 32,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "32.\nConsider the following statements about\nthe context-free grammar G = {S —i SS. S\nl. G is ambiguous\n2. G produces all strings with equal\nnumber of a's and bes\n3. G can bc aeccpted by a deterministic\nPDX\nNentieh combination below expresses all\nthe true statements about G?",
+      "imageUrl": "/data/images/CS-2006/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "only\nand 3 only\n2 and 3 only\nl. 2 and 3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q25",
+      "number": 33,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "33.\nLet Li be a regular language, L: be a\ndeternumsuc context-free language and I-y\na recursrvelv enum«able. but not\nrecursive. language one of the\nfollowtng statements ts false?\na, r, 1.2 is a detent'inistvc CFL",
+      "imageUrl": "/data/images/CS-2006/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "is recurstve\ne L' is context free\nd- LI 1.2 n t.' is rccurstvely\nenumerable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q26",
+      "number": 34,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "34.\nConsider the regular language • I i +\nII . Ibe muumum number of states in\nany DFA accepting this languages ts\n8\n9\n1\nConsider the circuit above. VA11ich one of\nthe following options correctly represents\nfix. y.",
+      "imageUrl": "/data/images/CS-2006/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Theory of Computation",
+      "topic": "Automata, Grammars & Computability",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q27",
+      "number": 36,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "36,\nGiven two three bit numbers and\nand c. the cay m. tbc function that\nrepresents the carty generate tijnction\nW lien these two numbers are added is:\nd,",
+      "imageUrl": "/data/images/CS-2006/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q28",
+      "number": 37,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "37\nConsider the ctrcutt in the diagram The\noperator represents Ex-OR, The D flip-\nare ttuttaltzed to (cleared),\nIhe following data: 100110000 is supplied\nto the \"data\" termtnal tn mne clock cycles.\nAfter that the values are\na, 000\nb 001\ne, 010\n101",
+      "imageUrl": "/data/images/CS-2006/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q29",
+      "number": 38,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "38.\nConsidct a b€»lean toncttoo nw. s. y. z).\nSuppose that exactly one of its inputs is\nallowed to change at a time If the function\nhappens to be true for two input vectors il\n•cw.. X'. and • x:. Y2,\nwe would like the function to remain true\nas the input changes from and i: (tj and\ni: differ in exactly bit posttion),\nWithout becomtng false momentrarily, Let\nftw. 1.12,13.lSY Which\nOf the following cube ceners of f will\nensure that the requtred is\nsatisfied\"",
+      "imageUrl": "/data/images/CS-2006/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Fry.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "wx:, .92",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q30",
+      "number": 39,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "39.\nWe consider the addttton of two 2's\ncomplement numbers . and atv\nas- A binary adder for adding\nunstgned binary numbers ts ccsed to add thc\ntwo numbers. The sum is denoted by\nand the carry-out by Which\none of the followtng options correctly\nidentifies the overflow condition\"",
+      "imageUrl": "/data/images/CS-2006/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q31",
+      "number": 40,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "40,\nConsider numbers represented in 4-bit\ngray code Let bth:hllv, be the gray code\nrepresentation of a number n and let\nbe the gray code of\nOnodulo 16) value of the number Which\none of the followtng functions ts correct'!\na, 10, 13,\n15)",
+      "imageUrl": "/data/images/CS-2006/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "9. to. 'l. 12. 13.\n14. 15)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "€2.4.5.6.7.12 13.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q32",
+      "number": 41,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "41.\nA CPU a cache With block Size 64\nbytes. main memory has k banks. each\nbank being e bytes wide Consceutivc\nbye chunks arc mapped on consecutive\nbanks with wrap-around, All the banks\ncan be accessed in parallel. but two\naccesses to thc same bank must be\nserialized. A cache block access may\ninvolve multiple iterations or parallel bank\naeeesscs depending on the amount or data\nobtatncd by accessing all the Ac banks in\nparallel, Each iteration requires decoding\nthe bank numbers io be accessed in\nparallel and this takes ns, latency\nof one bank aeccss is 80 ns. If e 2 and k\n¯ 24. the latency or retrieving O\nbloek starting at address zero from mam\nmemory is\n92ns",
+      "imageUrl": "/data/images/CS-2006/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "104 ns\n172ns\n184ns",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q33",
+      "number": 42,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "42\nA CPU has a five stage pipeline and runs\nat 1 OHz frequency. Instruction fetch\nhappens in the first stage of the pipeline. A\nconditional branch instruction computes\nthe target address and evaluates the\ncondition in the third stage of thc pipeline.\nprocessor stops fetching new\ninstructions follossing a conditional branch\nuntil thc branch outcome is known. A\nprogram executes 109 instructions out of\nwhich 2090 are conditional branches, Jf\neach instruction takes one cycle to\ncomplete on average, the total execution\ntime of the program is",
+      "imageUrl": "/data/images/CS-2006/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.0 second",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "seconds",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "seconds",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1.6 seconds",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q34",
+      "number": 43,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "43,\nConsider a new instruction named branch—\non-bit-set (mnemonic bbs), instruction\nGbbs rcg, pose Jaber jumps to label if bit in\nposition pos of register operand reg is one\nA register is 32 bits wide and the bits are\nnumbered 0 to 31. bit in position 0 being\nthe least significant. Consid'* the\nfollowing emulation of this instruction on\na processor that does not have bbs\nimplemented.\ntcmp reg & mask\nBranch to label if temp is non•zcto\nvariable temp is a temporary register.\nFor correct emulation, the variable mask\nmust be generated by",
+      "imageUrl": "/data/images/CS-2006/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "mask 4-- Ox I pos\nmask\nmask POS\nd, mask Oxf",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q35",
+      "number": 44,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "44.\nStation A uses 32 byte packets to transmit\nmessages (o Station B ustng a sliding\nwindow protocol. 'Ille round trip delay\nbctwecn A and B iA SO milliseconds and\nthe bottleneck bandwidth on the path\nbetween A and B is 128 kbps. What is the\noptimal indow size that A should use?\n20\n160\n320",
+      "imageUrl": "/data/images/CS-2006/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q36",
+      "number": 45,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "45.\nTwo eompuicts Cl and C2 are configured\nas follows IP addres 2031972.53\nand 255.235.1280. C2 has IP\naddress 203.197.7-4.201 and netmask\n255,255.192.0. onc of thc ing\nstatements is true?",
+      "imageUrl": "/data/images/CS-2006/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Cl and C2 both assume they arc on the\nsame network",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "C2 assumes is on same network,\nbut Cl assumes C2 is on a dinu•ent\nnetwork\ne, C I assumes C2 is on same network,\nbut C2 assumes CI is on a different\nnem",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "C t and C2 both assume they are on\nd iffercnt networks",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q37",
+      "number": 46,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "46.\nStation A needs to send a message\nconsisting Of 9 packets to Station B using a\nsliding window (window size 3) and go•\nback-n error control strategy, All packets\nare ready and immediately available for\ntransmission. If cvery 5th packet that A\ntransmits gets bost (but no aeks from B\never get lost). then what is the number of\npackets that A will transmit for sending\nmessage to B?\n12",
+      "imageUrl": "/data/images/CS-2006/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "14\ne. 16",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Networks",
+      "topic": "Protocols, Routing & Transport",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q38",
+      "number": 47,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "47.\nConsider the following graph:\nb\n5\nWhich one of the followtng cannot be the\nsequence ofedges added. tn that order. to a\nmmtmum spanmng tree using Knaskal's\nalgorithm•\na, (a-b), (a-ft, (b-O, (d-c), (d-e)\nb, (a-b). (d-t). (d-c), (b-t), (d-e)\ne, (d-f), (a-b), (d-c), (b-f), (d-e)",
+      "imageUrl": "/data/images/CS-2006/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(d-t), (a-b), (b-f). (d-e), (d-c)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q39",
+      "number": 48,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let T be a depth first search tree an\nundirected graph G. Vemces •s and v are\nleaves of this tree T. Ihe degrees of both\nand v In G are at least 2, much one of the\nfollowing statements ts true?\n48,\na,\nd\nThere must extst a vertex adJacent to\nboth IS and V tn G\nTIIere must exist d vertex w whose\nremoval disconnects u and v in G\nmust exvst a cycle G\ncontaming u and v\n\"lhere must exist a cycle G\ncontatrung 's and all Its neighbours rn",
+      "imageUrl": "/data/images/CS-2006/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q40",
+      "number": 49,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "49,\nAn tmplementation of a queue Q, using-\ntwo stacks Sl and S2. gjven below:\nLet n Insert and m (s n) delete operations\nbe performed 'n an arbitraxy order on an\nempty queue Q. Let x and y be the number\nOf push and pop operations performed\nrespectively the process. Which one of\nthe following IS true for all tn and lit\na, o + m s s<2n and 2m $ S n + m",
+      "imageUrl": "/data/images/CS-2006/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "n+msx<2nand 2m s y On",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q41",
+      "number": 50,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "50.\nA set X can be represented by an any x (n]\nas follows:\nitie X\nConsider the followtng algorithm In which\ns, y. and z are boolean arrays of sue n.\nset Z computed by the algorithm IS",
+      "imageUrl": "/data/images/CS-2006/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(XnY)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q42",
+      "number": 51,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "51.\nConsider the followyng recurrence:\nWhich one of the following IS true?\na T(n) e(log log n)",
+      "imageUrl": "/data/images/CS-2006/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q43",
+      "number": 52,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "52\nThe median of n elements can be found in\ntltne Whtch one of the followtng IS\ncorrect about the complexity of quick sort,\ntn Which median IS selected as",
+      "imageUrl": "/data/images/CS-2006/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "log n)\nc O(n2)\nd B(nj)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q44",
+      "number": 53,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "53,\nConsider the following C-function in\nwhich a In) and b 1m) are two sorted\ninteger arrays and e (n 4 m) be another\ninteger array\nWhich of the follovång condition(s)\nhold(s) aner the termination of the while\nloop?\n(i) J l, and aln-tl < bLil\n(ii)J < n. i- l, gnd Mm-I] S alil if",
+      "imageUrl": "/data/images/CS-2006/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only i\nb, Only ii\nc, Either i or ii but not both",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Neither i nor ii",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Digital Logic",
+      "topic": "Combinational & Sequential Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q45",
+      "number": 54,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "54.\nCnven tvvo arrays of numbers at, and\nbio... where each number is 0 or l. the\nfastest algorithm to find the largest sput (i.\ni) such that ai aet\n— b,. or rort thai there is no such\nspice.\nTakes (X3n) and if lushing\nis permitted\nb, Takes and Q(n2S) time the key\ncomparison model\nTakes time and sruee•\nd, Takes 0<6/ ) time only if the sum of\nthe 2n elements is an even number",
+      "imageUrl": "/data/images/CS-2006/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q46",
+      "number": 55,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "55.\n36,\nConsider these bevo fimetions and two\nstatementsSl and S2 about them.\nS2:\nThe transiOrmati00 from workl to\nWork2 is valid. i.e., Ibr arts'\npnvram state and input arguments,\nssork2 will compute the same\noutput and have the same effect on\nprogram state as I\nAll the transformaticxls applied to\nWorkl to get work2 Will always\nunprove the pertOrmance (i.e.\nreduce CPU time) Of ssork2\ncompared Io I\na, Sl is false and S2 is",
+      "imageUrl": "/data/images/CS-2006/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sl is false and S2 is true\ne. 'Sl is true and S2 is false\nd, Sl is true and S2 is true\nConsider the followtng ccxie wotten in a\nlanguage like\npass-by-reference\nFORTRAN and these statements about the\ncode.\nLil\nprint",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q47",
+      "number": 56,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "S):\nS2:\nSS:\nThe compder Will generate code to\nallocate a temporary nameless cell-\ninitialize it to 13, and pass the\naddress of the cell to swap\nOn execution the wilt\ngenerate a runtime enor 011 fine LI\nOn execution the code will\ngenerate a runtime error on line L2\nThe program Will print and 8\nThe program will print 13 and -2\nExactlv the i0110wing of statement(s) is\nS! andS2",
+      "imageUrl": "/data/images/CS-2006/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Sl and 54\ne. S3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Sl and S5",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q48",
+      "number": 57,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "57.\nConsider this C code to swap two integers\nand these five statements: the\nS2:\nSA:",
+      "imageUrl": "/data/images/CS-2006/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "e.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "vsill generate a compilation en-or\nmay genetate a segmentation fault\nat nantime depending on the\narguments passed\ncorrectly implements the swap\nprcvedure for all input pointers\nrefernng to integers stored in\nmemory locations accessible to the\nimplements the swap procedure\ncorrectly for some hut not all valid\ninrÄit pointers\nmay add or subtract tntegcts and\npointers\nS2 and S3\nS2 and sg\nS2 and SS\nConsider the follo•aing grammar\nIn the predictive parser table, M. of the\ngrammar the entries MIS, idl and MIR.SI\nrespectively\na, and",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Compiler Design",
+      "topic": "Parsing & Code Optimization",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q49",
+      "number": 59,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "59,\nConsider the iOllouing translation scheme\nHere Ed is a (Oken represents an\ninteger and id.value the\ncorresponding integer value, an input\n'2 3 v this translati€*i scheme prints\na, 2*3+4",
+      "imageUrl": "/data/images/CS-2006/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q50",
+      "number": 60,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "60.\nConsider the follomng C eode\nEor\near (#0;\nWhich one Of the following is false?\nThe code contains loop-instanant\ncornßitation",
+      "imageUrl": "/data/images/CS-2006/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There is scope of common sub-\nexpresston eliminatton tn this eode\ne. There scope of strength reduction in\nthis code",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "There is scope of dead code\nelitntnation in this eode",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q51",
+      "number": 61,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "61,\natomic-léteh—and-set s. y\nunccmditionaJly sets the memon location x\nto I und fetches the old value of in y\n»,ithout allowgng any intervcmng access to\nthe memory location s. Consider the\nibilomng implementation of P and V\nfunctions on a binary semaphote S.\n```text\nvoid •S)\nvoid V •S)\n```\nWhich one of the following is true'?\nThe implementation may not work if\nswitching is disabled",
+      "imageUrl": "/data/images/CS-2006/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Instead ot' usmg fetch-and-set. a pair oi\nnormal load' store can be used",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q52",
+      "number": 62,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "62\nA CPU generates 32-bit Grtual addresses,\nThe page size iS 4 KB. The processor has a\ntranslati(Yt look-aside buner (TL.B) which\nbold a total of 128 page table entries\nand is associative. The mimmum\nsiz,e of the iLB tag is\nII bits",
+      "imageUrl": "/data/images/CS-2006/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "13 bits\ne, 15 bits",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "20bits",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q53",
+      "number": 63,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "63.\nA computer system qjpports 32-bit virtual\naddresses as well as 32-bit phystcal\naddresses. Since Ibe virtual address\nis Of the same as the addres\nspace. the operating system designers\ndecide to get rid oc the virtual memory\nentirely. Which of the followjng is\ntrue?\no. Etlicicnt implementatim of multi-user\nsupport is no longer pos.s1Hc",
+      "imageUrl": "/data/images/CS-2006/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "T be processor cache can\nbe made more efficient now",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Hardware suprx»rt for memory\nmanagement is no lcmger needed",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "CPU scheduling can be made more\nefficient now",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q54",
+      "number": 64,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "64,\nCCMtsidet three processes (procvss id O. i,\n2. respectively) With compute time bursts\n2, 4. and 8 time units, Ali processes amve\nat time zero, Consider the longest\nremaining time first (LRTF) scheduling\nalgorithm. In I.RTF ties are broken by\ngiving priority to the process suth the\nlowest process The average tum around\nLime is",
+      "imageUrl": "/data/images/CS-2006/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "13 units",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "14 units\ne. 15 units\nd, 16 units",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q55",
+      "number": 65,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "65.\nConsider ihree processes. ait arnvtng al\ntime zero. mth total execution tine or IO,\n20, and 30 units. resp«tively, Each\nprocess spotds the first 2000 Of execution\ntime doing J IO, the nest 7000 of time\ndoing computation. and the last 1000 of\ntime doing I 'O agat1L 'Che operating\nsystem uses a shortest remaining ex-vmpute\ntime first scheduling algorithm and\nschedules a new process either When the\nrunning process gets blocked on 1/0 or\nwhen the ruttrung process finishes\ncompute burst Assume that all 1/0\noperations can be ovellapped as much\npossible. For what percentage of time does\nthe CW idle?",
+      "imageUrl": "/data/images/CS-2006/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "096\nb, 10.6%\nc, 300%\n89.4%",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q56",
+      "number": 66,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "66.\nConsider the following snapshot of a\nsystem turuung it processes. Process i is\nholding x. instances of resource Ps for I\nS i n. Cunently, all instances of R ate\noccupied. Further, for all i, procee i\nplaced a request för an additional YI\ninstances winle holdirg the xl instances it\nalready There are exacdy two\nprocesses p md q such that yv — yg O.\nWhich one of the following can serve as a\nnecessary condition to guarantee that the\nsystem is not approaching a deadlock?\na, min\nCL min\nConsider the relation account (customer,\nbalance) where customer is a pnmary key\nand there are no null values. We would\nlike to customers according to\ndecreasing balance, The customer with the\nlargest baJance gets rank l. 'fies are not\nbroken but ranks are skipped: exactly\ntwo customers have the largest balance\nthey each get rank and tank 2 is not\nassigned-\nConsider these statements about Queyy and\n2,\n3.\nproduce the same row set\nas Query2 for some but trot all\nBoth Queryl and Query2 are COITeet\nimplementabons of the speci ficabon\nQueryl is a eotreet implementation of\nthe specificauon but Query: IS not",
+      "imageUrl": "/data/images/CS-2006/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q57",
+      "number": 67,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Neither Queryi Quety2 i* a correct\nimplementation of the specification\n5- Assigning rank with a pure relational\nquery takes less time than scanning in\ndecreasing balance order and assigning\ntanks using ODBC\nWinch two Of the above statements are\ncorrect?",
+      "imageUrl": "/data/images/CS-2006/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2 and 5\nb- and 3\nI and 4\nd- 3 and 5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q58",
+      "number": 68,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "68.\n09,\nConsider the relation enrolled (student,\ncourse) in which (student, course) is the\npnmary key. and the relation patd (stndenv\namount) where student IS the pnmary key\nAssume no null values and no foreign keys\nor integfity constraints. Given the\nfollowtng four queries:\nQuery l; select student from enrolled\nwhere student in (select student from paid)\nQuelY2: select student from paid where\nstudent in ('elect student from enrolled)\nQuery3; select E.student from enrolled E,\npaid p where E student P.student\nQuery4t select student from pad where\nexists\n(select enrolled where\nenrolled student = paidstudent)\nWhich one of the following Statements ig\np, All queries return identical row sets for\nany database",
+      "imageUrl": "/data/images/CS-2006/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Query2 and Quety4 return identical\nrow sets for all databases but there\nexist databases for which Quetyl and\nQuery2 return different row sets\ne. There exist datatuses foi which\nQuery3 returns strictly fewer rows than\nQuery2\nThere exist databases for which\nQuery4 Will encounter an Integrity\nuolanon at runtime\nConsider ihe relation enrolled (student,\ncourse) in which (student, course) is due\nptimary key. and the relation paid (studenv\namount) where student the primary key.\nAssume no null values and no foreign keys\not integrity constrainis• Assume that\namounts 6000, 7000, 8000, 9000 and\n10000 were each paid by of the\nstudents Consider these query plans (Plan",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q59",
+      "number": 69,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "I on left. Plan 2 00 right) to \"list all\ncourses taken by students who have paid\nmore than x\"\nA disk seek takes 4ms, disk data transfer\nbamdwtdth ts 300MiWs and checking a\ntuple to see if amount iS greater than x\ntakes IONS.\nWI)icb of the followtng 's\ncorrect?\nm Plan I and Plan 2 Will not output\nidentical row sets for all databases",
+      "imageUrl": "/data/images/CS-2006/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A course may be listed morc than once\nin the output of Plan I for some\ndatabases\ne, For x • SOOO. executes faster\nthan Plan 2 tar all databases\nFor x =9000, Plan I executes slower\nthan Plan 2 for all databases",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q60",
+      "number": 70,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "70,\nThe following functional dependeocjes are\ngiven:\nWhich one the following options is\nfalse?",
+      "imageUrl": "/data/images/CS-2006/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "- \\ACDEFG}\ne IACDEFG\\\nCommon Data Questions\nCommon Data for Questions 71, 72, 73'.\nThe 20 vertices of a graph G correspond to all\nsubsets of a sel of sue ii. for n 2 6. Two vertices\nof G are and only if the corresponding\nsets intersect in exactly two elements",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q61",
+      "number": 71,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "71,\nThe nutiibct Of vettiecs Of degree ZCt'O iii O\nis",
+      "imageUrl": "/data/images/CS-2006/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q62",
+      "number": 72,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "72.\nmaximum degree or a venes tn G is\n2\n20•2",
+      "imageUrl": "/data/images/CS-2006/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2'\"is3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q63",
+      "number": 73,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "73.\nThe number of connected components in O\nCommon Data for Questions 74, 75:\nConsider two cache organizations: The first one\n32 KB 2-way set assoctøttve with 32-byte block\nsue The second one is of the same Size but dtvect\nmapped. The size of an address is 32 bits in botti\ncases. A 2-10-1 multiplexer has a latency of 0 G ns\n```text\nwhile ii I-bit comparator has a latency of k/10 os\n```\nThe hit latency of the set associative organization\ngs h' \"bile that of the direct mapped one ts h'.",
+      "imageUrl": "/data/images/CS-2006/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q64",
+      "number": 74,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "74,\nThe value ot ht is\nm ns",
+      "imageUrl": "/data/images/CS-2006/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.3 ns\nTbe value \"Ch: is\n2.4 ns\ne, 18 ns\nd- I-Ins\nStatement for Linked Anssser Questions 76\nA 3-ary max heap iS like a binary max heap. but\ninstead of 2 children. nodes have 3 children. A 3•\nary heap can be represented by an array as\nfollows: The root is stored in the first location, a\nIO). nodes tn the next level. from left to right. ts\nstored from a 113 to a The nodes from the\nsecond level of the tree from left to nght ire\nstored from a 43 location onward, An Item\nbe Inserted Into a 3-ary heap eontatning n items by\nplacing m the location a In) and pushing it up\nthe tree to satisfy the heap property",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q65",
+      "number": 76,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "76.\nWhich one Of the following is valid\nof elements in an array\nrepo:senting 3-ary max heap?",
+      "imageUrl": "/data/images/CS-2006/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "9.6.3.1.8.5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9.5.6.8, 3,",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q66",
+      "number": 77,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "77.\nSuppose the elements 7. 2, IO. and 4 are\ninserted. in that order. into the valid 3-ury\nmax heap ibund in the above question.\nQ. 76. Wlueb one of the iöllomng the\noc items in the array representing\nthe resultant heap?",
+      "imageUrl": "/data/images/CS-2006/q66.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10.9.8.765432.1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1.3\nStatement for Linked Answer Questions 78 &\nBarrier is o synchronization construct where a set\nof processes synchronizes globally each\nin the set arrives at the barrier and waits\ntar all others to arrive and then all processes leave\nthe barrier. Let the number ot' processes the set\nbg three and S be a binary semaphore With the\nusual P and V functions. Consider the ii'llowing C\nimplementation of a barner evith line numbers\nshown on tlv,• left.\nvariables ryoeess_arrived and process len are\nshared among all processes and are initialized Io\nzero, In a concurrenl program all the three\nprocesses call the burner function when they need\nto synchronize globally.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q67",
+      "number": 78,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "78, The above implementation of is\nincorrect Which one of the follossing is\ntrue?",
+      "imageUrl": "/data/images/CS-2006/q67.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The barner implementation ts wrong\ndue to the use of binary semaphore S",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "c,",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The barrier implementation may lead\nto a deadlock if two barrier invocations\nure used in immediate succession\nLines to IO need not be inside o\ncn0cal section\nThe bather •mplementation is correct tf\nthere are only two processes instead of",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Operating Systems",
+      "topic": "Processes, Synchronization & Memory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q68",
+      "number": 79,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "79.\nWhich one of the iöllowing rectifies the\nproblem tn the implementation?\nLines 6 to IO ure stmply replaced by\nprocess_amved—",
+      "imageUrl": "/data/images/CS-2006/q68.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "At the beginning Of the the first\nprocess to enter the barrier waits until\nprocess arrived b:comes zero betore\nproceeding to execute P(S)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Context switch is disabled at the\nbeginning of the barrier and re-enabled\nat the end",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "TIE variable process left is made\nprivate instead of shared\nStatement ror Linked Answer Questions 80 &\nA CUP hus d 32 KB direct maprvd cache With\n128-byte block size, Suppose A is a two.\ndimensional array of size 512 x 512 with elements\nthat occupy 8-bytes euclv Consider the following\nnso C eode segments. Pl and P.\n(i•ag\nnear\n3«sxar\nPl and P2 are executed independently with the\nsame initial state. namely. the anay A is not the\ncache and i, j, S are in registers, Let the number of\ncache misses exp:rienced by Pt be MI and that ibr",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Computer Organization & Architecture",
+      "topic": "Pipelining, Memory Hierarchy & ISA",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q69",
+      "number": 80,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "80.\nThe value of MI is",
+      "imageUrl": "/data/images/CS-2006/q69.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2048",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "16384",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "262144",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q70",
+      "number": 81,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "81.\nThe of ratio M I N2\n16\nStatement for Linked Answer Questions 82 &\nConsider Lhe diagram shoqti below uhcrc a\nnumber of LANs are connected by (transparent)\nbridges. In order to avoid packets looptng through\nCircuits in the graph, the budges organue\nthemseftcs in a spanning tree First. thc root\nbridge ts Identified as the bndge SSJth lhe least\nserial number Next, the root sends out (one or\nmore) dala units to enable (be setting up of the\nspanmng tree of shortest paths from the root\nbndge to each bridge\nEach bndge Identifies a port (the root port)\nthrough ii will forward frames to lhe root\nbridge. Port conflicts are always resolved in\nfmour of thc port With the louer Index value\nWhen there is a possibility of multiple bridges\nforwardrng to the same LAN (but not through the\nrooi Lies are broken as follows: bridges\nclosest to the root gel preference and between\nsuch bridges. the one Yith the 10\"est senai\nnumber iS preferred\n3\n4",
+      "imageUrl": "/data/images/CS-2006/q70.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q71",
+      "number": 82,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "82,\nFor the given connection oc LANs by\nbridges, souch one oc the following\nchoices represents the depth first traversal\nof the spanning tree of bridges'?\nb, Bl,B3. BS. B2. B4\nc, Bl.B5,\nBl,B3, B2",
+      "imageUrl": "/data/images/CS-2006/q71.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q72",
+      "number": 83,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "83,\nConsider the correct spanmng tree for the\nprevious questjotr Let host H I send out a\nbroadcast pmg packet Wtuctl of the\nfollowing options represents the correct\nforwarding table on B-3?\nb\nH\n12\nEis.¯tE 1-0. HIO\nUl.H2\nHli H22\nHi.H2.H3.H4\nHjo\nHI m Hit.Ht2\n4\n3\n3\n2\n4\nStatement for Linked Answer Questions 84 &",
+      "imageUrl": "/data/images/CS-2006/q72.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q73",
+      "number": 84,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "84.\nWhich one of the following grammars\ngenerates thc language l. = {oibY /",
+      "imageUrl": "/data/images/CS-2006/q73.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "s-+ACICB\nC-»aCblglb",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S+aSISbJalb\ne.\nCB\nCD",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "aCbte\nB-SbB1b",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "CS-2006-Q74",
+      "number": 85,
+      "section": "CS",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "85.\nIn the correct grammar abow, what 's the\nlength of the denyaUon of steps\nsiarung from S) to generate the strmg 01b\"\nlth sm?",
+      "imageUrl": "/data/images/CS-2006/q74.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1+111+3\nmax (l. m)+2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "General CS",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    }
+  ]
+}

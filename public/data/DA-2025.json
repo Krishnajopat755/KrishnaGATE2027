@@ -1,0 +1,2856 @@
+{
+  "id": "DA-2025",
+  "paper": "DA",
+  "paperName": "Data Science & Artificial Intelligence",
+  "year": 2025,
+  "setLabel": null,
+  "hasAnswerKey": true,
+  "session": "5",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "DA"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "DA-2025-Q14",
+      "DA-2025-Q17",
+      "DA-2025-Q19",
+      "DA-2025-Q21",
+      "DA-2025-Q24",
+      "DA-2025-Q32",
+      "DA-2025-Q34",
+      "DA-2025-Q36",
+      "DA-2025-Q40",
+      "DA-2025-Q41",
+      "DA-2025-Q42",
+      "DA-2025-Q43",
+      "DA-2025-Q49",
+      "DA-2025-Q54",
+      "DA-2025-Q58",
+      "DA-2025-Q59",
+      "DA-2025-Q60",
+      "DA-2025-Q62",
+      "DA-2025-Q65"
+    ],
+    "notes": []
+  },
+  "questions": [
+    {
+      "id": "DA-2025-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Courage : Bravery :: Yearning : __________\nSelect the most appropriate option to complete the analogy.",
+      "imageUrl": "/data/images/DA-2025/q01.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Longing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Yelling",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Yawning",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Glaring",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "We __________ tennis in the lawn when it suddenly started to rain.\nSelect the most appropriate option to complete the above sentence.",
+      "imageUrl": "/data/images/DA-2025/q02.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "have been playing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "had been playing",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "would have been playing",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "could be playing",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A 4 × 4 digital image has pixel intensities (U) as shown in the figure. The number of\npixels with U ≤ 4 is:",
+      "imageUrl": "/data/images/DA-2025/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "11",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the given figure, the numbers associated with the rectangle, triangle, and ellipse\nare 1, 2, and 3, respectively. Which one among the given options is the most\nappropriate combination of P, Q, and R ?\n2\nR\n4\nQ\n1 P\n3",
+      "imageUrl": "/data/images/DA-2025/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P = 6; Q = 5; R = 3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P = 5; Q = 6; R = 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "P = 3; Q = 6; R = 6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P = 5; Q = 3; R = 6",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A rectangle has a length L and a width W, where L > W. If the width, W, is increased\nby 10%, which one of the following statements is correct for all values of L and W?",
+      "imageUrl": "/data/images/DA-2025/q05.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Perimeter increases by 10%.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Length of the diagonals increases by 10%.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Area increases by 10%.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The rectangle becomes a square.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Column-I has statements made by Shanthala; and, Column-II has responses given\nby Kanishk.\nColumn-I Column-II\nP.  This house is in a mess. 1.  Alright, I won’t bring it up during\nour conversations.\nQ. I am not happy with the marks 2.  Well, you can easily look it up.\ngiven to me.\nR. Politics is a subject I avoid talking 3.  No problem, let me clear it up for\nabout. you.\nS. I don’t know what this word 4.  Don’t worry, I will take it up with\nmeans. your teacher.\nIdentify the option that has the correct match between Column-I and Column-II.",
+      "imageUrl": "/data/images/DA-2025/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P – 2; Q – 3; R – 1; S – 4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "P – 3; Q – 4; R – 1; S – 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "P – 4; Q – 1; R – 2; S – 3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "P – 1; Q – 2; R – 4; S – 3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Weight of a person can be expressed as a function of their age. The function usually\nvaries from person to person. Suppose this function is identical for two brothers,\nand it monotonically increases till the age of 50 years and then it monotonically\ndecreases. Let a1 and a2 (in years) denote the ages of the brothers and a1 < a2.\nWhich one of the following statements is correct about their age on the day when\nthey attain the same weight?",
+      "imageUrl": "/data/images/DA-2025/q07.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "a1 < a2 < 50",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a1 < 50 < a2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "50 < a1 < a2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Either a1 = 50 or a2 = 50",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r\ncm as shown in the figure. The side of the dodecagon is d cm. All the triangles\n(numbered 1 to 12) in the figure are used to form squares of side r cm and each\nnumbered triangle is used only once to form a square.\nThe number of squares that can be formed and the number of triangles required to\nform each square, respectively, are:\nNote: The figure shown is representative.",
+      "imageUrl": "/data/images/DA-2025/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "3; 4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4; 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3; 3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3; 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "x2\n2 2\nIf a real variable x satisfies 3x = 27 × 9x, then the value of   is:\n(2x)2",
+      "imageUrl": "/data/images/DA-2025/q09.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "2−1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "23",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "215",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The number of patients per shift (X) consulting Dr. Gita in her past 100 shifts is\nshown in the figure. If the amount she earns is ₹ 1000(X − 0.2), what is the average\namount (in ₹) she has earned per shift in the past 100 shifts?\nNote: The figure shown is representative.\n50\n40\n40\ns\ntf 30\ni\nh 30\ns\nf\no\nr 20\neb 20\nm\nu 10\nN\n10\n0\n5 6 7 8\nNumber of patients per shift (X)",
+      "imageUrl": "/data/images/DA-2025/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "6,100",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6,300",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6,000",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6,500",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q11",
+      "number": 11,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Suppose X and Y are random variables. The conditional expectation of X given Y is\ndenoted by E[X|Y ]. Then E[E[X|Y ]] equals",
+      "imageUrl": "/data/images/DA-2025/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "E[X|Y ]\nE[X]",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "E[Y ]",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "E[X]",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "E[Y ]",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q12",
+      "number": 12,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The number of additions and multiplications involved in performing Gaussian elimina-\ntion on any n × n upper triangular matrix is of the order",
+      "imageUrl": "/data/images/DA-2025/q12.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "O(n2)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "O(n3)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "O(n4)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q13",
+      "number": 13,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The sum of the elements in each row of A ∈ ℝn×n is 1. If B = A3 − 2A2 + A, which\none of the following statements is correct (for x ∈ ℝn)?",
+      "imageUrl": "/data/images/DA-2025/q13.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "The equation Bx = 0 has no solution",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The equation Bx = 0 has exactly two solutions",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The equation Bx = 0 has infinitely many solutions",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The equation Bx = 0 has a unique solution",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q14",
+      "number": 14,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "ex − e−x\nLet f(x) = , x ∈ ℝ. Let f(k)(a) denote the kth derivative of f evaluated at a.\n2\nWhat is the value of f(10)(0)? (Note: ! denotes factorial)",
+      "imageUrl": "/data/images/DA-2025/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10!\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10!",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Differentiation & Gradients",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q15",
+      "number": 15,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let p and q be any two propositions. Consider the following propositional statements.\nS1 : p → q, S2 : ¬p ^ q, S3 : ¬p _ q, S4 : ¬p _ ¬q,\nwhere ^ denotes conjunction (AND operation), _ denotes disjunction (OR operation),\nand ¬ denotes negation (NOT operation). Which one of the following options is correct?\n(Note: ≡ denotes logical equivalence)",
+      "imageUrl": "/data/images/DA-2025/q15.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "S1 ≡ S3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S2 ≡ S3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S2 ≡ S4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S1 ≡ S4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Quantitative & General Modeling",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q16",
+      "number": 16,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "If a relational decomposition is not dependency-preserving, which one of the following\nrelational operators will be executed more frequently in order to maintain the depen-\ndencies?",
+      "imageUrl": "/data/images/DA-2025/q16.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Selection",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Projection",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Join",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Set union",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrix Decompositions & Projections",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q17",
+      "number": 17,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following three relations:\nCar (model, year, serial, color)\nMake (maker, model)\nOwn (owner, serial)\nA tuple in Car represents a specific car of a given model, made in a given year, with\na serial number and a color. A tuple in Make specifies that a maker company\nmakes cars of a certain model. A tuple in Own specifies that an owner owns the car\nwith a given serial number. Keys are underlined; (owner, serial) together\nform key for Own. (./ denotes natural join)\nπowner(Own ./ (σcolor=\\red\"(Car ./ (σmaker=\\ABC\"Make))))\nWhich one of the following options describes what the above expression computes?",
+      "imageUrl": "/data/images/DA-2025/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "All owners of a red car, a car made by ABC, or a red car made by ABC",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "All owners of more than one car, where at least one car is red and made by ABC",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "All owners of a red car made by ABC",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "All red cars made by ABC",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q18",
+      "number": 18,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a hash table of size 10 with indices {0, 1, . . . , 9}, with the hash function\nh(x) = 3x (mod 10),\nwhere linear probing is used to handle collisions. The hash table is initially empty and\nthen the following sequence of keys is inserted into the hash table: 1, 4, 5, 6, 14, 15. The\nindices where the keys 14 and 15 are stored are, respectively",
+      "imageUrl": "/data/images/DA-2025/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2 and 5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 and 6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4 and 5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4 and 6",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q19",
+      "number": 19,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let X be a continuous random variable whose cumulative distribution function (CDF)\nFX(x), for some t, is given as follows:\n8\n0 x ≤ t\nx − t\nFX(x) = t ≤ x ≤ 4\n4 − t\n: 1 x ≥ 4\nIf the median of X is 3, then what is the value of t?",
+      "imageUrl": "/data/images/DA-2025/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "−1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q20",
+      "number": 20,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Let X = aZ + b, where Z is a standard normal random variable, and a, b are two\nunknown constants. It is given that\nE[X] = 1, E[(X − E[X])Z] = −2, E[(X − E[X])2] = 4,\nwhere E[X] denotes the expectation of random variable X. The values of a, b are:",
+      "imageUrl": "/data/images/DA-2025/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "a = −2, b = 1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a = 2, b = −1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a = −2, b = −1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a = 1, b = 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q21",
+      "number": 21,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "It is given that P(X ≥ 2) = 0.25 for an exponentially distributed random variable X\n1\nwith E[X] = , where E[X] denotes the expectation of X. What is the value of λ?\nλ\n(ln denotes natural logarithm)",
+      "imageUrl": "/data/images/DA-2025/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "ln 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ln 4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "ln 3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "ln 0.25",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q22",
+      "number": 22,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider designing a linear classifier\ny = sign(f(x; w, b)), f(x; w, b) = w^Tx + b\non a dataset D = {(x1, y1), (x2, y2), . . . , (xN, yN)}, xi ∈ ℝd, yi ∈ {+1, −1}, i =\n1, 2, . . . , N. Recall that the sign function outputs +1 if the argument is positive, and −1\nif the argument is non-positive. The parameters w and b are updated as per the following\ntraining algorithm:\nwnew = wold + ynxn, bnew = bold + yn\nwhenever sign(f(xn; wold, bold)) 6= yn. In other words, whenever the classifier wrongly\npredicts a sample (xn, yn) from the dataset, wold gets updated to wnew, and likewise bold\ngets updated to bnew. Consider the case (xn, +1), f(xn; wold, bold) < 0. Then",
+      "imageUrl": "/data/images/DA-2025/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "f(xn; wnew, bnew) > f(xn; wold, bold)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "f(xn; wnew, bnew) < f(xn; wold, bold)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "f(xn; wnew, bnew) = f(xn; wold, bold)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "ynf(xn; wold, bold) > 1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "ML Concepts, Evaluation & Generalization",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q23",
+      "number": 23,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the following Python declarations of two lists.\nA=[1,2,3]\nB=[4,5,6]\nWhich one of the following statements results in A= [1, 2, 3, 4, 5, 6]?",
+      "imageUrl": "/data/images/DA-2025/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A.extend(B)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A.append(B)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A.update(B)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A.insert(B)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q24",
+      "number": 24,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Consider two functions f : ℝ → ℝ and g : ℝ → (1, ∞). Both functions are differen-\ntiable at a point c. Which of the following functions is/are ALWAYS differentiable at\nc? The symbol · denotes product and the symbol ∘ denotes composition of functions.",
+      "imageUrl": "/data/images/DA-2025/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "f ± g",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "f · g\nf",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "g",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "f ∘ g + g ∘ f",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;B;C",
+        "msq": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Differentiation & Gradients",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q25",
+      "number": 25,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Which of the following statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q25.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "ℝn has a unique set of orthonormal basis vectors",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ℝn does not have a unique set of orthonormal basis vectors",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Linearly independent vectors in ℝn are orthonormal",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Orthonormal vectors ℝn are linearly independent",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrix Decompositions & Projections",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q26",
+      "number": 26,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Which of the following statements is/are correct in a Bayesian network?",
+      "imageUrl": "/data/images/DA-2025/q26.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Variable elimination is an approximate inference algorithm",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Gibbs sampling is an exact inference algorithm",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Variable elimination is used to determine conditional probabilities",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Rejection sampling is an approximate inference algorithm",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C;D",
+        "msq": [
+          [
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Probabilistic Reasoning & MDPs",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q27",
+      "number": 27,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "For which of the following inputs does binary search take time O(log n) in the worst\ncase?",
+      "imageUrl": "/data/images/DA-2025/q27.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "An array of n integers in any order",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A linked list of n integers in any order",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "An array of n integers in increasing order",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A linked list of n integers in increasing order",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "msq": [
+          [
+            "C"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q28",
+      "number": 28,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Let A = In + xx^T, where In is the n × n identity matrix and x ∈ ℝn, x^Tx = 1. Which\nof the following options is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q28.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Rank of A is n",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A is invertible",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0 is an eigenvalue of A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A−1 has a negative eigenvalue",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;B",
+        "msq": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Eigenvalues & Eigenvectors",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q29",
+      "number": 29,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Suppose that insertion sort is applied to the array [1, 3, 5, 7, 9, 11, x, 15, 13] and it takes\nexactly two swaps to sort the array. Select all possible values of x.",
+      "imageUrl": "/data/images/DA-2025/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "10",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "14",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;C",
+        "msq": [
+          [
+            "A",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q30",
+      "number": 30,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "text": "Let C1 and C2 be two sets of objects. Let D(x, y) be a measure of dissimilarity between\ntwo objects x and y. Consider the following definitions of dissimilarity between C1 and\nC2.\nDIS-1(C1, C2) = max D(x, y)\nx∈C1, y∈C2\nDIS-2(C1, C2) = min D(x, y)\nx∈C1, y∈C2\nWhich of the following statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Single Linkage Clustering uses DIS-1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Single Linkage Clustering uses DIS-2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Complete Linkage Clustering uses DIS-2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Complete Linkage Clustering uses DIS-1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Unsupervised Learning & PCA",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q31",
+      "number": 31,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "text": "There are three boxes containing white balls and black balls.\nBox-1 contains 2 black and 1 white balls.\nBox-2 contains 1 black and 2 white balls.\nBox-3 contains 3 black and 3 white balls.\nIn a random experiment, one of these boxes is selected, where the probability of choos-\n1 1 1\ning Box-1 is , Box-2 is , and Box-3 is . A ball is drawn at random from the selected\n2 6 3\nbox. Given that the ball drawn is white, the probability that it is drawn from Box-2 is\n(Round off to two decimal places)",
+      "imageUrl": "/data/images/DA-2025/q31.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.25 to 0.25",
+        "nat": [
+          {
+            "min": 0.25,
+            "max": 0.25
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q32",
+      "number": 32,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "text": "√\nlim t2 + t − t =\nt→+∞\n(Round off to one decimal place)",
+      "imageUrl": "/data/images/DA-2025/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.5 to 0.5",
+        "nat": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Quantitative & General Modeling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q33",
+      "number": 33,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "text": "On a relation named Loan of a bank:\nLoan\nloan number branch name amount\nL11 Banjara Hills 90000\nL14 Kondapur 50000\nL15 SR Nagar 40000\nL22 SR Nagar 25000\nL23 Balanagar 80000\nL25 Kondapur 70000\nL19 SR Nagar 65000\nthe following SQL query is executed.\n```sql\nSELECT L1.loan number\nFROM Loan L1\nWHERE L1.amount > (SELECT MAX (L2.amount)\n                                FROM Loan L2\n                                WHERE L2.branch name = ’SR Nagar’);\n```\nThe number of rows returned by the query is (Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q33.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q34",
+      "number": 34,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Given data {(−1, 1), (2, −5), (3, 5)} of the form (x, y), we fit a model y = wx using\nlinear least-squares regression. The optimal value of w is\n(Round off to three decimal places)",
+      "imageUrl": "/data/images/DA-2025/q34.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.285 to 0.287",
+        "nat": [
+          {
+            "min": 0.285,
+            "max": 0.287
+          }
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Linear & Logistic Regression",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q35",
+      "number": 35,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "text": "The naive Bayes classifier is used to solve a two-class classification problem with class-\n1 2\nlabels y1, y2. Suppose the prior probabilities are P(y1) = and P(y2) = . Assuming\n3 3\na discrete feature space with\n3 1\nP(x|y1) = and P(x|y2) =\n4 4\nfor a specific feature vector x. The probability of misclassifying x is\n(Round off to two decimal places)",
+      "imageUrl": "/data/images/DA-2025/q35.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.39 to 0.41",
+        "nat": [
+          {
+            "min": 0.39,
+            "max": 0.41
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Conditional Probability & Bayes",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q36",
+      "number": 36,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "X − μ\nLet Y = Z2, Z = , where X is a normal random variable with mean μ and\nσ\nvariance σ2. The variance of Y is",
+      "imageUrl": "/data/images/DA-2025/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q37",
+      "number": 37,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let A ∈ ℝn×n be such that A3 = A. Which one of the following statements is ALWAYS\ncorrect?",
+      "imageUrl": "/data/images/DA-2025/q37.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "A is invertible",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Determinant of A is 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The sum of the diagonal elements of A is 1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A and A2 have the same rank",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q38",
+      "number": 38,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let {x1, x2, . . . , xn} be a set of linearly independent vectors in ℝn. Let the (i, j)-th\nelement of matrix A ∈ ℝn×n be given by Aij = x^Txj, 1 ≤ i, j ≤ n. Which one of the\ni\nfollowing statements is correct?",
+      "imageUrl": "/data/images/DA-2025/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A is invertible",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0 is a singular value of A",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Determinant of A is 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "z^TAz = 0 for some non-zero z ∈ ℝn",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q39",
+      "number": 39,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the cumulative distribution function (CDF) of a random variable X:\n8\n0 x ≤ −1\n1\nFX(x) = (x + 1)2 −1 ≤ x ≤ 1\n4\n:1 x ≥ 1\nThe value of P(X2 ≤ 0.25) is",
+      "imageUrl": "/data/images/DA-2025/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.625",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.25",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.5625",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q40",
+      "number": 40,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A random variable X is said to be distributed as Bernoulli(θ), denoted by X ∼\nBernoulli(θ), if\nP(X = 1) = θ, P(X = 0) = 1 − θ\n300\nX\nfor 0 < θ < 1. Let Y = Xi, where Xi ∼ Bernoulli(θ), i = 1, 2, . . . , 300 be\ni=1\nindependent and identically distributed random variables with θ = 0.25. The value of\nP(60 ≤ Y ≤ 90), after approximation through Central Limit Theorem, is given by\n1 Z x 2\nRecall that φ(x) = √ e−t2 dt\n2π −∞",
+      "imageUrl": "/data/images/DA-2025/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "φ(2) − φ(−2)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "φ(1) − φ(−1)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "φ(3) − φ(−3)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "φ(90) − φ(60)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Probability Distributions",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q41",
+      "number": 41,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "For x ∈ ℝ, the floor function is denoted by f(x) = ⌊x⌋ and defined as follows\n⌊x⌋ = k, k ≤ x < k + 1,\nwhere k is an integer. Let Y = ⌊X⌋, where X is an exponentially distributed random\n1\nvariable with mean , where ln denotes natural logarithm. For any positive integer\nln 10\nℓ, one can write the probability of the event Y = ℓ as follows\nP(Y = ℓ) = qℓ(1 − q)\nThe value of q is",
+      "imageUrl": "/data/images/DA-2025/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.01",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.434",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q42",
+      "number": 42,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the neural network shown in the figure with\ninputs: u, v\nweights: a, b, c, d, e, f\noutput: y\nR denotes the ReLU function, R(x) = max(0, x).\na\nu R\nb e\nR y\nc\nd f\nv R\nGiven u = 2, v = 3,\na = 1, b = 1, c = 1, d = −1, e = 4, f = −1,\nwhich one of the following is correct?\n@y @y",
+      "imageUrl": "/data/images/DA-2025/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "= 8, = 0\n@a @f\n@y @y",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "= 1, = 0\n@a @f\n@y @y",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "= 1, = −1\n@a @f\n@y @y",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "= 2, = −1\n@a @f",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Neural Networks",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q43",
+      "number": 43,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider game trees Tree-1 and Tree-2 as shown. The first level is a MAX agent and\nthe second level is a MIN agent. The value in the square node is the output of the utility\nfunction.\nMAX A C\nMIN 2 B D E\nx 1 5 y 2\nTree-1 Tree-2\nFor what ranges of x and y, the right child of node B and the right child of node E will\nbe pruned by alpha-beta pruning algorithm?",
+      "imageUrl": "/data/images/DA-2025/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "x ∈ [1, ∞) and y ∈ (−∞, 2]",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x ∈ (−∞, 2] and y ∈ (−∞, 5]",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x ∈ (−∞, 2] and y ∈ [2, ∞)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x ∈ [1, ∞) and y ∈ (−∞, 5]",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Artificial Intelligence",
+      "topic": "Adversarial Search & Game Playing",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q44",
+      "number": 44,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The state graph shows the action cost along the edges and the heuristic function h asso-\nciated with each state.\nh=2 h=2 h=6\n2 2\nA B C\n4 3\nh=2 h=0\n2 3\nS E D G\n1\nh=6\nSuppose A* algorithm is applied on this state graph using priority queue to store the\nfrontier. In what sequence are the nodes expanded?",
+      "imageUrl": "/data/images/DA-2025/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "S,A,E,C,B,D,G",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S,E,A,C,B,D,G",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S,A,E,B,C,D,G",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S,A,B,E,C,D,G",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q45",
+      "number": 45,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A random experiment consists of throwing 100 fair dice, each die having six faces\nnumbered 1 to 6. An event A represents the set of all outcomes where at least one of\nthe dice shows a 1. Then, P(A) =",
+      "imageUrl": "/data/images/DA-2025/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n5 100",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1 −\n6\n5 100",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Basic Probability & Combinatorics",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q46",
+      "number": 46,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a fact table in an OLAP application: Facts(D1, D2, val), where D1\nand D2 are its dimension attributes and val is a dependent attribute. Suppose attribute\nD1 takes 3 values and D2 takes 2 values, and all combinations of these values are present\nin the table Facts. How many tuples are there in the result of the following query?\n```sql\nSELECT D1, D2, sum(val)\nFROM Facts\nGROUP BY CUBE (D1, D2);\n```",
+      "imageUrl": "/data/images/DA-2025/q46.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "12",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "DBMS, Indexing & Data Warehousing",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q47",
+      "number": 47,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the following Python code snippet.\nA={\"this\",\"that\"}\nB={\"that\",\"other\"}\nC={\"other\",\"this\"}\n```text\nwhile \"other\" in C:\n      if \"this\" in A:\n          A,B,C=A-B,B-C,C-A\n      if \"that\" in B:\n          A,B,C=C|A,A|B,B|C\n```\nWhen the above program is executed, at the end, which of the following sets contains\n\"this\"?",
+      "imageUrl": "/data/images/DA-2025/q47.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Only A",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only B",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Only C",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A, C",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q48",
+      "number": 48,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Which of the following statements is/are correct about the rectified linear unit (ReLU)\nactivation function defined as ReLU(x) = max(x, 0), where x ∈ ℝ?",
+      "imageUrl": "/data/images/DA-2025/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "ReLU is continuous everywhere",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "ReLU is differentiable everywhere",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "ReLU is not differentiable at x = 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "ReLU(x) = ReLU(ax), for all a ∈ ℝ",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;C",
+        "msq": [
+          [
+            "A",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Neural Networks",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q49",
+      "number": 49,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "x3 7 133\nConsider the function f(x) = + x2 + 10 x + , x ∈ [−8, 0]. Which of the\n3 2 2\nfollowing statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The maximum value of f is attained at x = −5",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The minimum value of f is attained at x = −2\n133",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The maximum value of f is\n2\n7",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "The minimum value of the derivative of f is attained at x = −\n2",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C;D",
+        "msq": [
+          [
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Differentiation & Gradients",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q50",
+      "number": 50,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Let x1, x2, x3, x4, x5 be a system of orthonormal vectors in ℝ10. Consider the matrix\nA = x1x^T+ . . . + x5x^T. Which of the following statements is/are correct?\n1 5",
+      "imageUrl": "/data/images/DA-2025/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Singular values of A are also its eigenvalues",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Singular values of A are either 0 or 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Determinant of A is 1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A is invertible",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;B",
+        "msq": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q51",
+      "number": 51,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Let f : ℝ → ℝ be a twice-differentiable function and suppose its second derivative\nsatisfies f′′(x) > 0 for all x ∈ ℝ. Which of the following statements is/are ALWAYS\ncorrect?",
+      "imageUrl": "/data/images/DA-2025/q51.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "f has a local minima",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There does not exist x and y, x 6= y, such that f′(x) = f′(y) = 0",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "f has at most one global minimum",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "f has at most one local minimum",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;C;D",
+        "msq": [
+          [
+            "B",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Calculus & Optimization",
+      "topic": "Limits, Continuity & Extrema",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q52",
+      "number": 52,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "An n × n matrix A with real entries satisfies the property: ‖Ax‖2 = ‖x‖2, for all\nx ∈ ℝn, where ‖ · ‖ denotes the Euclidean norm. Which of the following statements\nis/are ALWAYS correct?",
+      "imageUrl": "/data/images/DA-2025/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A must be orthogonal",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A = I, where I denotes the identity matrix, is the only solution",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The eigenvalues of A are either +1 or −1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A has full rank",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Linear Algebra",
+      "topic": "Matrices, Determinants & Linear Systems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q53",
+      "number": 53,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Consider designing a linear binary classifier f(x) = sign(w^Tx + b), x ∈ ℝ2 on the\nfollowing training data:\n8 0 1 0 1 0 1 9 80 19\n2 0 2 = 0 =\nClass-1: @ A , @ A , @ A , Class-2: @ A\n: 0 2 2 ; : 0 ;\nHard-margin support vector machine (SVM) formulation is solved to obtain w and b.\nWhich of the following options is/are correct?\n0 1\n4",
+      "imageUrl": "/data/images/DA-2025/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "w = @ A and b = 1\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The number of support vectors is 3\n√",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "The margin is 2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Training accuracy is 98%",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Machine Learning",
+      "topic": "Support Vector Machines & Kernels",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q54",
+      "number": 54,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Consider a coin-toss experiment where the probability of head showing up is p. In the\nith coin toss, let Xi = 1 if head appears, and Xi = 0 if tail appears. Consider\nn\n1 X\npb = Xi\nn\ni=1\nwhere n is the total number of independent coin tosses.\nWhich of the following statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "E[ pb] = p\np",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "E[ pb] =\nn",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "As n increases, variance of pbdecreases",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Variance of pbdoes not depend on n",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;C",
+        "msq": [
+          [
+            "A",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q55",
+      "number": 55,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Consider a two-class problem in ℝd with class labels red and green. Let μred and\nμgreen be the means of the two classes. Given test sample x ∈ ℝd, a classifier calculates\nthe squared Euclidean distance (denoted by ‖ · ‖2) between x and the means of the two\nclasses and assigns the class label that the sample x is closest to. That is, the classifier\ncomputes\nf(x) = ‖μred − x‖2 − ‖μgreen − x‖2\nand assigns the label red to x if f(x) < 0, and green otherwise. Which of the following\nstatements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The sample x = 0 is assigned the label green if ‖μred‖ < ‖μgreen‖",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "f is a linear function of x",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "f(x) = w^Tx + b, where w and b are functions of μred and μgreen",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "f is a quadratic polynomial in x",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Quantitative & General Modeling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q56",
+      "number": 56,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Consider the following two relations, named Customer and Person, in a database:\nPerson (\naadhaar CHAR(12) PRIMARY KEY,\nname VARCHAR(32));\nCustomer (\nname VARCHAR(32),\nemail VARCHAR(32) PRIMARY KEY,\nphone CHAR(10),\naadhaar CHAR(12),\nFOREIGN KEY (aadhaar) REFERENCES Person(aadhaar));\nWhich of the following statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q56.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "aadhaar is a candidate key in the Customer relation",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "phone can be NULL in the Customer relation",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "aadhaar is a candidate key in the Person relation",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "aadhaar can be NULL in the Person relation",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q57",
+      "number": 57,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Consider a database relation R with attributes ABCDEFG, and having the following\nfunctional dependencies:\nA → BCEF E → DG BC → A\nWhich of the following statements is/are correct?",
+      "imageUrl": "/data/images/DA-2025/q57.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "A is the only candidate key of R",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A, BC are the candidate keys of R",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A, BC, E are the candidate keys of R",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Relation R is not in Boyce-Codd Normal Form (BCNF)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B;D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "Schema Design & Normalization",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "DA-2025-Q58",
+      "number": 58,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "text": "Let G be a simple, unweighted, and undirected graph. A subset of the vertices and\nedges of G are shown below.\na b c d\ne f g h\nIt is given that a − b − c − d is a shortest path between a and d; e − f − g − h is a\nshortest path between e and h; a − f − c − h is a shortest path between a and h. Which\nof the following is/are NOT the edges of G?",
+      "imageUrl": "/data/images/DA-2025/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "(b, d)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(b, g)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(b, h)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(e, g)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A;C;D",
+        "msq": [
+          [
+            "A",
+            "C",
+            "D"
+          ]
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q59",
+      "number": 59,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Let f : ℝ → ℝ be such that |f(x) − f(y)| ≤ (x − y)2 for all x, y ∈ ℝ. Then\nf(1) − f(0) = (Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q59.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0 to 0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Quantitative & General Modeling",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q60",
+      "number": 60,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Let D = {x(1), . . . , x(n)} be a dataset of n observations where each x(i) ∈ ℝ100. It\nn\nis given that X x(i) = 0. The covariance matrix computed from D has eigenvalues\ni=1\nλi = 1002−i, 1 ≤ i ≤ 100. Let u ∈ ℝ100 be the direction of maximum variance with\nu^Tu = 1.\nThe value of\nn\n1 X ^T (i) 2\nu x =\nn\ni=1\n(Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q60.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "100 to 100",
+        "nat": [
+          {
+            "min": 100.0,
+            "max": 100.0
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q61",
+      "number": 61,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "A bag contains 5 white balls and 10 black balls. In a random experiment, n balls are\ndrawn from the bag one at a time with replacement. Let Sn denote the total number of\nblack balls drawn in the experiment.\nThe expectation of S100 denoted by E[S100] =\n(Round off to one decimal place)",
+      "imageUrl": "/data/images/DA-2025/q61.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "66.6 to 66.7",
+        "nat": [
+          {
+            "min": 66.6,
+            "max": 66.7
+          }
+        ]
+      },
+      "subject": "Probability & Statistics",
+      "topic": "Expectation, Variance & Limit Theorems",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q62",
+      "number": 62,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the following tables, Loan and Borrower, of a bank.\nBorrower\nLoan customer name loan num\nloan num branch name amount Anand L11\nL11 Banjara Hills 90000 Karteek L11\nL14 Kondapur 50000 Karteek L14\nL15 SR Nagar 40000 Ankita L15\nL22 SR Nagar 25000 Gopal L19\nL23 Balanagar 80000 Karteek L22\nL25 Kondapur 70000 Karteek L23\nL19 SR Nagar 65000 Sunil L23\nSunil L25\nQuery: πbranch name, customer name(Loan ./ Borrower) ÷ πbranch name(Loan)\nwhere ./ denotes natural join.\nThe number of tuples returned by the above relational algebra query is\n(Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q62.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1 to 1",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Database Management & Warehousing",
+      "topic": "SQL & Relational Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    },
+    {
+      "id": "DA-2025-Q63",
+      "number": 63,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the following Python code snippet.\n```python\ndef f(a,b):\n      if (a==0):\n              return b\n      if (a%2==1):\n              return 2*f((a-1)/2,b)\n      return b+f(a-1,b)\nprint(f(15,10))\n```\nThe value printed by the code snippet is (Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q63.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "160 to 160",
+        "nat": [
+          {
+            "min": 160.0,
+            "max": 160.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Python Programming & Complexity",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q64",
+      "number": 64,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider the following pseudocode.\nCreate empty stack S\nSet x=0, flag=0, sum=0\nPush x onto S\n```text\nwhile (S is not empty){\n    if (flag equals 0){\n        Set x = x+1\n        Push x onto S}\n    if (x equals 8):\n        Set flag=1\n    if (flag equals 1){\n        x = Pop(S)\n        if (x is odd):\n            Pop(S)\n        Set sum = sum + x}\n  }\n  Output sum\n```\nThe value of sum output by a program executing the above pseudocode is\n(Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q64.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "24 to 24",
+        "nat": [
+          {
+            "min": 24.0,
+            "max": 24.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Data Structures (Trees, Heaps, Hashing)",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "DA-2025-Q65",
+      "number": 65,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Consider a directed graph G = (V, E), where V = {0, 1, 2, . . . , 100} and\nE = {(i, j) : 0 < j − i ≤ 2, for all i, j ∈ V }. Suppose the adjacency list of each\nvertex is in decreasing order of vertex number, and depth-first search (DFS) is per-\nformed at vertex 0. The number of vertices that will be discovered after vertex 50 is\n(Answer in integer)",
+      "imageUrl": "/data/images/DA-2025/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "75 to 75",
+        "nat": [
+          {
+            "min": 75.0,
+            "max": 75.0
+          }
+        ]
+      },
+      "subject": "Programming, Data Structures & Algorithms",
+      "topic": "Algorithms & Graph Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.68,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "stacked_or_special_math"
+      ]
+    }
+  ]
+}

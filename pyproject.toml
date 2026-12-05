@@ -1,0 +1,17 @@
+[project]
+name = "gate-practice-ingest"
+version = "0.1.0"
+description = "PDF ingestion pipeline for GATE Practice Portal"
+requires-python = ">=3.11"
+dependencies = [
+    "pdfplumber>=0.11.0",
+    "pypdfium2>=4.30.0",
+    "pypdf>=5.0.0",
+    "pillow>=11.0.0",
+    "numpy>=2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]

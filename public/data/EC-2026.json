@@ -1,0 +1,2576 @@
+{
+  "id": "EC-2026",
+  "paper": "EC",
+  "paperName": "Electronics & Communication Engineering",
+  "year": 2026,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "EC"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 0,
+    "lowConfidenceIds": [
+      "EC-2026-Q03",
+      "EC-2026-Q30",
+      "EC-2026-Q31",
+      "EC-2026-Q35",
+      "EC-2026-Q59",
+      "EC-2026-Q60",
+      "EC-2026-Q61",
+      "EC-2026-Q62",
+      "EC-2026-Q65"
+    ],
+    "notes": [
+      "Digital unkeyed pipeline extracted 65 questions."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EC-2026-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Among the following options, the antonym of the word ‘nocturnal’ is _________.",
+      "imageUrl": "/data/images/EC-2026/q01.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "normal",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "diurnal",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "abnormal",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "exceptional",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The statements (S1), (S2), and (S3) pertain to the scores obtained by students in\nan exam. The maximum possible marks in the exam is 150.\n(S1) The highest score is 100.\n(S2) The fourth highest score is 76.\n(S3) There are at least four students whose scores are within 25 of each other.\nWhich one of the following options is necessarily correct?",
+      "imageUrl": "/data/images/EC-2026/q02.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "(S1) and (S2) together imply (S3)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(S1) and (S3) together imply (S2)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(S2) and (S3) together imply (S1)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(S1) implies (S3)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The figure below has exactly three intersecting line segments with a rectangular\nportion WXYZ missing. Which one of the following options P, Q, R, and S is the\nmissing portion WXYZ?\nP Q\nR S\nP",
+      "imageUrl": "/data/images/EC-2026/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Q",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "R",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Real numbers y, p, and n (all greater than 1) satisfy\n(log 1/n y)(log 1/n p) = 16,\np y\nwhere the logarithms are taken to the bases p1/n and y1/n.\nThe value of n is ________",
+      "imageUrl": "/data/images/EC-2026/q04.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "8",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The following observation is made about the scores obtained by 100 students in an\nexam:\n‘For each student, there exists another student in the class such that their scores are\nat most ten marks away.’\nIf the above statement is false, which one of the following statements is necessarily\ntrue?",
+      "imageUrl": "/data/images/EC-2026/q05.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "For each student, the scores of all the other students are more than 10 marks away.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "There exists at least one student in the class for whom the scores of all the other\nstudents are more than 10 marks away.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "There is exactly one student in the class for whom the scores of some students are\nmore than 10 marks away.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "For each student, the score of exactly one other student is more than 10 marks\naway.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Each one of the following clues contains a keyword that is partially filled.\nClue 1: Synonym of recognize (8 letters): _ D _ NT_ FY\nClue 2: A story long enough to fill a book (5 letters): _ _ _ EL\nClue 3: Two of something (6 letters): _ _ _ PLE\nClue 4: A fraction of something, split equally into two parts (4 letters): _ _ _ F\nThe first letter of each of the keywords can be rearranged to form a four-letter\nword.\nWhich one of the options below is a possible choice for the four-letter word?",
+      "imageUrl": "/data/images/EC-2026/q06.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "CHIN",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "COIN",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "ITCH",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "NOSE",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Three children P, Q, R and two grown-ups X, Y play a badminton doubles\ntournament. X and Y are parents to two of the children playing. The child of X is\nnot the same as the child of Y. Exactly one of the children does not have a parent\nplaying in the tournament. The following rules are followed:\n(i) A parent and his/her child cannot be on the same team.\n(ii) A match can feature at most one parent and his/her child, that is, a\nmaximum of one parent-child pair can play in a match.\nThe following matches were played:\nTEAM 1 TEAM 2\nMATCH 1 P and X Q and R\nMATCH 2 P and R X and Y\nMATCH 3 R and X Q and Y\nWhich one of the following options is correct?",
+      "imageUrl": "/data/images/EC-2026/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P does not have any parent playing",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q does not have any parent playing",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "R does not have any parent playing",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "X does not have a child playing",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let Pk represent the perimeter of a square with sides of length k. The value of the\nexpression P1 + P2 + P3 + ⋯ + P10 is __________",
+      "imageUrl": "/data/images/EC-2026/q08.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "55",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "110",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "220",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "440",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The city of Atlantis was crafted by the God of the seas, Poseidon. It was made\nof alternating concentric circular rings of land (shaded) and water (not shaded)\nas represented in the figure (not to scale). The radius of Inner Island was\n2.5 stades (a unit of length used in ancient Greece). The water surrounding\nInner Island was one stade wide (length AB). This was surrounded by two pairs\nof alternating rings of land and water. The first pair of land and water was two\nstades wide each (lengths BC and CD), and the outer pair is three stades wide\neach (lengths DE and EF).\nThe ratio of the surface area of the land to that of the water in the city of Atlantis\nis _________ (round off to two decimal places).",
+      "imageUrl": "/data/images/EC-2026/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.45",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.60",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.75",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.90",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "If\nThen\nP Q\nR S",
+      "imageUrl": "/data/images/EC-2026/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "R",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q11",
+      "number": 11,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "̇ 1\nConsider the differential equation w⃗⃗ = Aw⃗⃗ , with w⃗⃗ (t = 0) = [ ].\n1\nIf w⃗⃗ (t) = etu⃗ x + e−2tu⃗ y be the solution to the equation where u⃗ x and u⃗ y are\nunit vectors along the positive x and y axes respectively, then which of the\nfollowing options is the correct matrix representing A?",
+      "imageUrl": "/data/images/EC-2026/q11.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 0\n[ ]\n0 −2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "−1 0\n[ ]\n0 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0 −2\n[ ]\n1 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0 2\n[ ]\n−1 0",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q12",
+      "number": 12,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A surface is given by z2 = 2x2 − y2 and n⃗  and −n⃗  are unit normal vectors to\nthe surface at the point P⃗ = 𝒊̂ + √2 𝒌̂.\nWhich of the following vectors can be  n⃗ , where 𝒊̂, 𝒋̂ and 𝒌̂  are the unit vectors\nalong x, y and z axes, respectively?",
+      "imageUrl": "/data/images/EC-2026/q12.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "𝒊̂ − √2 𝒌̂",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 1\n𝒊̂ −  𝒌̂\n3 3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "√2𝒊̂ − √3 𝒌̂",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "√2𝒊̂ − 𝒌̂\n√3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q13",
+      "number": 13,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The Laplace Transform of the signal x(t) = u(t − 2) ∗ (tu(t)) is given by\nwhich of the following expressions?\n[“∗” represents convolution operator]",
+      "imageUrl": "/data/images/EC-2026/q13.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "e−2s\ns2(s − 2)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "e−2(s−2)\ns3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "se−2s\n(s − 2)2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "e−2s\ns3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q14",
+      "number": 14,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider carrier transport in a Zener diode in the breakdown region.\nWhich is the dominant transport mechanism for current flow in this case?",
+      "imageUrl": "/data/images/EC-2026/q14.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Drift",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Diffusion",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Tunneling",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Ballistic transport",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q15",
+      "number": 15,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Two analog signals x1(t) and x2(t) (t in second), are sampled at a rate\nFs = 40 Hz, where\nx1(t) = cos(20𝜋t), t ≥ 0,  and x2(t) = cos(100𝜋t),t ≥ 0.\nThe first ten samples (starting from t = 0) are considered for the analysis.\nWhich of the following statements is TRUE?",
+      "imageUrl": "/data/images/EC-2026/q15.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "All of the first three samples of x1(t) are greater than the corresponding samples\nof x2(t).",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "All of the last three samples of x1(t) are greater than the corresponding samples\nof x2(t).",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "All of the samples of x2(t) are greater than the corresponding samples of x1(t).",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "All of the fourth to seventh samples of x1(t) are equal to the corresponding\nsamples of x2(t).",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q16",
+      "number": 16,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The response of a discrete time system y[n] obeys the following relation:\n5 1\ny[n] = y[n − 1] − y[n − 2] + x[n].\n6 6\n1\nThe input to the system is x[n] = 𝛿[n] − 𝛿[n − 1].\n3\nWhich of the following options is TRUE for y[n]?",
+      "imageUrl": "/data/images/EC-2026/q16.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Stable and causal response",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Stable and non-causal response",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Unstable and causal response",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Unstable and non-causal response",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q17",
+      "number": 17,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The ideal OP-AMP circuit shown in the Figure produces output voltage Vo = x\nwhen the Switch, S, is open.\nWhich of the options represents the output voltage when S is closed?\nS\n2 kΩ\n1 kΩ 1 kΩ\n-\nV\no\n+\nV = 1 V\ni",
+      "imageUrl": "/data/images/EC-2026/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "x",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2\nx\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3\nx\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\nx\n2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q18",
+      "number": 18,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the circuit shown in the Figure with Vi = 3 V and VCC = 12 V.\nAssume VBE = 0.7 V and 𝛽dc = 99 for the BJT.\nWhich of the following options is the correct value of the current 𝑰𝒐?",
+      "imageUrl": "/data/images/EC-2026/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "60 μA",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "6 μA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3 μA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "30 μA",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q19",
+      "number": 19,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A control system is shown in the Figure.\nWhich option represents the correct transfer function of the system?\n+\n( ) ∑  ( )\n−\n+\n−\n∑",
+      "imageUrl": "/data/images/EC-2026/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1\n(s+4)2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n(s+4)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2\n(s+4)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\n(s2+8s+17)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q20",
+      "number": 20,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "In the circuit shown in the Figure, A and B are logic inputs and Y is the logic\noutput.\nWhich of the following logic operations is realized by the circuit?\n+V\nDD\nA\nB\nY",
+      "imageUrl": "/data/images/EC-2026/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "NOR",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "OR",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "XOR",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "AND",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q21",
+      "number": 21,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the Friis’ transmission equation PR = (PTGTGR𝜆2)⁄(4𝜋D)2 , where\nPR  and PT are the received and the transmitted powers, respectively.\nGT  and GR are the gain of transmitting and receiving antennas, respectively, D is\nthe distance between the transmitting and receiving antennas, and 𝜆  is the\nwavelength in free space.\nGiven: GT = GR = 1.0, 𝜆 = 0.30 m and PT = +10 dBm.\nChoose the distance (D), in km, from the following options at which the received\npower, PR = −90 dBm?",
+      "imageUrl": "/data/images/EC-2026/q21.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "15\n4𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "15\n2𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "75\n2𝜋",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3\n4𝜋",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q22",
+      "number": 22,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a discrete memoryless source with an alphabet of four source symbols.\ns(t) is a multi-level (-1, 0, +1, +2) signal representing a long sequence of random\nsymbols from the above source which is generating 104 symbols per second.\nWhich of the following options is the correct value of equivalent Nyquist\nbandwidth of s(t)?",
+      "imageUrl": "/data/images/EC-2026/q22.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "10 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "64 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "20 kHz",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q23",
+      "number": 23,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The relation between the input current (I) and the output voltage (V) of a circuit is\ndV\ngoverned by the equation: C = I(t) − m(t). The circuit is excited by\ndt\nI(t) = q(t), where q is a real valued constant. V at t = 0− is V0.\nWhich of the following is an equivalent representation of the above case?",
+      "imageUrl": "/data/images/EC-2026/q23.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "dV −\nC = −m(t), with V(t = 0 ) = V0 + q/C\ndt",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "dV − −\nC = −m(t), with V(t = 0 ) = V0 + q/C + m(t = 0 )\ndt",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "dV − −\nC = −m(t), with V(t = 0 ) = V0 - q/C + m(t = 0 )\ndt",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "dV −\nC = −m(t), with V(t = 0 ) = q/C\ndt",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q24",
+      "number": 24,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The electric field of a monochromatic plane wave travelling in a lossless isotropic\nand homogenous medium is given by\nE⃗ (z, t) = E [x̂cos(𝜔t − kz) + ŷsin(𝜔t − kz)]\n0\nin a right-handed orthogonal co-ordinate system.\nWhich of the following is the correct polarization of the electromagnetic wave?",
+      "imageUrl": "/data/images/EC-2026/q24.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Right-handed circularly polarized",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Left-handed circularly polarized",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Linearly polarized",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Linearly polarized with −45o angle to x̂",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q25",
+      "number": 25,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider a p-n junction diode when it is forward biased with 2 V.\nWhich of the following is/are the correct magnitude(s) of the energy difference\nbetween quasi Fermi-levels, Efn in the n-side and Efp in the p-side?",
+      "imageUrl": "/data/images/EC-2026/q25.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "2 eV",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1 eV",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2 V",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1 V",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q26",
+      "number": 26,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "2 1 1\nConsider the matrix M = [ 1 3 0].\n−1 a b\nWhich of the following options is/ are TRUE if det(M) ≠ 0?",
+      "imageUrl": "/data/images/EC-2026/q26.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1 1\na = −  and b = −\n2 2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1 1\na =  and b =\n2 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a = −3 and b = 0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\na =  and b = −3\n2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q27",
+      "number": 27,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A binary ripple counter is designed to count (0)10 to (64)10.\nWhich of the following is/are the number of flip-flops required to design the\ncounter?",
+      "imageUrl": "/data/images/EC-2026/q27.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "6",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "7",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q28",
+      "number": 28,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Which option(s) represents/ represent the dielectric loss tangent of a substrate?",
+      "imageUrl": "/data/images/EC-2026/q28.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Ratio of the real to imaginary parts of the total displacement current",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(𝜔𝜖′′ + 𝜎)⁄(𝜔𝜖′)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Ratio of the electric susceptibility to permittivity",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Ratio of the polarization vector P⃗  to the displacement vector D⃗⃗",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q29",
+      "number": 29,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Figure shows the output characteristics of two different Bipolar Junction\nTransistors (BJT), BJT 1 with magnitude of Early voltage |VA1|, and BJT 2 with\nmagnitude of Early voltage |VA2|.\nWhich of the following options is/are correct regarding the Early voltages?\nBJT 1\nI\nC\nBJT 2\nI = constant\nB\nV\nCE",
+      "imageUrl": "/data/images/EC-2026/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "|VA1| > |VA2|",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "|VA1| is infinitely large",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "|VA1| < |VA2|",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "|VA2| is finite",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q30",
+      "number": 30,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The output voltage Vo (in Volt) for the network given in the Figure is __.\n(rounded off to two decimal places)\n1 kΩ 1 kΩ +\nV\no\n6 V\n1 mA\n1 kΩ 1 kΩ -",
+      "imageUrl": "/data/images/EC-2026/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q31",
+      "number": 31,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the circuit shown in the Figure, where the input vi (t) is in Volt.\nThe average power (in mW) dissipated in the load resistance of 1 kΩ at the\nresonant frequency is __.\n(rounded off to two decimal places)\nv (t)\ni\n1 μF 2.2 mH 1 kΩ\nv (t) = 12 sin(ωt)\ni",
+      "imageUrl": "/data/images/EC-2026/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q32",
+      "number": 32,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A wireless digital transmission scheme is using 16-QAM over an additive white\nGaussian noise channel and a maximum-likelihood receiver. Consider the\ninformation bit rate from source to be 4 × 106 bits per second.\nThe minimum transmission bandwidth (in MHz) of the modulated signal\nnecessary for optimum recovery of information at the receiver is __.\n(rounded off to two decimal places)",
+      "imageUrl": "/data/images/EC-2026/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q33",
+      "number": 33,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The cutoff frequency (in GHz) for the dominant TE10 mode of an air-filled\nrectangular waveguide of inner dimension 0.28 inch × 0.14 inch is __.\n(rounded off to two decimal places).",
+      "imageUrl": "/data/images/EC-2026/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q34",
+      "number": 34,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "For a lossless passive two-port network, |S11| and |S21| intersect at –3 dB.\nFor a lossy passive two-port network, |S11| and |S21| intersect at – 4 dB..\nThe percentage of power dissipated in the lossy network at the intersection\nfrequency is __.\n(rounded off to two decimal places)",
+      "imageUrl": "/data/images/EC-2026/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q35",
+      "number": 35,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The negative edge triggered JK flip-flop in the Figure has J and K inputs tied to\nLogic High and a square wave of 10 cycles/second is applied to its clock (C)\ninput.\nThe frequency of the output Q (in cycles/second) is __.\n(rounded off to two decimal places)\nC\nK",
+      "imageUrl": "/data/images/EC-2026/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q36",
+      "number": 36,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the two series, SA and SB, where\nn2\nS = ∑∞\nA n=1 2n\n1 1 1 1 1 1\nSB = 1 + + + + + + + ⋯\n2 8 16 64 128 512\nWhich of the following statements is correct for the two given series?",
+      "imageUrl": "/data/images/EC-2026/q36.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both SA and SB converge.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Neither SA nor SB converges.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "SA converges but SB does not converge.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "SB converges but SA does not converge.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q37",
+      "number": 37,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The continuous time signal x(t) is real, periodic with period T and satisfies the\nDirichlet conditions.\n2𝜋nt\n∑∞ j( )\nThe Fourier series representation of x(t) = −∞ ane T  and x(t) satisfies\nT\nthe following: x (t − ) = −x(t).\n2\nFor any integer m, which of the following options is correct?",
+      "imageUrl": "/data/images/EC-2026/q37.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "a2m = 0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "a2m = 1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "a2m = a2m+1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "a2m = -1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q38",
+      "number": 38,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let X, N, Y and Z be random variables. The variables X and N are independent of\neach other. X is uniformly distributed between -1 and 1; N follows Normal\ndistribution with zero mean and unity variance.\nY and Z are defined as, Y = X + N and Z = X2 + N.\nWhich of the following pairs represents the values of correlation between X and Y\nand that between X and Z?",
+      "imageUrl": "/data/images/EC-2026/q38.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1/3 and 0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1/3 and 1/9",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1/3 and 1/3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1 and 0",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q39",
+      "number": 39,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "In the given circuit, L = 1 μH and C = 1 μF. The phasor diagram for IC and IL is\nalso shown. Assume that the phase (θ1 + θ2) is 90o at a frequency of 159.15 kHz.\nAmong the following options, what is the nearest integer value of RC × RL?\nI\n+ I IL C\nC\nθ\nR R 1\nV C L V\nθ\n2\n- C L\nI\nL",
+      "imageUrl": "/data/images/EC-2026/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q40",
+      "number": 40,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "For the control system shown in the Figure, the transfer function of a plant,\n1\nG(s) =   is connected in cascade with a compensator\n(s+1)(s+2)\nC(s) = K (s + 𝛼),  where K and  𝛼  are positive real valued constants.\nWhich of the following pairs (K, 𝛼) represent the correct values for the closed\nloop system to have poles at (−3 ± j√5)?\n∑",
+      "imageUrl": "/data/images/EC-2026/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2, 3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3, 4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2, 4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3, 3",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q41",
+      "number": 41,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The state and output equations for a control system are:\n−4 −1.5 2\nẋ = [ ]x + [ ] u\n4 0 0\ny = [1.5 0.625] x\nY(s)\nWhich of the following expressions correctly represents the transfer function\nU(s)\nof the system with zero initial conditions?",
+      "imageUrl": "/data/images/EC-2026/q41.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "3s\ns2+4s−6",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3s+5\ns2+4s−6",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3s+5\ns2+4s+6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3s\ns2+4s+6",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q42",
+      "number": 42,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The address of the first location of a 256 kilo byte (KB) memory is (2500)H.\nChoose the correct address of the last location of the memory.",
+      "imageUrl": "/data/images/EC-2026/q42.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "(2FFF)H",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(124FF)H",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(424FF)H",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(324FF)H",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q43",
+      "number": 43,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a real signal x(t), -∞ < t < ∞, such that\nx(t) = 0 for t <0, x(t) = 2 for 0 ≤ t < 1 and x(t) = 0 for t ≥ 1.\nLet E[x(t)] = ∫∞ [x(t)]2dt.\n−∞\nWhich of the following options correctly represents the ratio,\nE[x(t)]⁄E[3 x(−3t + 5)]?",
+      "imageUrl": "/data/images/EC-2026/q43.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1/3",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1/9",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q44",
+      "number": 44,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A QPSK modulated signal from an additive white Gaussian noise (AWGN)\nchannel is received with an Eb/No = 8.4 dB at the input of a coherent QPSK\ndemodulator. A maximum-likelihood reception method is used in the\ndemodulator.\nAssume the complimentary error function\nerfc(u) ≅ [1⁄(u√𝜋)]exp(−u2).\nWhich is the nearest bit error rate (BER) at the output of the demodulator?",
+      "imageUrl": "/data/images/EC-2026/q44.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "10-3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10-4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10-5",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "10-6",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q45",
+      "number": 45,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "What is the 10′s complement of (47)10?",
+      "imageUrl": "/data/images/EC-2026/q45.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "52",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "53",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "54",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "55",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q46",
+      "number": 46,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a real baseband signal x(t) = e−2t, for t (in seconds) ≥ 0.\nIf 99% of energy of x(t) lies within B Hz, then which of the following options is\nTRUE for the value of B?",
+      "imageUrl": "/data/images/EC-2026/q46.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "B > 1 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "63/π Hz < B < 64/π Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "126/π Hz < B < 128/π Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "B < 1 Hz",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q47",
+      "number": 47,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the discrete time system (S) with input x[n] and output y[n] as shown in\nthe Figure. The two sub-systems represented by their impulse responses ℎ1[n]\nand ℎ2[n] are linear and time invariant.\nWhich of the following statements is necessarily TRUE?\nn] ∑\n∑ n]",
+      "imageUrl": "/data/images/EC-2026/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "S is causal.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "S is linear and time invariant.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "S is linear and time varying.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S is non-linear.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q48",
+      "number": 48,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A Boolean function, f(x,y,z)  with x as MSB and z as LSB is realized by 4:1\nmultiplexer (MUX) with select lines, S1 and S0 ( S1 is MSB, S0 is LSB) and inputs,\nI0, I1, I2, I3 as shown in the Figure.\nWhich of the following options is the correct expression of f(x,y,z)?\n1 I\n0\n0 I\n1 4:1\nf(x,y,z)\nI2 MUX\ny I\n3\nS S\n1 0\nx\nz",
+      "imageUrl": "/data/images/EC-2026/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "xz + y",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "xy̅ + z",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "xy + z̅",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x̅y + z ̅",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q49",
+      "number": 49,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A shift-left Shift Register (SR) and a D flip-flop are connected to a synchronized\nclock as shown in the Figure. Assume that the SR and D flip-flops are initially\ncleared and the XOR gate has no propagation delay.\nWhich of the following options gives the correct binary representation\n(b7b6b5b4b3b2b1b0) of the content of the shift register immediately after the\n5th clock transition (positive edge)?\nSR (Shift Left)\nb b b b b b b b\n7 6 5 4 3 2 1 0\nD Q\nC  ̅ 1\nClock pulse",
+      "imageUrl": "/data/images/EC-2026/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "00011111",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "10111111",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "00111111",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "11000011",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q50",
+      "number": 50,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A small signal source, Vi(t) = A cos(105t) + B sin(107t)  is applied to a\nBJT circuit as shown in the Figure.\nAssume zero source resistance, VBE = 0.7 V, βdc = 99, Early voltage = 100 V and\nThermal voltage = 25 mV. Effect of internal parasitic capacitances of the BJT\nmay be neglected.\nWhich expression is the best approximation of the output voltage Vo(t)?",
+      "imageUrl": "/data/images/EC-2026/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "−9.1[A cos(105t) + B sin(107t)]",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "9.1[A cos(105t) − B sin(107t)]",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "−190.4[A cos(105t) + B sin(107t)]",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "190.4[A cos(105t) − B sin(107t)]",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q51",
+      "number": 51,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the two-port network as shown in the Figure.\nWhich of the following options provides the correct set of values of\nA, B, C and D parameters?\n1 kΩ 1 kΩ\nP1 P2\n1 kΩ",
+      "imageUrl": "/data/images/EC-2026/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "A = 1/2, B = 3×103 Ω, C = 10-3 Ω-1, D = 1/2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "A = 2, B = 3 Ω, C = 1 Ω-1, D = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "A = 2, B = 6×103 Ω, C = 2×10-3 Ω-1, D = 2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A = 2, B = 3×103 Ω, C = 10-3 Ω-1, D = 2",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q52",
+      "number": 52,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A complex load (in Ω) is represented as ΓL = 0.5∠30o on the Smith chart.\nA co-axial cable with a characteristic impedance of 50 Ω is connected to the load.\nThe new input impedance of the load now moves to a diametrically opposite point\non the same Γ circle on the Smith chart.\nWhich option is the nearest input impedance of the cable connected load (in Ω)?",
+      "imageUrl": "/data/images/EC-2026/q52.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "20.7 − j5.1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "17.7 − j11.8",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "97.5 − j65.0",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "97.5 + j65.0",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q53",
+      "number": 53,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "A circuit using an ideal OP-AMP is shown in the Figure.\nWhich of the following options gives the correct value of the current IX?",
+      "imageUrl": "/data/images/EC-2026/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.0 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1.5 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3.0 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0 mA",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.82,
+      "confidenceReasons": [
+        "embedded_figure_or_table"
+      ]
+    },
+    {
+      "id": "EC-2026-Q54",
+      "number": 54,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider an LED based on a direct bandgap semiconductor material with energy\nbandgap 1.3 eV.\nGiven: Plank’s constant, ℎ = 6.63 × 10−34 J s and speed of light in free space is\n3 × 108 m s−1.\nIn which of the following wavelength ranges the LED will NOT emit?",
+      "imageUrl": "/data/images/EC-2026/q54.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "1410 ± 20 nm",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1090 ± 20 nm",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "950 ± 20 nm",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "510 ± 20 nm",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q55",
+      "number": 55,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let the relevant bandwidth (B) of a digital communication system be 1 MHz and\nkT = −174 dBm/Hz, where k is Boltzmann’s constant and ‘T’ is equivalent noise\ntemperature of the receiver. The power (S) of signal received through an additive\nGaussian channel is −80 dBm.\nWhich of the following options is/are TRUE about Shannon capacity (C) of the\nchannel?",
+      "imageUrl": "/data/images/EC-2026/q55.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "C = B",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "C = 2B",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "C > 3B",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "C < B",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q56",
+      "number": 56,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the four-variable Boolean function,\nf(w, x, y, z) = ∑ m(0,2,5,7,8,10,13,14,15) with ‘w’ as MSB and ‘z’ as LSB.\nWhich of the following expressions is/are the valid form(s) of f(w, x, y, z)?",
+      "imageUrl": "/data/images/EC-2026/q56.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "x̅z̅ + xz + wxy",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "xz + wxy +  wx̅z̅ + w xyz ̅",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x̅z̅ + wxy + wx̅z̅ + w xyz̅",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x̅z̅ + xz + wyz ̅",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q57",
+      "number": 57,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider a real, narrowband signal x(t) = A(t)cos[2𝜋fct +  𝜃(t)] where the\nmaximum frequency components of A(t) and θ(t) are fM and fc (= 1000 fM),\nrespectively.\nWhich of the following statements is/are correct for −∞ < t < ∞?",
+      "imageUrl": "/data/images/EC-2026/q57.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "x(t) represents a PSK modulated signal for suitable choices of A(t) and θ(t).",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x(t) represents an amplitude modulated signal for suitable choices of A(t) and θ(t).",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x(t) represents a band-limited Gaussian noise process.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x(t) never represents a narrowband FM signal.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q58",
+      "number": 58,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Let x1(t) = cos (2𝜋nt) and x2(t) = 2sin (4𝜋nt) represent two sinusoids\nfor a positive integer n and −∞ < t < ∞ .\nWhich of the following statements about x1(t) and x2(t) is/are valid?",
+      "imageUrl": "/data/images/EC-2026/q58.png",
+      "hasVisual": false,
+      "options": [
+        {
+          "label": "A",
+          "text": "x1(t) and x2(t) are orthogonal to each other over 0 ≤ t < 1/n .",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x1(t) and x2(t) are orthonormal to each other over 0 ≤ t < 1/n .",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x2(t) is a harmonic of x1(t) .",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x1(t) and x2(t) are non-orthogonal to each other over 0 ≤ t < 1/(2n) .",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
+    },
+    {
+      "id": "EC-2026-Q59",
+      "number": 59,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the unity negative feedback control system shown in the Figure.\nThe value of gain K (>0) at which the given system will remain marginally stable\nis __.\n(Answer in integer)\n∑",
+      "imageUrl": "/data/images/EC-2026/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q60",
+      "number": 60,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "An n-channel MOSFET is connected as shown in the Figure.\nW −2\nAssume VTH = 1 V,  VDD = 5 V,  and 𝜇Cox ( ) = 2 mA V  and neglect\nL\nchannel length modulation effects.\nThe gate voltage (VG)  of the n-channel MOSFET (in Volt) is __.\n(rounded off to two decimal places)\n+V\nDD\n1 kΩ\nV\nG",
+      "imageUrl": "/data/images/EC-2026/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q61",
+      "number": 61,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the square region R in the X-Y plane as shown with the dark shading in\nthe Figure. The value of ∬ (x2 + y2 − 1)dxdy is ____.\nR\n(rounded off to two decimal places)\ny\nR\nx\n0,0 1 2",
+      "imageUrl": "/data/images/EC-2026/q61.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q62",
+      "number": 62,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider an ideal OP-AMP circuit as shown in the Figure.\nThe resistances R1 = R2 = R3 = R4 = 50 kΩ.\nThe magnitude of the closed loop gain is ___.\n(rounded off to two decimal places)\nR R\n2 3\nR\n4\nR\n1\nv -\ni\nv\no\n+",
+      "imageUrl": "/data/images/EC-2026/q62.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q63",
+      "number": 63,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The average bit error rate at the input of a (7, 4, 1) Hamming decoder is 0.10.\nThe probability that the decoder will fail to decode a received word correctly is\n__.\n(rounded off to two decimal places)",
+      "imageUrl": "/data/images/EC-2026/q63.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q64",
+      "number": 64,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider that the concentration of electrons in a semiconductor bar varies linearly\nfrom 2 × 1017cm−3 at x = 1 m to 1× 1016 cm−3 at x = 4 m along the\nx-direction. Assume that the concentration of electrons is not varying along other\ndirections (that is along y- and z-directions).\n[Given: the mobility of electron is 1400 cm2V−1s−1, thermal voltage is 25 mV\nand electronic charge is 1.6× 10−19 Coulomb.]\nThe density of electron diffusion current (in A/mm2) is __.\n(rounded off to two decimal places)",
+      "imageUrl": "/data/images/EC-2026/q64.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.78,
+      "confidenceReasons": [
+        "missing_option_text_image_required"
+      ]
+    },
+    {
+      "id": "EC-2026-Q65",
+      "number": 65,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Consider the ideal diodes D1 and D2 as shown in the Figure with cut-in voltage\nVγ = 0 Volt and vi(t) is in Volt.\nThe maximum voltage (Volt) of the output vo(t) is __.\n(rounded off to two decimal places)\n10 kΩ\n+\n10 kΩ\nv (t)\nv (t) o\ni D1 D2\n2 V 4 V -\nv (t) = 6 sin(ωt)\ni",
+      "imageUrl": "/data/images/EC-2026/q65.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.64,
+      "confidenceReasons": [
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
+      ]
+    }
+  ]
+}

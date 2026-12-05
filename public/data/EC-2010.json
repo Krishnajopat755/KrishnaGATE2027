@@ -1,0 +1,2488 @@
+{
+  "id": "EC-2010",
+  "paper": "EC",
+  "paperName": "Electronics & Communication Engineering",
+  "year": 2010,
+  "setLabel": null,
+  "hasAnswerKey": false,
+  "session": "",
+  "totalMarks": 94,
+  "questionCount": 60,
+  "sections": [
+    "EC",
+    "GA"
+  ],
+  "verification": {
+    "questionCount": 60,
+    "answerKeyCount": 0,
+    "matchedCount": 0,
+    "ocrUsedCount": 60,
+    "lowConfidenceIds": [
+      "EC-2010-Q01",
+      "EC-2010-Q02",
+      "EC-2010-Q03",
+      "EC-2010-Q04",
+      "EC-2010-Q05",
+      "EC-2010-Q06",
+      "EC-2010-Q07",
+      "EC-2010-Q08",
+      "EC-2010-Q09",
+      "EC-2010-Q10",
+      "EC-2010-Q11",
+      "EC-2010-Q12",
+      "EC-2010-Q13",
+      "EC-2010-Q14",
+      "EC-2010-Q15",
+      "EC-2010-Q16",
+      "EC-2010-Q17",
+      "EC-2010-Q18",
+      "EC-2010-Q19",
+      "EC-2010-Q20",
+      "EC-2010-Q21",
+      "EC-2010-Q22",
+      "EC-2010-Q23",
+      "EC-2010-Q24",
+      "EC-2010-Q25",
+      "EC-2010-Q26",
+      "EC-2010-Q27",
+      "EC-2010-Q28",
+      "EC-2010-Q29",
+      "EC-2010-Q30",
+      "EC-2010-Q31",
+      "EC-2010-Q32",
+      "EC-2010-Q33",
+      "EC-2010-Q34",
+      "EC-2010-Q35",
+      "EC-2010-Q36",
+      "EC-2010-Q37",
+      "EC-2010-Q38",
+      "EC-2010-Q39",
+      "EC-2010-Q40",
+      "EC-2010-Q41",
+      "EC-2010-Q42",
+      "EC-2010-Q43",
+      "EC-2010-Q44",
+      "EC-2010-Q45",
+      "EC-2010-Q46",
+      "EC-2010-Q47",
+      "EC-2010-Q48",
+      "EC-2010-Q49",
+      "EC-2010-Q50",
+      "EC-2010-Q51",
+      "EC-2010-Q52",
+      "EC-2010-Q53",
+      "EC-2010-Q54",
+      "EC-2010-Q55",
+      "EC-2010-Q56",
+      "EC-2010-Q57",
+      "EC-2010-Q58",
+      "EC-2010-Q59",
+      "EC-2010-Q60"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (1-column) executed."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EC-2010-Q01",
+      "number": 1,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nThe eigenvalues of a skew-symmetric matrix are",
+      "imageUrl": "/data/images/EC-2010/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "always zero",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "always pure imaginary",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "either zero or pure imaginary\n(D} always real\nThe trigonorrrtric Fourier series for the waveform f'\" shown below contains",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q02",
+      "number": 2,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "T\nT\n4\n2\n4\n4\n4",
+      "imageUrl": "/data/images/EC-2010/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "only cosine terms and zero value for lhe dc component",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "only cosine terms and a positive value for the dc component",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "only cosine terms and a negative value for lhe dc component",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "only sine terms and a negative value for the dc component\nn(x)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q03",
+      "number": 3,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.3\nA function n(x) satisfies the differential equalion\n—--—=O where L is a constant. The\ndx- LY\nboundary conditions are: and O. solution to this equation is\n(A} n(x) = K exp(x/ L)",
+      "imageUrl": "/data/images/EC-2010/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "n(x)= K2 L)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "K exp(—x/L)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q04",
+      "number": 4,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4\nFor the two-port network shown below, the short-circuit admittance parameter matrix is\n0.50\n1\n2\n0.5Q\n0.5Q\n2\n4\n-2\ns",
+      "imageUrl": "/data/images/EC-2010/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "s\n-0.5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q05",
+      "number": 5,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "0.5\n1\ns\ns\n0.5\nFor a parallel RLC circuit, which one of thc following statements is NOT correct?",
+      "imageUrl": "/data/images/EC-2010/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The bandwidth of the circuit decreases if R is increased",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The bandwidth ofthe circuit remains same if L is increased",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "At resonance. input impedance is a real quantity",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "A1 resonance, lhe magnitude of input illilNdance attains its minimum value\n2324\nEC",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q06",
+      "number": 8,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.8\nLn the silicon BJT circuit shown below. assume that the emitter area of transistor QI is half that Of\ntransistor Q2.\nR -9.3kQ\n10\nQI\nQ2\n= 700)\n(ßz= 715)\n-10 v\nThe value of current lois approximately",
+      "imageUrl": "/data/images/EC-2010/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9.3 mA",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "E5tnA",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q07",
+      "number": 9,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "The amplifier circuit shown below uses a silicon transistor. The capacitors cc and CE can bc\nQ.9\nassured to be short at signal frequency and thc effect of output resistance ro can be ignored. tf CE\nis disconnected from the circuit. which onc of Ihe following staterrent.s is TRUE?\nRo-2.7 kQ\nRp=800 kQ\nvo\nß=100",
+      "imageUrl": "/data/images/EC-2010/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "The input resistance R increases and the magnitude of voltage gain Av decreases",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "The input resistance Ri decreases and the magnitude of voltage gain Av increases",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Bah input resistance Ri and the magnitude OT voltage gain Av decrease",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both input resistance Ri and the magnitude of voltage gain Av increase\nV24",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q08",
+      "number": 10,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Assuming tbe OP-AMP to be ideal. Ibe voltage gain Of the amplifier shown below is\nRI\nR,+R3",
+      "imageUrl": "/data/images/EC-2010/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q09",
+      "number": 11,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.II\nMatch the logic gates in Column A with their equivalents in Column B\nColumn A\nColumn B\np.\ns.\n4",
+      "imageUrl": "/data/images/EC-2010/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "P-2, (24. S-3",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "p-4, R.I. S-3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q10",
+      "number": 12,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.12\nFor the output F to be J in logic circuit shown. (he input combination should be\n0)",
+      "imageUrl": "/data/images/EC-2010/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q11",
+      "number": 13,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q. 13\nIn the circuit shown. the dev'ce connected 10 Y.S can have address in the range\nA9\nAIO\nc\nTo\nChlp *ECt\n74LS138\nAll\nG2A\nA12\nA13\nG2e\nAIS\n10M\nvcc",
+      "imageUrl": "/data/images/EC-2010/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2000 — 20FF",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2000 — 2DFF",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2EQO—2EFF",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "FDOO— FDFF",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q12",
+      "number": 14,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider the z.transfot•m X(z) = +4Z-' +3; O < < The inverse a-transform x(nJ is\nQ. 14",
+      "imageUrl": "/data/images/EC-2010/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "5 +2) +3 +4 öln-ll\nIt is not possible to construct a signa) flow graph with both input and output in normal order",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5 öln —21 +3 öinl +4 öin+\nThe nulnber of butterflies in the rnd' stage is N/m",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "5 uin +21 +3 u[nl +4 urn — l)\nIn-place computation requires storage of cniy 2N node data",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5 uln —2) + 3 urnl +4 urn +\nQ.J5\nTwo discrete tine systems with impulse responses ht(nl = — l) and h?fnl öln — 2) arc connected\nin cascade. The overall impulse response of Ihe cascaded system is\nIJ + (B) 41\nFor an N•point FFI' algorithm with N = 2M. which one of the following statemenlS is TRUE?\nC01nputation of a butterfly requires only one complex multiplication",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q13",
+      "number": 17,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.17\nThe Iransfer function Y(s)/R(s) Of Ibe system shown is\n1\n1\n2\n2",
+      "imageUrl": "/data/images/EC-2010/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q14",
+      "number": 18,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Y(s)\nQ.18\nA system with the transfer function\nhas an output y(t) =\ncos\nfor the input\n3\nsignal x(t)=pcos 2t\nThen, the system paraffkter •p' is\n2",
+      "imageUrl": "/data/images/EC-2010/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q15",
+      "number": 19,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.19\nFor the asymptotic Bode plot shown below. the system transfer function can be\n40\n0.001\n1000\nIOS\n100S+1\nIOOs",
+      "imageUrl": "/data/images/EC-2010/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.1S+1\nO.IS+L",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q16",
+      "number": 20,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Suppose that the moduiating signal\nm(t) and the carrier signal is\nQ.20\nis\nAccos(2zfg)- Which one of\nthe\nfollowing is a conventional AM signal without\nover-modulation?",
+      "imageUrl": "/data/images/EC-2010/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "x(t) =",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x(t) = +",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x(t) = Ac",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q17",
+      "number": 21,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.21\nConsider an angle modulated signal x(t) 6cos12RX106t + 2 sin(8000Æt) +4cos(8000rt)] V.\nThe average power of .x(t) is",
+      "imageUrl": "/data/images/EC-2010/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "10 W",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "18 W\n(c) 20 w",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "28 W",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q18",
+      "number": 22,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.22\nJf the scattering matrix [Sl ofa two port network is\n0.2Z00 0.9Z900\n0.9Z900 0. IZ900\nthen the network is",
+      "imageUrl": "/data/images/EC-2010/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "lossless and reciprocal",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "lossless but not reciprcxal",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "not lossless but reciprocal",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "neither lossless nor reciprocal",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q19",
+      "number": 23,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "A transmission line has a characteristic itnpedanceof 500 and a resistance of 0.1 QJm. Jf (he\nQ.23\nline is distortion)ess, the attenuation constant (in Np/m) is",
+      "imageUrl": "/data/images/EC-2010/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "500",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.014",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.002",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q20",
+      "number": 24,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Consider (he pulse Shapc sC) as shown. The irnpulse response h(t)of the filter malchcd 10 this\n(274\npulse is",
+      "imageUrl": "/data/images/EC-2010/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "h(t)\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "h(t)\nh(t)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q21",
+      "number": 25,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "0.25\nThe electric field component of a time harmonic plane EM waye traveling in a nonmagnetic\nlossless dielectric medium has an amplitude Of I V/m. If the relative permittivity of the medium is\n4. the magnitude of the time-average power density vector (in W/m2) is\n1\n1\n3077\n6077\n12077\n240m\nQ.26 — Q.SS carry two marks æcb.",
+      "imageUrl": "/data/images/EC-2010/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q22",
+      "number": 26,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.26\nIf e' = x' then y has a",
+      "imageUrl": "/data/images/EC-2010/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "maximumat x",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "minimum at x=e",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "maximum at x e-l",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "minimum at x =",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q23",
+      "number": 27,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.27\nA fair coin is tossed independently four times. The probability of the event \"the number of tit»es\nheads show up is more than thc number of times tails show up\" is\n5\n16\n8\n4\n16",
+      "imageUrl": "/data/images/EC-2010/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q24",
+      "number": 28,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\n+ x- . then A •d/ over (he path shown in the figure is\nc\n1-\nx\n2",
+      "imageUrl": "/data/images/EC-2010/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "26\n1-22",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q25",
+      "number": 29,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "1-22\n029\nThc residues of a complex function\nat its poles are",
+      "imageUrl": "/data/images/EC-2010/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "— . and J",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "and —l\n2\n3\n1\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "and —\n{D) — —l and —\n2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q26",
+      "number": 30,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2-30\ny(.x) with the initial condition O.\nConsider a differential equation\nUsing\ncl.t\nEuler's first order wilh a step size of 0.1 the value of y(0.3) is",
+      "imageUrl": "/data/images/EC-2010/q26.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.01",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.031",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0.0631",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q27",
+      "number": 31,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.3i\nGiven f(l) = 2-1\n. II' K is",
+      "imageUrl": "/data/images/EC-2010/q27.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q28",
+      "number": 32,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q. 32\nIn lhe circuit shown. the switch S is open for a long time and is closed at t = 0. The current i(t)\nfor t 2 is\nIO Q\ns\n1.5 A t 100\n15 mH\ni(tg\nIO Q\n1.5-0.125e-lNMr A",
+      "imageUrl": "/data/images/EC-2010/q28.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "i(r) = 0.5-0.5e-lC\"r A\n0375e- A",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q29",
+      "number": 33,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\nThc current I in the circuit shown is\n20\n20z00v\n.60 pF\nw = 103 rad/s",
+      "imageUrl": "/data/images/EC-2010/q29.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "20 A",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q30",
+      "number": 34,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q. 34\nta lhe circuit shown, the power supplied by tlE voltage source is\n10 v\nIA",
+      "imageUrl": "/data/images/EC-2010/q30.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "OW",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "IOW",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "100 w",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q31",
+      "number": 35,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.35\ntn a uniformly doped BIT. assume that NE. and Nc ace thc emitter, base and collector dopings in\nrcsFctively. If the emilter injection efficiency of the BJ T is close to unity. which onc or\nthe following conditions is TRUE?",
+      "imageUrl": "/data/images/EC-2010/q31.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "NH and Ng",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "and NB<Nc\nNc",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q32",
+      "number": 36,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "(2.36\nCompared to a p-n junction with NA = ND = 1014/cm3, which one Of the following statements is\nTRUE for a p•njunction with NA = ND = ?",
+      "imageUrl": "/data/images/EC-2010/q32.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Reverse breakdown voltage is lower and depletion capacitance is lower\n0010111...\n0001011..",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Reverse breakdown voltage is higher and depletion capacitance is lower",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Reverse breakdown voltage is lower and depletion capacitance is higher\n0101 Jil",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Reverse breakdown voltage is higher and dcplction capacitance is higher\nQ..37\nAssuming that all flip-flops are in reset condition initially. (he COunl sequence observed at QA in lhe\ncircuit shown is\n01 IOI(Ä)...\nEC",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q33",
+      "number": 38,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.38\nThe transfer characteristic for the precision rectifier circuit shown below is (assurtE ideal OP-AMP\nand practical diodes)\n+20V\nVO\nvo\n10",
+      "imageUrl": "/data/images/EC-2010/q33.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "-10\n-10\n-5\n- VO\nvo\n10",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "O\n+5",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q34",
+      "number": 39,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The Boolean function realized by the logic circuit shown is\nQ.39\n4xl\n12\nMUX\ns, so",
+      "imageUrl": "/data/images/EC-2010/q34.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "F = Sm(O, l, 3, 5.9. 10. 24)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "F - Em(2. 3. 5. 7.8. 12. 13)\nEm(2. 3.5.7.8.9. 12)\n2.4.5. II. 14. 15)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q35",
+      "number": 40,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "For 8085 assembly language program given the content of the accumulator after the\nQ.40\nexecution of the program is\n3000",
+      "imageUrl": "/data/images/EC-2010/q35.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "45H\n3002\nMOV B, A\nSTC\n3003\n3004\nCMC\n3005\nRAR\n3006\nXRA B\nOOH",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "45H",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "67B",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "E7H",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q36",
+      "number": 41,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.41\nA continuous time LTI system is described by\nd2y(,•) dy(t)\ndx(r)\n= 4x(t)\ndt\nAssuming zero initial conditions. the response y(t) Of the above system for the input\ne u(t) is given by",
+      "imageUrl": "/data/images/EC-2010/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "{d +ehu(r)",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q37",
+      "number": 42,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.42\nThe transfer function of a discrete time LTI system is given by\n3\n2--zA\n4\nConsider the following statenEtus•.\n1\nS}: The system JS stable and causal for ROC > —\n2\n1\nS2: The system is stable but not causal for ROC' < —\n4\n1\nS3: The system is neither stable nor causal for ROC: — < <\n2\nWhich one of the following statements is valid?",
+      "imageUrl": "/data/images/EC-2010/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "BO{h Sl and S2 are true",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Both S2 and S3 are true",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Both Sl and S3 are true\nsin (500m) sin(700nt)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "S S2 and S3 are all troe",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q38",
+      "number": 43,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The Nyquist sampling rate for lhe signal s(!) =\nis given by\nQ•43",
+      "imageUrl": "/data/images/EC-2010/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "400 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "600 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1200 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1400 Hz",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q39",
+      "number": 44,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.44\nA unity negative feedback closed loop syswm has a plant wilh the transfer function\n1\nand a controller Ge(s) in lhe feedforward path. For a unit step input, the\ntransfer function of the controller that gives minimum steady state error is",
+      "imageUrl": "/data/images/EC-2010/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Gus) =\ns\nEC\n11124",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q40",
+      "number": 45,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.45\nX (t) is a stationary process with thc power spectra! density for all f. The process is\npassed through a system shown below.\nY(t)\nDelay —0.5 ms\nLet the power spectral density of Y (t). Which one of the following statements is\ncorrect?",
+      "imageUrl": "/data/images/EC-2010/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "forall f",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "forlfF>1 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "fotf=nfo. fo=2 kHz. n any integer",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "for f l)fo. fo=l kHz. n any integer",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q41",
+      "number": 46,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.46\nA plane wave having the electric field component = 24 cos(3x — ßy)å: Vim and traveling\nin free space is incident normally on a lossless medium with p and E =9€0 which occupies\nthe region y 0. The reflectai nugnctic field component is giu.•n by\n1\n1",
+      "imageUrl": "/data/images/EC-2010/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "—cos(3x10Bt + y)å, A/rn",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Mm\n20T",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "——-—cos(3xlOSt + y)ä, Mm\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "+ y)åa Nm",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q42",
+      "number": 47,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.47\nIn the circuit shown, all the transmission tine sections are lossless. The Voltage Standing Wave\nRatio (VSWR)on (he 600 line is\nShon\nZo=30Q V8\nzoz60 Q\nZo=3002Q n",
+      "imageUrl": "/data/images/EC-2010/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "1.00",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.50",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3.00\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nConsider the common emitter amplifier shown below wilh the following circuit parameten•\nF 0.3861 rx = 259 Rs = J kn. 93 kQ, 1 m. C, -\n— and\nC: = 4.7 4F.\n+10V",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q43",
+      "number": 48,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.48\nThe resistance seen by the source Vg is",
+      "imageUrl": "/data/images/EC-2010/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "258 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1258 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "93",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q44",
+      "number": 49,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.49\nThe Jowet frequency due to C: is",
+      "imageUrl": "/data/images/EC-2010/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "33.9 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "27-1 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "13.6 Hz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "16.9Hz\nCommoa Data tor Questions 50 and 51:\nThe signal flow graph of a system is shown below.\n1\n2\n0.5\nY(s)\n1",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q45",
+      "number": 50,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.50\nTbe state variable representation of Ibe system can be",
+      "imageUrl": "/data/images/EC-2010/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "y = [0 0.51x\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.51x\n0.51*",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q46",
+      "number": 51,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.51\nThe transfer function of the system is",
+      "imageUrl": "/data/images/EC-2010/q46.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5-1\n13124\nLinked Answer Questions\nfor Linked Answer Questions 52 and 53:\nThe silicon sample with unit cross-sectional area shown below is in thermal equilibrium. The following\ninformation is given: T 300 K. electronic charge = 1.6 x C, thermal voltage 26 mV and electron\nmobility 1350 cm2/V-s .\n1010,'cm",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q47",
+      "number": 52,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.52\nThe magnitude of the electric field at x = 0.5 gm is",
+      "imageUrl": "/data/images/EC-2010/q47.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "J kV/cm",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5 kV/cm",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "10 kV/cm",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "26 kV/cm",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q48",
+      "number": 53,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.53\nThe rmgnitude of the electron drift current density at x = is",
+      "imageUrl": "/data/images/EC-2010/q48.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "2.16* 104A/cm2",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "108x 104 A/cm2",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4.32 x 103A/crn2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "6.48x 102\nStatement for Linked Answer Questions 54 and 55:\nConsider a baseband binary PAM receiver shown below. The additive channel noise n(t) is white wilh\npower spectral density SN(f) = No/ 2 = W/Hz. The low-pass filter is Ideal with unity gain and\ncutoff frequency I MHz. Let Yi represent the random variable y(tL ) .\nif transmitted bit 20\nY, = a +Nk if transmitted bit bk = J\nwhere represents the noise sample value. The noise sample has a probability density funcuon.\n(n) 0.5ac• • (This has mean zero and variance 2/(.12 ). Assume transmitted bits 10 bc equiprobable\nand threshold z is set 10 a/ 2 = V\ny(ta)\nI\nif\nLPF\nk\nO\nif\nSamg*ing\nThreshold\ntime\nReceiver",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q49",
+      "number": 54,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "The value of (be parameter cx (in V\n) is\nQ.54",
+      "imageUrl": "/data/images/EC-2010/q49.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "IOLO\n1.414 X IO-LO\n2 x 10 20",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q50",
+      "number": 55,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.55\nThc probability of bit error is",
+      "imageUrl": "/data/images/EC-2010/q50.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "0.5 X e-)",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "0.5 X\n0.5 x e",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0.5 X\nEC\nI a.'24",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q51",
+      "number": 56,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.56 -\nQ.60 carry one mark each.\nQ 56\nWOIich ofthefollowing options is the closest in meaning to the word below:\nCircuitous",
+      "imageUrl": "/data/images/EC-2010/q51.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "cyclic",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "indirect",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "confusing",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "crooked",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q52",
+      "number": 57,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.57\nThe question below consists ofa pair of related words followed by four pairs of words. Select lhe\npair that best expresses the relation in rhe original pair.\nUnemployed : Worker",
+      "imageUrl": "/data/images/EC-2010/q52.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "fallow : land",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "unaware : sleeper",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "wit : jester",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "renovated : house",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q53",
+      "number": 58,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "(2.58\nChoose rhc most appropriate word from the options given below to complete the following\nsentence :\nIf we manage to\nour natural resources, we would Icavc a better planet tor\nour children.",
+      "imageUrl": "/data/images/EC-2010/q53.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "uphold",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "restrain",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "cherish",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "conserve",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q54",
+      "number": 59,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Choose the tnost appropriate word from the options given below Io complete the following\nsentence:\nHis rather cesuul remarks on politics\nhis lack of seriousness about the subject.",
+      "imageUrl": "/data/images/EC-2010/q54.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "masked",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "belied",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "betrayed",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "suppressed",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q55",
+      "number": 60,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.60\n25 persons are in a room. 15 Of them play hcxkey. 17 of them play football and IO of them play\nb0{h hockey and footbaN. Then tbe numix:r of persons playing neither YRXkey nor is:",
+      "imageUrl": "/data/images/EC-2010/q55.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "17",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "13",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q56",
+      "number": 61,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.61 -\nQ.6S carry two marks each.\n(2.61\nModern warfare has changed from large scale clashes of armies to suppression of civilian\npopulations. Chemical agents that do (heir work silently appear to be suited to such warfare;\nand regretfully, there exist people in military establishments who think that chemical agents\nare useful tools for their cause.\nWhich of the following statements best sums jtp the meaning Ofthe above passage:",
+      "imageUrl": "/data/images/EC-2010/q56.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "Modern warfare has resulted in civil strife.",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Chemical agents are useful in modern warfare.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Use of chelilical agents in warfare would be undesirable.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "People in mililary establishments like to use chemical agents in war.",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q57",
+      "number": 62,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q 62\ntf 1 37 + 216 435 how much is 731 + 672?",
+      "imageUrl": "/data/images/EC-2010/q57.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1403",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1623",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1513",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q58",
+      "number": 63,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.63\n5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days:\nIO unskilled workers can build a wali in 3() days. If a team has 2 skilled. 6 semi-skilled and\nS unskilled workers. how long will it take (0 build the wall?",
+      "imageUrl": "/data/images/EC-2010/q58.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "20 days",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "18 days",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "16 days",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "15 days",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q59",
+      "number": 64,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q. 64\nGiven digits 2. 2. 3, 3, 3, 4, 4, 4. 4 how many distinct 4 digit numbers greater than 3000 can be\nformed0",
+      "imageUrl": "/data/images/EC-2010/q59.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "50",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "51",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "52",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "54",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    },
+    {
+      "id": "EC-2010-Q60",
+      "number": 65,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q-65\nHari (H). Gita (G). Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were bom on\nJ g January. The age difference between any two successive siblings (that is born one after another)\nis less than 3 years. Given the following facts:\nHari's age + Gita's age > Irfan's age + Saira•s age.\nii. The age difference between Gita and Saira is I year. However. Gita is not the\noldest and Saira is not the youngest.\niii. There are no twins.\nIn what order were they bom (oldest first)?",
+      "imageUrl": "/data/images/EC-2010/q60.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "HSIG",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "SGHI",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "IGSH",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "IHSG\nEND OF THE QUESTION PAPER",
+          "imageUrl": null
+        }
+      ],
+      "answer": null,
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.55,
+      "confidenceReasons": [
+        "unkeyed_scanned_ocr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2538 @@
+{
+  "id": "EC-2021",
+  "paper": "EC",
+  "paperName": "Electronics & Communication Engineering",
+  "year": 2021,
+  "setLabel": "Session 4",
+  "hasAnswerKey": true,
+  "session": "",
+  "totalMarks": 100,
+  "questionCount": 65,
+  "sections": [
+    "GA",
+    "EC"
+  ],
+  "verification": {
+    "questionCount": 65,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
+    "ocrUsedCount": 65,
+    "lowConfidenceIds": [
+      "EC-2021-Q01",
+      "EC-2021-Q02",
+      "EC-2021-Q03",
+      "EC-2021-Q04",
+      "EC-2021-Q05",
+      "EC-2021-Q06",
+      "EC-2021-Q07",
+      "EC-2021-Q08",
+      "EC-2021-Q09",
+      "EC-2021-Q10",
+      "EC-2021-Q11",
+      "EC-2021-Q12",
+      "EC-2021-Q13",
+      "EC-2021-Q14",
+      "EC-2021-Q15",
+      "EC-2021-Q16",
+      "EC-2021-Q17",
+      "EC-2021-Q18",
+      "EC-2021-Q19",
+      "EC-2021-Q20",
+      "EC-2021-Q21",
+      "EC-2021-Q22",
+      "EC-2021-Q23",
+      "EC-2021-Q24",
+      "EC-2021-Q25",
+      "EC-2021-Q26",
+      "EC-2021-Q27",
+      "EC-2021-Q28",
+      "EC-2021-Q29",
+      "EC-2021-Q30",
+      "EC-2021-Q31",
+      "EC-2021-Q32",
+      "EC-2021-Q33",
+      "EC-2021-Q34",
+      "EC-2021-Q35",
+      "EC-2021-Q36",
+      "EC-2021-Q37",
+      "EC-2021-Q38",
+      "EC-2021-Q39",
+      "EC-2021-Q40",
+      "EC-2021-Q41",
+      "EC-2021-Q42",
+      "EC-2021-Q43",
+      "EC-2021-Q44",
+      "EC-2021-Q45",
+      "EC-2021-Q46",
+      "EC-2021-Q47",
+      "EC-2021-Q48",
+      "EC-2021-Q49",
+      "EC-2021-Q50",
+      "EC-2021-Q51",
+      "EC-2021-Q52",
+      "EC-2021-Q53",
+      "EC-2021-Q54",
+      "EC-2021-Q55",
+      "EC-2021-Q56",
+      "EC-2021-Q57",
+      "EC-2021-Q58",
+      "EC-2021-Q59",
+      "EC-2021-Q60",
+      "EC-2021-Q61",
+      "EC-2021-Q62",
+      "EC-2021-Q63",
+      "EC-2021-Q64",
+      "EC-2021-Q65"
+    ],
+    "notes": [
+      "Scanned OCR pipeline (1-column) executed.",
+      "Two-section scan split at page region #7: GA=10/10, EC=55/55."
+    ]
+  },
+  "questions": [
+    {
+      "id": "EC-2021-Q01",
+      "number": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nThe current population of a city is 11,02,500. If it has been increasing at the\nrate of 5% per annum, what was its population 2 years ago?",
+      "imageUrl": "/data/images/EC-2021/q01.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q02",
+      "number": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\np and q are positive integers and — + — = 3\n2\np\nq\nthen, —\n3\n7",
+      "imageUrl": "/data/images/EC-2021/q02.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "11\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q03",
+      "number": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.3\nThe least number of squares that must be added so that the line P-Q\nbecomes the line of symmetry is\n4",
+      "imageUrl": "/data/images/EC-2021/q03.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3\nFuture, past",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6\n7\nNostalgia is to anticipation as\nis to\nWhich one of the following options maintains a similar logical relation in the\nabove sentence?\nPresent, past\nPast, future",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Future, present",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q04",
+      "number": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "GATE\nGraduate Aptitude Test in Engineering 2021\n2@21\nOrganising Institute - IIT Bombay\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q04.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q05",
+      "number": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nConsider the following sentences:\n(i)\nI woke up from sleep.\n(ii) I woked up from sleep.\n(iii) I was woken up from sleep.\n(iv) I was wokened up from sleep.\nWhich of the above sentences are grammatically CORRECT?\n(i) and (ii)",
+      "imageUrl": "/data/images/EC-2021/q05.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(i) and (iii)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(ii) and (iii)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(i) and (iv)\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)\nQ. 6 — Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong\nanswer:\n- 2/3).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q06",
+      "number": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.6\nGiven below are two statements and two conclusions.\nStatement 1: All purple are green.\nStatement 2: All black are green.\nConclusion I: Some black are purple.\nConclusion II: No black is purple.\nBased on the above statements and conclusions, which one of the following\noptions is logically CORRECT?\nOnly conclusion I is corect.",
+      "imageUrl": "/data/images/EC-2021/q06.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Only conclusion II is correct.",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "Either conclusion I or II is correct.",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Both conclusion I and II are colTect.",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q07",
+      "number": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "GATE\nGraduate Aptitude Test in Engineering 2021\n2@21\nOrganising Institute - IIT Bombay\nElectronics and Communication Engineering (EC)\nComputers are ubiquitous. They are used to improve efficiency in almost all\nfields from agriculture to space exploration. Artificial intelligence (AI) is\ncurrently a hot topic. AI enables computers to learn, given enough training\ndata. For humans, sitting in front of a computer for long hours can lead to\nhealth issues.\nWhich of the following can be deduced from the above passage?\n(i) Nowadays, computers are present in almost all places.\n(ii) Computers cannot be used for solving problems in engineering.\n(iii) For humans, there are both positive and negative effects of using\ncomputers.\n(iv) Artificial intelligence can be done without data.\n(ii) and (iii)",
+      "imageUrl": "/data/images/EC-2021/q07.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "(ii) and (iv)",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "(i), (iii) and (iv)\n(i) and (iii)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Verbal Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q08",
+      "number": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.8\nConsider a square sheet of side 1 unit. In the first step, it is cut along the\nmain diagonal to get two triangles. In the next step, one of the cut triangles\nis revolved about its short edge to form a solid cone. The volume of the\nresulting cone, in cubic units, is",
+      "imageUrl": "/data/images/EC-2021/q08.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "27T\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "37T",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q09",
+      "number": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.9\n65\nSunday\n55\n50\nSaturday\n60\n35\nFriday\nThursday\n50\nWednesday\n60\nTuesday\n55\nMonday\no\n10\n20\n30\n40\n50\n60\n70\n80\nThe number of minutes spent by two students, X and Y, exercising every day\nin a given week are shown in the bar chart above.\nThe number of days in the given week in which one of the students spent a\nminimum of 10% more than the other student, on a given day, is\n4",
+      "imageUrl": "/data/images/EC-2021/q09.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6\n7\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q10",
+      "number": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.10\nCorners are cut from an equilateral triangle to produce a regular convex\nhexagon as shown in the figure above.\nThe ratio of the area of the regular convex hexagon to the area of the original\nequilateral triangle is",
+      "imageUrl": "/data/images/EC-2021/q10.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "General Aptitude",
+      "topic": "Spatial & Analytical Aptitude",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q11",
+      "number": 1,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.I\nThe vector function F (r) — —X i + y j is defined over a circular arc C\nshown in the figure.\n450\n1\nThe line integral of f c F (r). dr is\n1",
+      "imageUrl": "/data/images/EC-2021/q11.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n4",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1\n6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\n3\nGraduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q12",
+      "number": 2,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.2\nConsider the differential equation given below.\nx\ndx 1 — x2\nThe integrating factor of the differential equation is\n(1- x2)-3/4",
+      "imageUrl": "/data/images/EC-2021/q12.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x2)-3/2\n(1",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "(1",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q13",
+      "number": 3,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.3\nTwo continuous random variables X and Y are related as\nLet and a; denote the variances of X and Y, respectively. The variances\nare related as",
+      "imageUrl": "/data/images/EC-2021/q13.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "25 of",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q14",
+      "number": 4,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.4\nConsider a real-valued base-band signal x(t), band limited to 10 kHz. The\nNyquist rate for the signal y(t) = x(t) x | +1 is\n15 kHz",
+      "imageUrl": "/data/images/EC-2021/q14.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "30 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "60 kHz",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "20 kHz\nGraduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q15",
+      "number": 5,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.5\nConsider two 16-point sequences x[n] and h[n]. Let the linear convolution\nof x[n] and h[n] be denoted by y[n], while z[n] denotes the 16-point inverse\ndiscrete Fourier transform (IDFT) of the product of the 16-point DFTs of\nx[n] and h[n]. The value(s) of k for which z[k] y[k] is/are\nk = O, 1, 2, ...,15",
+      "imageUrl": "/data/images/EC-2021/q15.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "k = 15",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "k = 0 and k 15",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q16",
+      "number": 6,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.6\nA bar of silicon is doped with boron concentration of 1016 cm¯3 and\nassumed to be fully ionized. It is exposed to light such that electron-hole pairs\nare generated throughout the volume of the bar at the rate of 1020 cm 3s I\nIf the recombination lifetime is 100 gs, intrinsic carrier concentration of\nsilicon\nis\n1010 cm¯3 and assuming 100% ionization of boron, then the approximate\nproduct of steady-state electron and hole concentrations due to this light\nexposure is\n1020 cm\n—6\n2 x 1020 cm",
+      "imageUrl": "/data/images/EC-2021/q16.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "1032 cm¯6",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2 X 1032 cm\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q17",
+      "number": 7,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.7\nThe energy band diagram of a p-type semiconductor bar of length L under\nequilibrium condition (i.e., the Fermi energy level EF is constant) is shown in\nthe figure. The valance band Ev is sloped since doping is non-uniform along\nthe bar. The difference between the energy levels of the valence band at the\ntwo edges of the bar is A.\np-type\nIf the charge of an electron is q, then the magnitude of the electric field\ndeveloped inside this semiconductor bar is",
+      "imageUrl": "/data/images/EC-2021/q17.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "qL",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2qL",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2qL\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q18",
+      "number": 8,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.8\nIn the circuit shown in the figure, the transistors MI and M2 are operating in\nsaturation. The channel length modulation coefficients of both the\ntransistors are non-zero. The transconductance of the MOSFETs MI and M2\nare gml and gm2, respectively, and the internal resistance of the MOSFETs\nMI and M2 are rol and roz, respectively.\nDD\nIgnoring the body effect, the ac small signal voltage gain (ÖVout/ÖVin) of the\ncircuit is\n—gm2 (rolllr02 )",
+      "imageUrl": "/data/images/EC-2021/q18.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n¯gm2 —l Ir02\ngm1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "gml(g1m2\n— llr0111r02",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "1\n¯gm2\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q19",
+      "number": 9,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.9\nFor the circuit with an ideal OPAMP shown in the figure, VREF is fixed.\n+12 V\nVIN\nVour\n-12 v\n100 Q\nVREF\nIf VouT = 1 volt for VIN = O. 1 volt and VOUT = 6 volt for VIN = 1 volt, where\nVOUT is measured across RL connected at the output of this OPAMP, the\nvalue of RF/RIN is\n3.285",
+      "imageUrl": "/data/images/EC-2021/q19.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "2.860",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "3.825",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "5.555\nGraduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q20",
+      "number": 10,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.10\nConsider the circuit with an ideal OPAMP shown in the figure.\n+ VCC\nVIN\nVOUT\nVREF\n— VCC\nAssuming IVINI << IVccl and IV\nI << IVccl, the condition at which VOUT\nequals to zero is\nVIN\n0.5\nVIN = 2 V\nREF\nVIN ¯\n— 2 + VREF",
+      "imageUrl": "/data/images/EC-2021/q20.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q21",
+      "number": 11,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.II\nIf\n(1235)x\n— (3033)y, where x and y indicate the bases of the\ncorresponding numbers, then\nx = 7 and y = 5",
+      "imageUrl": "/data/images/EC-2021/q21.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "x 8 and y",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "x 6 and y — 4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "x 9 and y 7\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q22",
+      "number": 12,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.12\nAddressing of a 32K x 16 memory is realized using a single decoder. The\nminimum number of AND gates required for the decoder is\n28",
+      "imageUrl": "/data/images/EC-2021/q22.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "232",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "215\n219",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q23",
+      "number": 13,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.13\nThe block diagram of a feedback control system is shown in the figure.\nx(s)\nY(s)\nY(s)\nThe transfer function — of the system is\nGI G2 -F GIG2H\n1 + GIH",
+      "imageUrl": "/data/images/EC-2021/q23.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "GI +62\nI + GIH -F G2H\nGI + G2\n1 + GIH",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "GI + 62 + GIG2H\n1 + GIH +\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q24",
+      "number": 14,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.14\nThe complete Nyquist plot of the open-loop transfer function G(s)H(s) of a\nfeedback control system is shown in the figure.\n(-1,jo)\nIf G(s)H(s) has one zero in the right-half of the s-plane, the number of poles\nthat the closed-loop system will have in the right-half of the s-plane is\n0",
+      "imageUrl": "/data/images/EC-2021/q24.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "4",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "3\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Control Systems",
+      "topic": "Stability, Frequency Response & State Space",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q25",
+      "number": 15,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "text": "Q.15\nConsider a rectangular coordinate system (x, y, Z) with unit vectors ax, ay,\nand at. A plane wave traveling in the region z > O with electric field vector\nE 10 cos(2 x 108t + ßz)ay is incident normally on the plane at z = O,\nwhere is the phase constant. The region z 2 0 is in free space and the\nregion z < O is filled with a lossless medium (permittivity e to,\npermeability 4go, where eo\n8.85 x 10 12 F/m and\n10-7 Wm). The value of the reflection coefficient is\n1\n3",
+      "imageUrl": "/data/images/EC-2021/q25.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2\n3\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)\nQ.16 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative\nmarks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q26",
+      "number": 16,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "If the vectors (1.0, —1.0, 2. O), (7.(), 3.0, x) and (2.0, 3.0, 1. O) in IR3\nQ.16\nare linearly dependent, the value of x is",
+      "imageUrl": "/data/images/EC-2021/q26.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8.0 to 8.0",
+        "nat": [
+          {
+            "min": 8.0,
+            "max": 8.0
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q27",
+      "number": 17,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.17\nConsider the vector field F ax(4y — CIZ) + ay(4x + 2z) + az(2y + z) in\na rectangular coordinate system (x, y, Z) with unit vectors my, ay, and az. If the\nfield F is irrotational (conservative), then the constant Cl (in integer) is",
+      "imageUrl": "/data/images/EC-2021/q27.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0 to 0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q28",
+      "number": 18,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.18\nConsider the circuit shown in the figure.\nQ\nThe current I flowing through the 7 0 resistor between P and Q (rounded off\nto one decimal place) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q28.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.5 to 0.5",
+        "nat": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q29",
+      "number": 19,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.19\nConsider the circuit shown in the figure.\n6 mA\n2 mA\nThe value of Vo (rounded off to one decimal place) is",
+      "imageUrl": "/data/images/EC-2021/q29.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.0 to 1.0",
+        "nat": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q30",
+      "number": 20,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.20\nAn 8-bit unipolar (all analog output values are positive) digital-to-analog\nconverter (DAC) has a full-scale voltage range from O V to 7.68 V. If the\ndigital input code is 10010110 (the leftmost bit is MSB), then the analog\noutput voltage of the DAC (rounded off to one decimal place) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q30.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4.5 to 4.5",
+        "nat": [
+          {
+            "min": 4.5,
+            "max": 4.5
+          }
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q31",
+      "number": 21,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.21\nThe autocorrelation function Rx(r) of a wide-sense stationary random\nprocess X(t) is shown in the figure.\nRx(T)\n2\n-2\no\n2\nThe average power of X(t) is",
+      "imageUrl": "/data/images/EC-2021/q31.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.0 to 2.0",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q32",
+      "number": 22,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.22\nConsider a carrier signal which is amplitude modulated by a single-tone\nsinusoidal message signal with a modulation index of 50%. If the carrier and\none of the sidebands are suppressed in the modulated signal, the percentage\nof power saved (rounded off to one decimal place) is",
+      "imageUrl": "/data/images/EC-2021/q32.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "94.2 to 94.6",
+        "nat": [
+          {
+            "min": 94.2,
+            "max": 94.6
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q33",
+      "number": 23,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.23\nA speech signal, band limited to 4 kHz, is sampled at 1.25 times the Nyquist\nrate. The speech samples, assumed to be statistically independent and\nuniformly distributed in the range —5 V to +5 V, are subsequently\nquantized in an 8-bit uniform quantizer and then transmitted over a voice-\ngrade A WGN telephone channel. If the ratio of transmitted signal power to\nchannel noise power is 26 dB, the minimum channel bandwidth required to\nensure reliable transmission of the signal with arbitrarily small probability\nof transmission error (rounded off to two decimal places) is",
+      "imageUrl": "/data/images/EC-2021/q33.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9.24 to 9.28",
+        "nat": [
+          {
+            "min": 9.24,
+            "max": 9.28
+          }
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q34",
+      "number": 24,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.24\nA 4 kHz sinusoidal message signal having amplitude 4 V is fed to a delta\nmodulator (DM) operating at a sampling rate of 32 kHz. The minimum step\nsize required to avoid slope overload noise in the DM (rounded off to two\ndecimal places) is",
+      "imageUrl": "/data/images/EC-2021/q34.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.80 to 3.20",
+        "nat": [
+          {
+            "min": 2.8,
+            "max": 3.2
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q35",
+      "number": 25,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "text": "Q.25\nThe refractive indices of the core and cladding of an optical fiber are 1.50\nand 1.48, respectively. The critical propagation angle, which is defined as\nthe maximum angle that the light beam makes with the axis of the optical\nfiber to achieve the total internal reflection, (rounded off to two decimal\nplaces) is\ndegree.\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)\nwrong answer: — 2/3).",
+      "imageUrl": "/data/images/EC-2021/q35.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "9.30 to 9.44",
+        "nat": [
+          {
+            "min": 9.3,
+            "max": 9.44
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q36",
+      "number": 26,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.26\nConsider the integral\nsin(x)\ndx\nx2(x2 + 4)\nc\nwhere C is a counter-clockwise oriented circle defined as lx —\nil 2. The\nvalue of the integral is\n—— sin(2i)\n8\n— sin(2i)\n8",
+      "imageUrl": "/data/images/EC-2021/q36.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "sin(2i)",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "— sin(2i)\n4",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q37",
+      "number": 27,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.27\nA box contains the following three coins.\nI. A fair coin with head on one face and tail on the other face.\nII. A coin with heads on both the faces.\nIII. A coin with tails on both the faces.\nA coin is picked randomly from the box and tossed. Out of the two remaining\ncoins in the box, one coin is then picked randomly and tossed. If the first toss\nresults in a head, the probability of getting a head in the second toss is\n2",
+      "imageUrl": "/data/images/EC-2021/q37.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1\n3\n1",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "2\n3\nGraduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q38",
+      "number": 28,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.28\nThe switch in the circuit in the figure is in position P for a long time and then\nmoved to position Q at time t O.\n5kQ p\n5 ICQ\n20 v\n0.1 mH\nThe value of\ndv(t)\natt=O IS\ndt",
+      "imageUrl": "/data/images/EC-2021/q38.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Graduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q39",
+      "number": 29,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.29\nConsider the two-port network shown in the figure.\n12\nThe admittance parameters, in siemens, are\nYll =\n2,\nY12 Y21\nY22 =\n2",
+      "imageUrl": "/data/images/EC-2021/q39.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "Yll = 1, Y12 = —2, hl\n3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2,\n2\nYli\nY12 Y21\nY22",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Yll\n2,\nY12\nY21\n3",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Network Theory",
+      "topic": "Circuits, Two-Port Networks & Transients",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q40",
+      "number": 30,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.30\nFor an n-channel silicon MOSFET with 10 nm gate oxide thickness, the\nsubstrate sensitivity (DVT/dlVBsl) is found to be 50 mV/V at a substrate\nvoltage\nIVBSI =\n2 V, where VT is the threshold voltage of the MOSFET. Assume\nthat, IVBSI >>\n2@B, where q(9B is the separation between the Fermi energy\nlevel EF and the intrinsic level Ei in the bulk. Parameters given are\nElectron charge (q) 1.6 x 10 19 C\nVacuum permittivity (eo) = 8.85 x 10 12 F/m\nRelative permittivity of silicon (EM) = 12\nRelative permittivity of oxide (e ) 4\nThe doping concentration of the substrate is\n1015\n-3\n7.37 x\ncm",
+      "imageUrl": "/data/images/EC-2021/q40.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "4.37\nx\n1015\ncm\n-3",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "2.37 x\n1015 cm\n-3\n1015 cm",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "9.37 x\n-3\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q41",
+      "number": 31,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.31\nThe propagation delays of the XOR gate, AND gate and multiplexer (MUX)\nin the circuit shown in the figure are 4 ns, 2 ns and 1 ns, respectively.\nMUX\nMUX\n1\n1\ns\nSo\nSo\nIf all the inputs P, Q, R, S and T are applied simultaneously and held\nconstant, the maximum propagation delay of the circuit is\n3 ns",
+      "imageUrl": "/data/images/EC-2021/q41.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "5 ns",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "6 ns",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "Graduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q42",
+      "number": 32,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.32\nThe content of the registers are RI = 25H, R2 = 30H and = 401--1. The\nfollowing machine instructions are executed.\nPUSH{RI}\nPUSH{R2}\nPUSH{R3}\nPOP{RI)\nPOP{R2}\nPOP{R3}\nAfter execution, the content of registers RI, R2, R3 are\nRI\n40H,\nR2 = 30H, R3 25H",
+      "imageUrl": "/data/images/EC-2021/q42.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "RI 25H,\nR2 30H, R3 40H",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "RI 30H,\nR2 = 40H, R3 25H",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "RI 40H,\nR2 25H, R3 30H\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q43",
+      "number": 33,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.33\nThe electrical system shown in the figure converts input source current is (t)\nto output voltage v (t).\nVo (t)\nIF\nCurrent iL (t)\nin the inductor and voltage vc (t) across the capacitor are\ntaken as the state variables, both assumed to be initially equal to zero, i.e.,\niL (0) = 0 and = 0. The system is\ncompletely state controllable as well as completely observable",
+      "imageUrl": "/data/images/EC-2021/q43.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "completely state controllable but not observable",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "completely observable but not state controllable",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "neither state controllable nor observable\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q44",
+      "number": 34,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.34\nA digital transmission system uses a (7, 4) systematic linear Hamming code\nfor transmitting data over a noisy channel. If three of the message-codeword\npairs in this code ( mi ; Ci ), where Ci is the codeword corresponding to the\nmessage mi,\nare known to be (1100; 0101100),\nfollowing is a valid codeword in this code?\n1101001",
+      "imageUrl": "/data/images/EC-2021/q44.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "1011010",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "0001011",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "0110100\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q45",
+      "number": 35,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "text": "Q.35\nThe impedance matching network shown in the figure is to match a lossless\nline having characteristic impedance Zo 50 Q with a load impedance ZL.\nA quarter-wave line having a characteristic impedance ZI 750 is\nconnected to ZL. Two stubs having characteristic impedance of 75 Q each\nare connected to this quarter-wave line. One is a short-circuited (S.C.) stub\nof length O. 251 connected across PQ and the other one is an open-circuited\n(O.C.) stub of length 0.5A connected across RS.\np\n0.251\n0.25\n= 50 Q\n-75 Q\nQ\ns\n0.51\nThe impedance matching is achieved when the real part of ZL is\n112.5 Q",
+      "imageUrl": "/data/images/EC-2021/q45.png",
+      "hasVisual": true,
+      "options": [
+        {
+          "label": "A",
+          "text": "",
+          "imageUrl": null
+        },
+        {
+          "label": "B",
+          "text": "75.0 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "C",
+          "text": "50.0 Q",
+          "imageUrl": null
+        },
+        {
+          "label": "D",
+          "text": "33.3 Q\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)\nQ.36 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative\nmarks).",
+          "imageUrl": null
+        }
+      ],
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q46",
+      "number": 36,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.36\nA real 2 X 2 non-singular matrix A with repeated eigenvalue is given as\nx\n—3.0\n3.0\n4.0\nwhere x is a real positive number. The value of x (rounded off to one decimal\nplace) is",
+      "imageUrl": "/data/images/EC-2021/q46.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10.0 to 10.0",
+        "nat": [
+          {
+            "min": 10.0,
+            "max": 10.0
+          }
+        ]
+      },
+      "subject": "Engineering Mathematics",
+      "topic": "Differential Equations, Complex Analysis & Linear Algebra",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q47",
+      "number": 37,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.37\nFor a vector field D p cos2 tp ap + z2 sin2 tp a, in a cylindrical coordinate\nsystem (p, W, z) with unit vectors a p, ap and az, the net flux of D leaving the\nclosed surface of the cylinder (p 3, 0 z 2) (rounded off to two decimal\nplaces) is",
+      "imageUrl": "/data/images/EC-2021/q47.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "56.50 to 56.60",
+        "nat": [
+          {
+            "min": 56.5,
+            "max": 56.6
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q48",
+      "number": 38,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.38\nIn the circuit shown in the figure, the switch is closed at time t\n0, while\nthe capacitor is initially charged to —5 V (i.e., vc(O) = —S V)\n250 Q\n0.6\nThe time after which the voltage across the capacitor becomes zero (rounded\noff to three decimal places) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q48.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.132 to 0.146",
+        "nat": [
+          {
+            "min": 0.132,
+            "max": 0.146
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q49",
+      "number": 39,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.39\nThe exponential Fourier series representation of a continuous-time periodic\nsignal x(t) is defined as\nx(t) —\nak ejkoot\nwhere is the fundamental angular frequency of x(t) and the coefficients\nof the series are ak. The following information is given about x(t) and ak.\nI. x(t) is real and even, having a fundamental period of 6\nII. The average value of x(t) is 2\n111. ak\nThe average power of the signal x(t) (rounded off to one decimal place)\nis",
+      "imageUrl": "/data/images/EC-2021/q49.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "31.9 to 32.1",
+        "nat": [
+          {
+            "min": 31.9,
+            "max": 32.1
+          }
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q50",
+      "number": 40,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.40\nFor a unit step input u[n], a discrete-time LTI system produces an output\nsignal ( 2ö[n -F 1] + ö[n] + ö[n — 1] ). Let y[n] be the output of the system\nu[n]). The value of y[0] is\nfor an input",
+      "imageUrl": "/data/images/EC-2021/q50.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.0 to 0.0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q51",
+      "number": 41,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.41\nConsider the signals x[n] 2n I + 21 and y[n] = 2¯n+2 + 1],\nwhere u[n] is the unit step sequence. Let X(ejü') and Y(ejO) be the discrete-\ntime Fourier transform of x[n] and y[n], respectively. The value of the\nintegral\nx(ej0) Y(e-j0) do\n(rounded off to one decimal place) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q51.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "7.9 to 8.1",
+        "nat": [
+          {
+            "min": 7.9,
+            "max": 8.1
+          }
+        ]
+      },
+      "subject": "Signals & Systems",
+      "topic": "LTI Systems, Transforms & Sampling",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q52",
+      "number": 42,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.42\nA silicon P-N junction is shown in the figure. The doping in the P region is\n5 x 1016 cm-3 and doping in the N region is IO x 1016 cm-3. The parameters\ngiven are\nBuilt-in voltage (d)bi) = 0.8 V\nElectron charge (q) = 1.6 x 10¯19 C\nVacuum permittivity (ED = 8.85 X 10 12 F/m\nRelative permittivity of silicon (EM) = 12\n1.2 11m\nThe magnitude of reverse bias voltage that would completely deplete one of\nthe two regions (P or N) prior to the other (rounded off to one decimal place)\nis",
+      "imageUrl": "/data/images/EC-2021/q52.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "8.1 to 8.4",
+        "nat": [
+          {
+            "min": 8.1,
+            "max": 8.4
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q53",
+      "number": 43,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.43\nAn asymmetrical periodic pulse train Vin of 10 V amplitude with on-time\nTON 1 ms and off-time TOFF = 1 gs is applied to the circuit shown in the\nfigure. The diode DI is ideal.\n20 nF\n500 kQ\n111\nThe difference between the maximum voltage and minimum voltage of the\noutput waveform vo (in integer) is\nGraduate Aptitude Test in Engineering 2021\n2@21\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q53.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "10 to 10",
+        "nat": [
+          {
+            "min": 10.0,
+            "max": 10.0
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q54",
+      "number": 44,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.44\nFor the transistor MI in the circuit shown in the figure, gnCox 100 gA/V2\nand (W/ L) 10, where is the mobility of electron, Cox is the oxide\ncapacitance per unit area, W is the width and L is the length.\nVDD-3V\nRD 20 kQ\nour\nGS\nThe channel length modulation coefficient is ignored. If the gate-to-source\nvoltage v GS is 1 V to keep the transistor at the edge of saturation, then the\nthreshold voltage of the transistor (rounded off to one decimal place)\nis\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q54.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.5 to 0.5",
+        "nat": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q55",
+      "number": 45,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.45\nA circuit with an ideal OPAMP is shown in the figure. A pulse VIN of 20 ms\nduration is applied to the input. The capacitors are initially uncharged.\n10kS2\nt=20ms 1 gF\n+12 v\nVIN\nVOUT\n- 12 v\nThe output voltage VOUT of this circuit at t —\n0+ (in integer) is",
+      "imageUrl": "/data/images/EC-2021/q55.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "-12 to -12",
+        "nat": [
+          {
+            "min": -12.0,
+            "max": -12.0
+          }
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q56",
+      "number": 46,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.46\nThe propagation delay of the exclusive-OR (XOR) gate in the circuit in the\nfigure is 3 ns. The propagation delay of all the flip-flops is assumed to be\nzero. The clock (Clk) frequency provided to the circuit is 500 MHz.\nQ2\nQI\nDI\nClk\nStarting from the initial value of the flip-flop outputs Q2QIQo 1 1 1 with\nD2 1, the minimum number of triggering clock edges after which the flip-\nflop outputs Q2QIQo becomes 1 0 0 (in integer) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q56.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5 to 5",
+        "nat": [
+          {
+            "min": 5.0,
+            "max": 5.0
+          }
+        ]
+      },
+      "subject": "Analog & Digital Circuits",
+      "topic": "Digital Logic & Data Converters",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q57",
+      "number": 47,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.47\nThe circuit in the figure contains a current source driving a load hming an\ninductor and a resistor in series, with a shunt capacitor across the load. The\nammeter is assumed to have zero resistance. The switch is closed at time\nAmmeter\nSwitch\nLoad\nCurrent\nIO mHl\nSource\nShunt\n100 pF\nCapacitor\nInitially, when the switch is open, the capacitor is discharged and the\nammeter reads zero ampere. After the switch is closed, the ammeter reading\nkeeps fluctuating for some time till it settles to a final steady value. The\nmaximum ammeter reading that one will observe after the switch is closed\n(rounded off to two decimal places) is\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q57.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.40 to 1.50",
+        "nat": [
+          {
+            "min": 1.4,
+            "max": 1.5
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q58",
+      "number": 48,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.48\nA unity feedback system that uses proportional-integral (PI) control is\nshown in the figure.\n2\nx(s)\nY(s)\nS3 4S2 2\nThe stability of the overall system is controlled by tuning the PI control\nparameters Kp and Kr. The maximum value of Kl that can be chosen so as\nto keep the overall system stable or, in the worst case, marginally stable\n(rounded off to three decimal places) is",
+      "imageUrl": "/data/images/EC-2021/q58.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3.125 to 3.125",
+        "nat": [
+          {
+            "min": 3.125,
+            "max": 3.125
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q59",
+      "number": 49,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.49\nA sinusoidal message signal having root mean square value of 4 V and\nfrequency of 1 kHz is fed to a phase modulator with phase deviation constant\n2 rad/volt. If the carrier signal is c(t) 2 cos(2T106t), the maximum\ninstantaneous frequency of the phase modulated signal (rounded off to one\ndecimal place) is",
+      "imageUrl": "/data/images/EC-2021/q59.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1011310.0 to 1011320.0",
+        "nat": [
+          {
+            "min": 1011310.0,
+            "max": 1011320.0
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q60",
+      "number": 50,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.50\nConsider a superheterodyne receiver tuned to 600 kHz. If the local oscillator\nfeeds a 1000 kHz signal to the mixer, the image frequency (in integer)\nis",
+      "imageUrl": "/data/images/EC-2021/q60.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1400 to 1400",
+        "nat": [
+          {
+            "min": 1400.0,
+            "max": 1400.0
+          }
+        ]
+      },
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q61",
+      "number": 51,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.51\nIn a high school having equal number of boy students and girl students, 75%\nof the students study Science and the remaining 25% students study\nCommerce. Commerce students are two times more likely to be a boy than\nare Science students. The amount of information gained in knowing that a\nrandomly selected girl student studies Commerce (rounded off to three\ndecimal places) is\nbits.\n2@21\nGraduate Aptitude Test in Engineering 2021\nElectronics and Communication Engineering (EC)",
+      "imageUrl": "/data/images/EC-2021/q61.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3.320 to 3.325",
+        "nat": [
+          {
+            "min": 3.32,
+            "max": 3.325
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "General Electronics & Comm.",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q62",
+      "number": 52,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.52\nA message signal having peak-to-peak value of 2 V, root mean square value\nof 0.1 V and bandwidth of 5 kHz is sampled and fed to a pulse code\nmodulation (PCM) system that uses a uniform quantizer. The PCM output\nis transmitted over a channel that can support a maximum transmission rate\nof 50 kbps. Assuming that the quantization error is uniformly distributed,\nthe maximum signal to quantization noise ratio that can be obtained by the\nPCM system (rounded off to two decimal places) is",
+      "imageUrl": "/data/images/EC-2021/q62.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "30.00 to 34.00",
+        "nat": [
+          {
+            "min": 30.0,
+            "max": 34.0
+          }
+        ]
+      },
+      "subject": "Communications",
+      "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q63",
+      "number": 53,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.53\nConsider a polar non-return to zero (NRZ) waveform, using +2 V and —2\nV for representing binary '1' and '0' respectively, is transmitted in the\npresence of additive zero-mean white Gaussian noise with variance O. 4 V2.\nIf the a priori probability of transmission of a binary '1' is 0.4, the optimum\nthreshold voltage for a maximum a posteriori (MAP) receiver (rounded off to\ntwo decimal places) is",
+      "imageUrl": "/data/images/EC-2021/q63.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.03 to 0.05",
+        "nat": [
+          {
+            "min": 0.03,
+            "max": 0.05
+          }
+        ]
+      },
+      "subject": "Electronic Devices",
+      "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q64",
+      "number": 54,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.54\nA standard air-filled rectangular waveguide with dimensions a 8 cm,\nb 4 cm, operates at 3.4 GHz. For the dominant mode of wave\npropagation, the phase velocity of the signal is v . The value (rounded off to\ntwo decimal places) of vp/c, where c denotes the velocity of light, is",
+      "imageUrl": "/data/images/EC-2021/q64.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.15 to 1.25",
+        "nat": [
+          {
+            "min": 1.15,
+            "max": 1.25
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    },
+    {
+      "id": "EC-2021-Q65",
+      "number": 55,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "text": "Q.55\nAn antenna with a directive gain of 6 dB is radiating a total power of 16 kW.\nThe amplitude of the electric field in free space at a distance of 8 km from\nthe antenna in the direction of 6 dB gain (rounded off to three decimalplaces)\nis\nVim.\nEND OF THE QUESTION PAPER",
+      "imageUrl": "/data/images/EC-2021/q65.png",
+      "hasVisual": true,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.224 to 0.264",
+        "nat": [
+          {
+            "min": 0.224,
+            "max": 0.264
+          }
+        ]
+      },
+      "subject": "Electromagnetics",
+      "topic": "Transmission Lines, Waveguides & EM Waves",
+      "autoTagged": true,
+      "parseConfidence": 0.58,
+      "confidenceReasons": [
+        "scanned_ocr_cropped"
+      ]
+    }
+  ]
+}
