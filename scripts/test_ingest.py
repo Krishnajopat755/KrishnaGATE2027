@@ -19,6 +19,8 @@ def test_parse_key_value_variants() -> None:
     assert parse_key_value("MCQ", "B") == {"isMTA": False, "raw": "B", "mcq": ["B"]}
     assert parse_key_value("MCQ", "C OR D") == {"isMTA": False, "raw": "C OR D", "mcq": ["C", "D"]}
     assert parse_key_value("MCQ", "MTA") == {"isMTA": True, "raw": "MTA"}
+    assert parse_key_value("MCQ", "MTA*") == {"isMTA": True, "raw": "MTA"}
+    assert parse_key_value("NAT", "MTA*") == {"isMTA": True, "raw": "MTA"}
     assert parse_key_value("MCQ", "Mark to all") == {"isMTA": True, "raw": "MTA"}
 
     assert parse_key_value("MSQ", "A;B;C") == {"isMTA": False, "raw": "A;B;C", "msq": [["A", "B", "C"]]}
@@ -110,14 +112,19 @@ def test_paper_catalog_and_verified_keys() -> None:
     assert len(specs) == 90
     ids = [s.paper_id for s in specs]
     assert len(set(ids)) == 90
-    assert sum(1 for s in specs if s.ak_path is not None) == 58
-    assert sum(1 for s in specs if s.ak_path is None) == 32
+    assert sum(1 for s in specs if s.ak_path is not None) == 68
+    assert sum(1 for s in specs if s.ak_path is None) == 22
 
     for rel, code, page_range, key_mode, pid in (
         ("CS GATE KEYS/Key2011.pdf", "A", None, "auto", "CS-2011"),
         ("CS GATE KEYS/2014Key_CS_01.pdf", "A", None, "auto", "CS-2014-S1"),
         ("CS GATE KEYS/2015CS_S05_compressed.pdf", "A", None, "2015_response", "CS-2015-S1"),
         ("CS GATE KEYS/GATE-CS-2020-Official-Keys.pdf", "A", None, "auto", "CS-2020"),
+        ("EC GATE papers/EC_keys 2022.pdf", "A", None, "auto", "EC-2022"),
+        ("EC GATE papers/EC_Keys 2025.pdf", "A", None, "auto", "EC-2025"),
+        ("EC GATE papers/EC_Keys 2026.pdf", "A", None, "auto", "EC-2026"),
+        ("EE GATE papers/EE_Keys 2025.pdf", "A", None, "auto", "EE-2025"),
+        ("EE GATE papers/EE_Keys 2026.pdf", "A", None, "auto", "EE-2026"),
         ("EC GATE papers/EC2015.pdf", "A", (0, 25), "2015_response", "EC-2015-S1"),
         ("EE GATE papers/EE1-2017.pdf", "A", (25, 27), "auto", "EE-2017-S1"),
         ("EC GATE papers/EC2021.pdf", "A", (36, 39), "verified_rows", "EC-2021"),
@@ -129,4 +136,7 @@ def test_paper_catalog_and_verified_keys() -> None:
                 str(ak), stream, booklet_code=code, page_range=page_range, key_mode=key_mode, paper_id=pid
             )
             assert len(rows) == 65
-            assert all(r.answer for r in rows)
+            assert all(
+                r.answer.get("isMTA") or r.answer.get("mcq") or r.answer.get("msq") or r.answer.get("nat")
+                for r in rows
+            )

@@ -4,8 +4,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import re
-from verified_scanned_keys import VERIFIED_KEY_TABLES
-
 from typing import Any
 
 import numpy as np
@@ -43,7 +41,7 @@ def parse_key_value(q_type: str, key_text: str) -> dict[str, Any]:
     raw = re.sub(r"\s+", " ", (key_text or "").strip())
     upper = raw.upper()
 
-    if upper == "MTA" or re.search(r"\bMARKS?\s+TO\s+ALL\b", upper):
+    if upper.rstrip("*") == "MTA" or re.search(r"\bMARKS?\s+TO\s+ALL\b", upper):
         return {"isMTA": True, "raw": "MTA"}
 
     qt = q_type.upper().strip()
@@ -99,7 +97,7 @@ def _infer_type_from_key_text(key_str: str) -> str:
     clean = (key_str or "").strip().upper()
     if clean in {"A", "B", "C", "D"}:
         return "MCQ"
-    if clean == "MTA" or re.search(r"\bMARKS?\s+TO\s+ALL\b", clean):
+    if clean.rstrip("*") == "MTA" or re.search(r"\bMARKS?\s+TO\s+ALL\b", clean):
         return "MCQ"
     if re.match(r"^[A-D](?:\s+OR\s+[A-D])+$", clean):
         return "MCQ"

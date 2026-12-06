@@ -2081,7 +2081,7 @@ def rebuild_manifest_and_report(output_data_dir: Path) -> str:
         "## Folder Pairing Audit",
         f"- Total ingested papers across DA, CS, IT, EC, EE: **{len(manifest_entries)}** (**{keyed_total}** matched with verified answer keys; **{unkeyed_total}** Save-Only unkeyed papers).",
         "- CS/DA folder: 28 QP+Key pairs matched across `CS GATE papers/` + `CS GATE KEYS/` + `papers/`; 10 historical CS/IT (2004–2010) in Save-Only mode; `DAFinalAnswerKey.pdf` remains unmatched (no DA 2024 QP PDF present).",
-        "- EC/EE folders: Multi-session compendiums (2014–2016) and embedded trailing key papers (2012, 2017–2021) paired cleanly; `2022–2026`, `2013` (Session 1 / Code A), and `2007–2011` scans added in Save-Only mode.",
+        "- EC/EE folders: Separate key PDFs (2022–2026), embedded trailing key papers (2012, 2017–2021), and multi-session compendiums (2014–2016) paired cleanly (40 keyed papers across EC/EE); `2013` (Session 1 / Code A) and `2007–2011` scans remain in Save-Only mode.",
         "- Unreadable file skipped: `EC GATE papers/EC1-2017.pdf` (corrupt non-PDF byte stream, no PDF `/Root` object).",
     ]
     report_lines.extend(orphan_note)

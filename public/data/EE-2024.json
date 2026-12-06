@@ -4,8 +4,8 @@
   "paperName": "Electrical Engineering",
   "year": 2024,
   "setLabel": null,
-  "hasAnswerKey": false,
-  "session": "",
+  "hasAnswerKey": true,
+  "session": "8",
   "totalMarks": 100,
   "questionCount": 65,
   "sections": [
@@ -14,36 +14,14 @@
   ],
   "verification": {
     "questionCount": 65,
-    "answerKeyCount": 0,
-    "matchedCount": 0,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
     "ocrUsedCount": 0,
     "lowConfidenceIds": [
       "EE-2024-Q02",
-      "EE-2024-Q32",
-      "EE-2024-Q33",
-      "EE-2024-Q34",
-      "EE-2024-Q35",
-      "EE-2024-Q48",
-      "EE-2024-Q49",
-      "EE-2024-Q50",
-      "EE-2024-Q51",
-      "EE-2024-Q52",
-      "EE-2024-Q54",
-      "EE-2024-Q55",
-      "EE-2024-Q56",
-      "EE-2024-Q57",
-      "EE-2024-Q58",
-      "EE-2024-Q59",
-      "EE-2024-Q60",
-      "EE-2024-Q61",
-      "EE-2024-Q62",
-      "EE-2024-Q63",
-      "EE-2024-Q64",
-      "EE-2024-Q65"
+      "EE-2024-Q16"
     ],
-    "notes": [
-      "Digital unkeyed pipeline extracted 65 questions."
-    ]
+    "notes": []
   },
   "questions": [
     {
@@ -77,7 +55,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Verbal Aptitude",
       "autoTagged": true,
@@ -117,7 +101,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -158,7 +148,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -198,7 +194,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -238,7 +240,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -278,7 +286,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -318,7 +332,10 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -358,7 +375,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -398,7 +421,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -438,7 +467,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -478,7 +513,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -518,7 +559,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -558,7 +605,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -598,7 +651,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Network Theory",
       "topic": "Circuits, Two-Port Networks & Transients",
       "autoTagged": true,
@@ -638,7 +697,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -659,12 +724,12 @@
       "options": [
         {
           "label": "A",
-          "text": "−  Re(s)  ",
+          "text": "",
           "imageUrl": null
         },
         {
           "label": "B",
-          "text": "Re(s) 10",
+          "text": "",
           "imageUrl": null
         },
         {
@@ -678,13 +743,20 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
-      "parseConfidence": 0.82,
+      "parseConfidence": 0.64,
       "confidenceReasons": [
-        "embedded_figure_or_table"
+        "embedded_figure_or_table",
+        "missing_option_text_image_required"
       ]
     },
     {
@@ -718,7 +790,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
@@ -758,7 +836,10 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
@@ -798,7 +879,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "Load Flow, Fault Analysis & Stability",
       "autoTagged": true,
@@ -838,7 +925,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
@@ -878,7 +971,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -918,7 +1017,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Network Theory",
       "topic": "Circuits, Two-Port Networks & Transients",
       "autoTagged": true,
@@ -958,7 +1063,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
@@ -998,7 +1109,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -1038,7 +1155,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -1078,7 +1201,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -1118,7 +1247,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Power Electronics",
       "topic": "Converters, Rectifiers & Inverters",
       "autoTagged": true,
@@ -1158,7 +1293,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Power Electronics",
       "topic": "Converters, Rectifiers & Inverters",
       "autoTagged": true,
@@ -1171,7 +1312,7 @@
       "id": "EE-2024-Q29",
       "number": 29,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Let X be a discrete random variable that is uniformly distributed over the set\n{−10, −9, ⋯ , 0, ⋯ , 9, 10}. Which of the following random variables is/are\nuniformly distributed?",
       "imageUrl": "/data/images/EE-2024/q29.png",
@@ -1198,7 +1339,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B; D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
@@ -1211,7 +1361,7 @@
       "id": "EE-2024-Q30",
       "number": 30,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Which of the following complex functions is/are analytic on the complex plane?",
       "imageUrl": "/data/images/EE-2024/q30.png",
@@ -1238,7 +1388,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "msq": [
+          [
+            "D"
+          ]
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1251,204 +1409,138 @@
       "id": "EE-2024-Q31",
       "number": 31,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "Consider the complex function f(z) = cos z + ez2. The coefficient of z5 in the\nTaylor series expansion of  f(z) about the origin is ______ (rounded off to 1\ndecimal place).",
       "imageUrl": "/data/images/EE-2024/q31.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.0 to 0.0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EE-2024-Q32",
       "number": 32,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "1 2 2\nThe sum of the eigenvalues of the matrix A= [ ]  is ______ (rounded off to the\n3 4\nnearest integer).",
       "imageUrl": "/data/images/EE-2024/q32.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "29 to 29",
+        "nat": [
+          {
+            "min": 29.0,
+            "max": 29.0
+          }
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q33",
       "number": 33,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
-      "text": "Let X ()  be the Fourier transform of the signal\nx(t) = e−t4 cos t,        − ∞ < t < ∞.\nThe value of the derivative of X () at = 0 is _______ (rounded off to 1 decimal\nplace).",
+      "text": "Let   be the Fourier transform of the signal\nx(t) = e−t4 cos t,        − ∞ < t < ∞.\nThe value of the derivative of  at = 0 is _______ (rounded off to 1 decimal\nplace).",
       "imageUrl": "/data/images/EE-2024/q33.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.0 to 0.0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q34",
       "number": 34,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "The incremental cost curves of two generators (Gen A and Gen B) in a plant\nsupplying a common load are shown in the figure. If the incremental cost of\nsupplying the common load is Rs. 7400 per MWh, then the common load in MW is\n_______ (rounded off to the nearest integer).\n13000\n12000\n)\nh 11000\nW\nM\n.s/ 10000\nR\n(\nt\ns\no 9000\nc\nl\na\nt\nne 8000\nm\ne\nr\ncn 7000\nI\n6000\n5000\n0 20 40 60 80 100 120 140 160\nGeneration (MW)",
       "imageUrl": "/data/images/EE-2024/q34.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "35 to 35",
+        "nat": [
+          {
+            "min": 35.0,
+            "max": 35.0
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q35",
       "number": 35,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "A forced commutated thyristorized step-down chopper is shown in the figure.\nNeglect the ON-state drop across the power devices. Assume that the capacitor is\ninitially charged to 50 V with the polarity shown in the figure. The load current (IL)\ncan be assumed to be constant at 10 A. Initially, ThM is ON and ThA is OFF. The\nturn-off time available to ThM in microseconds, when ThA is triggered, is_________\n(rounded off to the nearest integer).\nThM\nIL = 10 A\n+\n10 𝜇F\n−\n+ L\n50 V  Constant\n−\nCurrent\nLoad\nThA",
       "imageUrl": "/data/images/EE-2024/q35.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "50 to 50",
+        "nat": [
+          {
+            "min": 50.0,
+            "max": 50.0
+          }
+        ]
+      },
       "subject": "Power Electronics",
       "topic": "Converters, Rectifiers & Inverters",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
@@ -1482,7 +1574,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1522,7 +1620,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1562,7 +1666,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -1602,7 +1712,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -1642,7 +1758,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
@@ -1682,7 +1804,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1722,7 +1850,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
@@ -1735,7 +1869,7 @@
       "id": "EE-2024-Q43",
       "number": 43,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Let f(t) be a real-valued function whose second derivative is positive for\n−∞ < t < ∞. Which of the following statements is/are always true?",
       "imageUrl": "/data/images/EE-2024/q43.png",
@@ -1762,7 +1896,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "msq": [
+          [
+            "B"
+          ]
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1775,7 +1917,7 @@
       "id": "EE-2024-Q44",
       "number": 44,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Consider the function f(t) = (max(0, t))2 for −∞ < t < ∞,  where max(a, b)\ndenotes the maximum of a and b. Which of the following statements is/are true?",
       "imageUrl": "/data/images/EE-2024/q44.png",
@@ -1802,7 +1944,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "msq": [
+          [
+            "B"
+          ]
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1815,7 +1965,7 @@
       "id": "EE-2024-Q45",
       "number": 45,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Which of the following differential equations is/are nonlinear?",
       "imageUrl": "/data/images/EE-2024/q45.png",
@@ -1842,7 +1992,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B; D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
@@ -1855,7 +2014,7 @@
       "id": "EE-2024-Q46",
       "number": 46,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "For a two-phase network, the phase voltages Vp and Vq are to be expressed in terms\nVp V𝛼\nof sequence voltages V𝛼 and V𝛽 as [ ] = S [ ].  The possible option(s) for matrix\nVq V𝛽\nS is/are",
       "imageUrl": "/data/images/EE-2024/q46.png",
@@ -1882,7 +2041,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A; D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
@@ -1895,7 +2063,7 @@
       "id": "EE-2024-Q47",
       "number": 47,
       "section": "EE",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Which of the following options is/are correct for the Automatic Generation Control\n(AGC) and Automatic Voltage Regulator (AVR) installed with synchronous\ngenerators?",
       "imageUrl": "/data/images/EE-2024/q47.png",
@@ -1922,7 +2090,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B; D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
@@ -1935,737 +2112,502 @@
       "id": "EE-2024-Q48",
       "number": 48,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Two passive two-port networks P and Q are connected as shown in the figure. The\n40 Ω 60 Ω\nimpedance matrix of network P is ZP = [ ]. The admittance matrix of\n80 Ω 100 Ω\n5 S −2.5 S\nnetwork Q is YQ = [ ]. Let the ABCD matrix of the two-port\n−2.5 S 1 S\n𝛼 𝛽\nnetwork R in the figure be [ ]. The value of 𝛽 in Ω is _____________ (rounded\n𝛾 𝛿\noff to 2 decimal places).\nTwo-port Two-port\nnetwork network\nP Q\nTwo-port network R",
       "imageUrl": "/data/images/EE-2024/q48.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "-19.90 to -19.70",
+        "nat": [
+          {
+            "min": -19.9,
+            "max": -19.7
+          }
+        ]
+      },
       "subject": "Network Theory",
       "topic": "Circuits, Two-Port Networks & Transients",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q49",
       "number": 49,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "For the circuit shown in the figure, the source frequency is 5000 rad/sec. The\nmutual inductance between the magnetically coupled inductors is 5 mH with their\nself inductances being 125 mH and 1 mH. The Thevenin’s impedance, Ztℎ,\nbetween the terminals P and Q in Ω is _________ (rounded off to 2 decimal places).\n4 Ω 2 Ω\nZs\nP\n50 𝜇F\nSource Ztℎ 4 Ω 125 mH\n1 mH\nQ\n5 mH",
       "imageUrl": "/data/images/EE-2024/q49.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "5.32 to 5.34",
+        "nat": [
+          {
+            "min": 5.32,
+            "max": 5.34
+          }
+        ]
+      },
       "subject": "Network Theory",
       "topic": "Circuits, Two-Port Networks & Transients",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q50",
       "number": 50,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
-      "text": "In the circuit shown, Z1 = 50∠ − 90° Ω and Z2 = 200∠ − 30° Ω. It is supplied by\na three phase 400 V source with the phase sequence being R-Y-B. Assume the watt\nmeters W1 and W2 to be ideal. The magnitude of the difference between the readings\nof W1 and W2 in watts is ___________ (rounded off to 2 decimal places).\ncc _ W\n+ 1\nR\npc _\n+\nZ1 Z2\npc +\nB _\nW2 cc _\n+\nY",
+      "text": "In the circuit shown, Z1 = 50∠ − 90° Ω and Z2 = 200∠ − 30° Ω. It is supplied by\na three phase 400 V source with the phase sequence being R-Y-B. Assume the watt\nmeters W1 and W2 to be ideal. The magnitude of the difference between the readings\nof W1 and W2 in watts is ___________ (rounded off to 2 decimal places).\nW 1\nR\nZ1 Z2\n+\nB _\nW2\nY",
       "imageUrl": "/data/images/EE-2024/q50.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "692 to 693",
+        "nat": [
+          {
+            "min": 692.0,
+            "max": 693.0
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q51",
       "number": 51,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "In the (x, y, z) coordinate system, three point-charges Q, Q, and 𝛼Q are located in\nfree space at (−1,0, 0), (1, 0, 0), and (0, −1, 0), respectively. The value of 𝛼 for the\nelectric field to be zero at (0, 0.5, 0) is ______________ (rounded off to 1 decimal\nplace).",
       "imageUrl": "/data/images/EE-2024/q51.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "-1.7 to -1.5",
+        "nat": [
+          {
+            "min": -1.7,
+            "max": -1.5
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q52",
       "number": 52,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "The given equation represents a magnetic field strength H̅(r, 𝜃, 𝜙) in the spherical\ncoordinate system, in free space. Here, r̂ and 𝜃̂ represent the unit vectors along r\nand 𝜃, respectively. The value of  P in the equation should be ____________\n(rounded off to the nearest integer).\n1\nH̅(r, 𝜃, 𝜙) = (r̂P cos 𝜃 + 𝜃̂ sin 𝜃)\nr3",
       "imageUrl": "/data/images/EE-2024/q52.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2 to 2",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q53",
       "number": 53,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "If the energy of a continuous-time signal x(t) is E and the energy of the signal\n2x(2t − 1) is cE, then c is _____ (rounded off to 1 decimal place).",
       "imageUrl": "/data/images/EE-2024/q53.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.0 to 2.0",
+        "nat": [
+          {
+            "min": 2.0,
+            "max": 2.0
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EE-2024-Q54",
       "number": 54,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A 3-phase star connected slip ring induction motor has the following parameters\nreferred to the stator:\nR = 3 Ω, X = 2 Ω, X′ = 2 Ω, R′ = 2.5 Ω\ns s r r\nThe per phase stator to rotor effective turns ratio is 3:1. The rotor winding is also\nstar connected. The magnetizing reactance and core loss of the motor can be\nneglected. To have maximum torque at starting, the value of the extra resistance in\nohms (referred to the rotor side) to be connected in series with each phase of the\nrotor winding is _________ (rounded off to 2 decimal places).",
       "imageUrl": "/data/images/EE-2024/q54.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.26 to 0.29",
+        "nat": [
+          {
+            "min": 0.26,
+            "max": 0.29
+          }
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q55",
       "number": 55,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A 5 kW, 220 V DC shunt motor has 0.5 Ω armature resistance including brushes.\nThe motor draws a no-load current of 3 A. The field current is constant at 1 A.\nAssuming that the core and rotational losses are constant and independent of the\nload, the current (in amperes) drawn by the motor while delivering the rated load,\nfor the best possible efficiency, is ________ (rounded off to 2 decimal places).",
       "imageUrl": "/data/images/EE-2024/q55.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "27.19 to 27.39",
+        "nat": [
+          {
+            "min": 27.19,
+            "max": 27.39
+          }
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q56",
       "number": 56,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "The single line diagram of a lossless system is shown in the figure. The system is\noperating in steady-state at a stable equilibrium point with the power output of the\ngenerator being Pmax sin 𝛿, where 𝛿 is the load angle and the mechanical power\ninput is 0.5Pmax. A fault occurs on line 2 such that the power output of the generator\nis less than 0.5Pmax during the fault. After the fault is cleared by opening line 2, the\npower output of the generator is {Pmax/√2} sin 𝛿. If the critical fault clearing angle\nis 𝜋/2 radians, the accelerating area on the power angle curve is ______ times Pmax\n(rounded off to 2 decimal places).\nLine 1\nLine 2\nGenerator Infinite\nbus bus",
       "imageUrl": "/data/images/EE-2024/q56.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.10 to 0.12",
+        "nat": [
+          {
+            "min": 0.1,
+            "max": 0.12
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q57",
       "number": 57,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Consider the closed-loop system shown in the figure with\nK(s2 − 2s + 2)\nG(s) = .\n(s2 + 2s + 5)\nThe root locus for the closed-loop system is to be drawn for 0 ≤ K < ∞. The angle\nof departure (between 0° and 360°) of the root locus branch drawn from the pole\n(−1 + j2), in degrees, is _________________ (rounded off to the nearest integer).\nR(s) + C(s)\nG(s)\n_",
       "imageUrl": "/data/images/EE-2024/q57.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "4 to 8",
+        "nat": [
+          {
+            "min": 4.0,
+            "max": 8.0
+          }
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q58",
       "number": 58,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Consider the stable closed-loop system shown in the figure. The asymptotic Bode\nmagnitude plot of G(s) has a constant slope of −20 dB/decade at least till\n100 rad/sec with the gain crossover frequency being 10 rad/sec. The asymptotic\nBode phase plot remains constant at −90° at least till 𝜔 = 10 rad/sec.  The steady-\nstate error of the closed-loop system for a unit ramp input is ______________\n(rounded off to 2 decimal places).\nR(s) + C(s)\nG(s)\n_",
       "imageUrl": "/data/images/EE-2024/q58.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.09 to 0.11",
+        "nat": [
+          {
+            "min": 0.09,
+            "max": 0.11
+          }
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q59",
       "number": 59,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Consider the stable closed-loop system shown in the figure. The magnitude and\nphase values of the frequency response of G(s) are given in the table. The value of\nthe gain KI (> 0) for a 50° phase margin is _______ (rounded off to 2 decimal\nplaces).\n𝜔 in rad/sec Magnitude in dB Phase in degrees\n0.5 −7 −40\n1.0 −10 −80\n2.0 −18 −130\n10.0 −40 −200\nR(s) + C(s)\nKI\nG(s)\ns\n_",
       "imageUrl": "/data/images/EE-2024/q59.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.11 to 1.13",
+        "nat": [
+          {
+            "min": 1.11,
+            "max": 1.13
+          }
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q60",
       "number": 60,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "In the given circuit, the diodes are ideal. The current I through the diode D1 in\nmilliamperes is ___________ (rounded off to two decimal places).\n+10 V +3 V\n1 kΩ D1 I\nD2\n1 kΩ\n1 kΩ 1 kΩ",
       "imageUrl": "/data/images/EE-2024/q60.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "1.64 to 1.70",
+        "nat": [
+          {
+            "min": 1.64,
+            "max": 1.7
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q61",
       "number": 61,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
-      "text": "A difference amplifier is shown in the figure. Assume the op-amp to be ideal. The\nCMRR (in dB) of the difference amplifier is _________ (rounded off to 2 decimal\nplaces).\n10.5 kΩ 101 kΩ\n+\nvin1\n_ _\n9.5 kΩ +\n+ v\n_o\n+\nv  101.5 kΩ\nin2 _",
+      "text": "A difference amplifier is shown in the figure. Assume the op-amp to be ideal. The\nCMRR (in dB) of the difference amplifier is _________ (rounded off to 2 decimal\nplaces).\n10.5 kΩ 101 kΩ\nvin1\n9.5 kΩ\nvo\nv  101.5 kΩ\nin2",
       "imageUrl": "/data/images/EE-2024/q61.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "39.50 to 41.50",
+        "nat": [
+          {
+            "min": 39.5,
+            "max": 41.5
+          }
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q62",
       "number": 62,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A single-phase half-controlled bridge converter supplies an inductive load with\nripple free load current. The triggering angle of the converter is 60°. The ratio of\nthe rms value of the fundamental component of the input current to the rms value\nof the total input current of the bridge is _________ (rounded off to 3 decimal\nplaces).",
       "imageUrl": "/data/images/EE-2024/q62.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.940 to 0.970",
+        "nat": [
+          {
+            "min": 0.94,
+            "max": 0.97
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q63",
       "number": 63,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A single-phase full bridge voltage source inverter (VSI) feeds a purely inductive\nload. The inverter output voltage is a square wave in 180° conduction mode. The\nfundamental frequency of the output voltage is 50 Hz. If the DC input voltage of\nthe inverter is 100 V and the value of the load inductance is 20 mH, the peak-to-\npeak load current in amperes is _________ (rounded off to the nearest integer).",
       "imageUrl": "/data/images/EE-2024/q63.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "50 to 50",
+        "nat": [
+          {
+            "min": 50.0,
+            "max": 50.0
+          }
+        ]
+      },
       "subject": "Power Electronics",
       "topic": "Converters, Rectifiers & Inverters",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q64",
       "number": 64,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
-      "text": "In the DC-DC converter shown in the figure, the current through the inductor is\ncontinuous. The switching frequency is 500 Hz. The voltage (Vo) across the load is\nassumed to be constant and ripple free. The peak inductor current in amperes is\n_________ (rounded off to the nearest integer).\nL = 2 mH\nIi Io\n+ +\nV = 20 V _ S Vo = 40 V _ 10 Ω\ni",
+      "text": "In the DC-DC converter shown in the figure, the current through the inductor is\ncontinuous. The switching frequency is 500 Hz. The voltage (Vo) across the load is\nassumed to be constant and ripple free. The peak inductor current in amperes is\n_________ (rounded off to the nearest integer).\nL = 2 mH\nIi Io\nS V = 40 V 10 Ω\nVi = 20 V o",
       "imageUrl": "/data/images/EE-2024/q64.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "13 to 13",
+        "nat": [
+          {
+            "min": 13.0,
+            "max": 13.0
+          }
+        ]
+      },
       "subject": "Power Systems",
       "topic": "General Electrical Engineering",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EE-2024-Q65",
       "number": 65,
       "section": "EE",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A single-phase full-controlled thyristor converter bridge is used for regenerative\nbraking of a separately excited DC motor with the following specifications:\nRated armature voltage 210 V\nRated armature current 10 A\nRated speed 1200 rpm\nArmature resistance 1 Ω\nInput to the converter bridge 240 V at 50 Hz\nThe armature of the DC motor is fed from the\nfull-controlled bridge and the field current is kept\nconstant.\nAssume that the motor is running at 600 rpm and the armature terminals of the\nmotor are suitably reversed for regenerative braking. If the armature current of the\nmotor is to be maintained at the rated value, the triggering angle of the converter\nbridge in degrees should be ____________ (rounded off to 2 decimal places).",
       "imageUrl": "/data/images/EE-2024/q65.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "113.00 to 116.00",
+        "nat": [
+          {
+            "min": 113.0,
+            "max": 116.0
+          }
+        ]
+      },
       "subject": "Electrical Machines",
       "topic": "Transformers, Induction, Synchronous & DC Machines",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     }
   ]

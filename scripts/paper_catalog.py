@@ -83,7 +83,7 @@ _VERIFIED_ENTRIES: list[tuple[str, str, int, str | None, str, str | None, str, s
 
 # EC GATE papers/ (20 readable files -> 28 papers; EC1-2017.pdf is corrupt / unreadable)
 # and EE GATE papers/ (21 readable files -> 26 papers).
-# Columns: (paper_id, paper, year, set_label, rel_folder, filename, ak_same_pdf?, qp_pages, ak_pages, layout_hint, key_mode, qp_guard, ak_guard)
+# Columns: (paper_id, paper, year, set_label, rel_folder, filename, ak_filename, qp_pages, ak_pages, layout_hint, key_mode, qp_guard, ak_guard)
 _ECEE_ENTRIES: list[
     tuple[
         str,
@@ -92,7 +92,7 @@ _ECEE_ENTRIES: list[
         str | None,
         str,
         str,
-        bool,
+        str | None,
         tuple[int, int] | None,
         tuple[int, int] | None,
         str,
@@ -102,60 +102,60 @@ _ECEE_ENTRIES: list[
     ]
 ] = [
     # --- EC ---
-    ("EC-2026", "EC", 2026, None, "EC GATE papers", "EC 2026.pdf", False, None, None, "auto", "auto", "Electronics & Communication", ""),
-    ("EC-2025", "EC", 2025, None, "EC GATE papers", "EC2025.pdf", False, None, None, "auto", "auto", "Electronics and Communication", ""),
-    ("EC-2024", "EC", 2024, None, "EC GATE papers", "EC2024.pdf", False, None, None, "auto", "auto", "Electronics and Communication", ""),
-    ("EC-2023", "EC", 2023, None, "EC GATE papers", "EC2023.pdf", False, None, None, "auto", "auto", "Electronics and Communication", ""),
-    ("EC-2022", "EC", 2022, None, "EC GATE papers", "EC2022.pdf", False, None, None, "auto", "auto", "GATE 2022", ""),
-    ("EC-2021", "EC", 2021, "Session 4", "EC GATE papers", "EC2021.pdf", True, (0, 36), (36, 39), "two_sec_scan", "verified_rows", "", ""),
-    ("EC-2020", "EC", 2020, None, "EC GATE papers", "EC2020.pdf", True, (0, 18), (18, 20), "hybrid_markers", "auto", "GATE 2020", "GATE 2020"),
-    ("EC-2019", "EC", 2019, None, "EC GATE papers", "EC2019.pdf", True, (0, 28), (28, 31), "two_sec_scan", "verified_rows", "", ""),
-    ("EC-2018", "EC", 2018, "GA Set-5", "EC GATE papers", "EC2018.pdf", True, (0, 20), (20, 23), "auto", "auto", "Set-5", "Q.No."),
-    ("EC-2017-S2", "EC", 2017, "Set 2", "EC GATE papers", "EC2-2017.pdf", True, (0, 30), (30, 32), "hybrid_markers", "auto", "session 2", "EC-2"),
-    ("EC-2016-S1", "EC", 2016, "Set 1", "EC GATE papers", "EC2016.pdf", True, (0, 19), (19, 21), "auto", "auto", "Set-1", "EC-1"),
-    ("EC-2016-S2", "EC", 2016, "Set 2", "EC GATE papers", "EC2016.pdf", True, (21, 38), (38, 40), "auto", "auto", "Set-3", "EC-2"),
-    ("EC-2016-S3", "EC", 2016, "Set 3", "EC GATE papers", "EC2016.pdf", True, (40, 62), (62, 64), "auto", "auto", "Set-4", "EC-3"),
-    ("EC-2015-S1", "EC", 2015, "Session 1", "EC GATE papers", "EC2015.pdf", True, (0, 25), (0, 25), "response_2015", "2015_response", "SESSION", "SESSION"),
-    ("EC-2015-S2", "EC", 2015, "Session 2", "EC GATE papers", "EC2015.pdf", True, (25, 52), (25, 52), "response_2015", "2015_response", "SESSION", "SESSION"),
-    ("EC-2015-S3", "EC", 2015, "Session 3", "EC GATE papers", "EC2015.pdf", True, (52, 77), (52, 77), "response_2015", "2015_response", "SESSION", "SESSION"),
-    ("EC-2014-S1", "EC", 2014, "Set 1 (Session 1)", "EC GATE papers", "EC2014.pdf", True, (0, 18), (18, 19), "auto", "auto", "SESSION", "Answer Keys for EC"),
-    ("EC-2014-S2", "EC", 2014, "Set 2 (Session 2)", "EC GATE papers", "EC2014.pdf", True, (19, 38), (38, 39), "auto", "auto", "SESSION", "Answer Keys for EC"),
-    ("EC-2014-S3", "EC", 2014, "Set 3 (Session 3)", "EC GATE papers", "EC2014.pdf", True, (39, 61), (61, 62), "auto", "auto", "SESSION", "Answer Keys for EC"),
-    ("EC-2014-S4", "EC", 2014, "Set 4 (Session 4)", "EC GATE papers", "EC2014.pdf", True, (62, 82), (82, 83), "auto", "auto", "SESSION", "Answer Keys for EC"),
-    ("EC-2013", "EC", 2013, "Code A", "EC GATE papers", "EC2013.pdf", False, (0, 19), None, "auto", "auto", "SESSION", ""),
-    ("EC-2012", "EC", 2012, "Code A", "EC GATE papers", "EC2012.pdf", True, (0, 14), (14, 16), "auto", "auto", "Booklet Code", "Answer Key"),
-    ("EC-2011", "EC", 2011, "Code A", "EC GATE papers", "EC2011.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EC-2010", "EC", 2010, None, "EC GATE papers", "EC2010.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EC-2009", "EC", 2009, None, "EC GATE papers", "EC2009.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EC-2008", "EC", 2008, None, "EC GATE papers", "EC2008.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EC-2007", "EC", 2007, None, "EC GATE papers", "EC2007.pdf", False, None, None, "auto", "auto", "", ""),
+    ("EC-2026", "EC", 2026, None, "EC GATE papers", "EC 2026.pdf", "EC_Keys 2026.pdf", None, None, "auto", "auto", "Electronics & Communication", "Electronics & Communication Engineering (EC)"),
+    ("EC-2025", "EC", 2025, None, "EC GATE papers", "EC2025.pdf", "EC_Keys 2025.pdf", None, None, "auto", "auto", "Electronics and Communication", "Electronics and Communication Engineering (EC)"),
+    ("EC-2024", "EC", 2024, None, "EC GATE papers", "EC2024.pdf", "EC_keys 2024.pdf", None, None, "auto", "auto", "Electronics and Communication", "Electronics & Communication Engineering (EC)"),
+    ("EC-2023", "EC", 2023, None, "EC GATE papers", "EC2023.pdf", "EC_keys 2023.pdf", None, None, "auto", "auto", "Electronics and Communication", "GATE 2023 Electronics and Communication Engineering (EC)"),
+    ("EC-2022", "EC", 2022, None, "EC GATE papers", "EC2022.pdf", "EC_keys 2022.pdf", None, None, "auto", "auto", "GATE 2022", "MCQ EC"),
+    ("EC-2021", "EC", 2021, "Session 4", "EC GATE papers", "EC2021.pdf", "EC2021.pdf", (0, 36), (36, 39), "two_sec_scan", "verified_rows", "", ""),
+    ("EC-2020", "EC", 2020, None, "EC GATE papers", "EC2020.pdf", "EC2020.pdf", (0, 18), (18, 20), "hybrid_markers", "auto", "GATE 2020", "GATE 2020"),
+    ("EC-2019", "EC", 2019, None, "EC GATE papers", "EC2019.pdf", "EC2019.pdf", (0, 28), (28, 31), "two_sec_scan", "verified_rows", "", ""),
+    ("EC-2018", "EC", 2018, "GA Set-5", "EC GATE papers", "EC2018.pdf", "EC2018.pdf", (0, 20), (20, 23), "auto", "auto", "Set-5", "Q.No."),
+    ("EC-2017-S2", "EC", 2017, "Set 2", "EC GATE papers", "EC2-2017.pdf", "EC2-2017.pdf", (0, 30), (30, 32), "hybrid_markers", "auto", "session 2", "EC-2"),
+    ("EC-2016-S1", "EC", 2016, "Set 1", "EC GATE papers", "EC2016.pdf", "EC2016.pdf", (0, 19), (19, 21), "auto", "auto", "Set-1", "EC-1"),
+    ("EC-2016-S2", "EC", 2016, "Set 2", "EC GATE papers", "EC2016.pdf", "EC2016.pdf", (21, 38), (38, 40), "auto", "auto", "Set-3", "EC-2"),
+    ("EC-2016-S3", "EC", 2016, "Set 3", "EC GATE papers", "EC2016.pdf", "EC2016.pdf", (40, 62), (62, 64), "auto", "auto", "Set-4", "EC-3"),
+    ("EC-2015-S1", "EC", 2015, "Session 1", "EC GATE papers", "EC2015.pdf", "EC2015.pdf", (0, 25), (0, 25), "response_2015", "2015_response", "SESSION", "SESSION"),
+    ("EC-2015-S2", "EC", 2015, "Session 2", "EC GATE papers", "EC2015.pdf", "EC2015.pdf", (25, 52), (25, 52), "response_2015", "2015_response", "SESSION", "SESSION"),
+    ("EC-2015-S3", "EC", 2015, "Session 3", "EC GATE papers", "EC2015.pdf", "EC2015.pdf", (52, 77), (52, 77), "response_2015", "2015_response", "SESSION", "SESSION"),
+    ("EC-2014-S1", "EC", 2014, "Set 1 (Session 1)", "EC GATE papers", "EC2014.pdf", "EC2014.pdf", (0, 18), (18, 19), "auto", "auto", "SESSION", "Answer Keys for EC"),
+    ("EC-2014-S2", "EC", 2014, "Set 2 (Session 2)", "EC GATE papers", "EC2014.pdf", "EC2014.pdf", (19, 38), (38, 39), "auto", "auto", "SESSION", "Answer Keys for EC"),
+    ("EC-2014-S3", "EC", 2014, "Set 3 (Session 3)", "EC GATE papers", "EC2014.pdf", "EC2014.pdf", (39, 61), (61, 62), "auto", "auto", "SESSION", "Answer Keys for EC"),
+    ("EC-2014-S4", "EC", 2014, "Set 4 (Session 4)", "EC GATE papers", "EC2014.pdf", "EC2014.pdf", (62, 82), (82, 83), "auto", "auto", "SESSION", "Answer Keys for EC"),
+    ("EC-2013", "EC", 2013, "Code A", "EC GATE papers", "EC2013.pdf", None, (0, 19), None, "auto", "auto", "SESSION", ""),
+    ("EC-2012", "EC", 2012, "Code A", "EC GATE papers", "EC2012.pdf", "EC2012.pdf", (0, 14), (14, 16), "auto", "auto", "Booklet Code", "Answer Key"),
+    ("EC-2011", "EC", 2011, "Code A", "EC GATE papers", "EC2011.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EC-2010", "EC", 2010, None, "EC GATE papers", "EC2010.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EC-2009", "EC", 2009, None, "EC GATE papers", "EC2009.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EC-2008", "EC", 2008, None, "EC GATE papers", "EC2008.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EC-2007", "EC", 2007, None, "EC GATE papers", "EC2007.pdf", None, None, None, "auto", "auto", "", ""),
 
     # --- EE ---
-    ("EE-2026", "EE", 2026, None, "EE GATE papers", "EE 2026.pdf", False, None, None, "auto", "auto", "Electrical Engineering", ""),
-    ("EE-2025", "EE", 2025, None, "EE GATE papers", "EE2025.pdf", False, (0, 45), None, "auto", "auto", "Electrical Engineering", ""),
-    ("EE-2024", "EE", 2024, None, "EE GATE papers", "EE2024.pdf", False, None, None, "auto", "auto", "Electrical Engineering", ""),
-    ("EE-2023", "EE", 2023, None, "EE GATE papers", "EE2023.pdf", False, None, None, "auto", "auto", "Electrical Engineering", ""),
-    ("EE-2022", "EE", 2022, None, "EE GATE papers", "EE2022.pdf", False, None, None, "auto", "auto", "GATE 2022", ""),
-    ("EE-2021", "EE", 2021, "Session 3", "EE GATE papers", "EE2021.pdf", True, (0, 30), (30, 33), "two_sec_scan", "verified_rows", "", ""),
-    ("EE-2020", "EE", 2020, None, "EE GATE papers", "EE2020.pdf", True, (0, 18), (18, 20), "hybrid_markers", "auto", "GATE 2020", "GATE 2020"),
-    ("EE-2019", "EE", 2019, None, "EE GATE papers", "EE2019.pdf", True, (0, 13), (13, 16), "two_sec_scan", "verified_rows", "", ""),
-    ("EE-2018", "EE", 2018, "GA Set-6", "EE GATE papers", "EE2018.pdf", True, (0, 17), (17, 20), "auto", "auto", "Set-6", "Q.No."),
-    ("EE-2017-S1", "EE", 2017, "Set 1", "EE GATE papers", "EE1-2017.pdf", True, (0, 25), (25, 27), "hybrid_markers", "auto", "Session 1", "EE-1"),
-    ("EE-2017-S2", "EE", 2017, "Set 2", "EE GATE papers", "EE2-2017.pdf", True, (0, 24), (24, 26), "hybrid_markers", "auto", "session 2", "EE-2"),
-    ("EE-2016-S1", "EE", 2016, "Set 1", "EE GATE papers", "EE2016.pdf", True, (0, 18), (18, 20), "auto", "auto", "Set-6", "EE-1"),
-    ("EE-2016-S2", "EE", 2016, "Set 2", "EE GATE papers", "EE2016.pdf", True, (20, 35), (35, 37), "auto", "auto", "Set-8", "EE-2"),
-    ("EE-2015-S1", "EE", 2015, "Session 1", "EE GATE papers", "EE2015.pdf", True, (0, 28), (0, 28), "response_2015", "2015_response", "SESSION", "SESSION"),
-    ("EE-2015-S2", "EE", 2015, "Session 2", "EE GATE papers", "EE2015.pdf", True, (28, 57), (28, 57), "response_2015", "2015_response", "SESSION", "SESSION"),
-    ("EE-2014-S1", "EE", 2014, "Set 1 (Session 1)", "EE GATE papers", "EE2014.pdf", True, (0, 22), (22, 23), "auto", "auto", "SESSION", "Answer Keys for EE"),
-    ("EE-2014-S2", "EE", 2014, "Set 2 (Session 2)", "EE GATE papers", "EE2014.pdf", True, (23, 41), (41, 42), "auto", "auto", "SESSION", "Answer Keys for EE"),
-    ("EE-2014-S3", "EE", 2014, "Set 3 (Session 3)", "EE GATE papers", "EE2014.pdf", True, (42, 64), (64, 65), "auto", "auto", "SESSION", "Answer Keys for EE"),
-    ("EE-2013", "EE", 2013, "Code A", "EE GATE papers", "EE2013.pdf", False, (0, 17), None, "auto", "auto", "SESSION", ""),
-    ("EE-2012", "EE", 2012, "Code A", "EE GATE papers", "EE2012.pdf", True, (0, 14), (14, 16), "auto", "auto", "Booklet Code", "Answer Key"),
-    ("EE-2011", "EE", 2011, "Code A", "EE GATE papers", "EE2011.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EE-2010", "EE", 2010, None, "EE GATE papers", "EE2010.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EE-2009", "EE", 2009, None, "EE GATE papers", "EE2009.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EE-2008", "EE", 2008, None, "EE GATE papers", "EE2008.pdf", False, None, None, "auto", "auto", "", ""),
-    ("EE-2007", "EE", 2007, None, "EE GATE papers", "EE2007.pdf", False, None, None, "auto", "auto", "", ""),
+    ("EE-2026", "EE", 2026, None, "EE GATE papers", "EE 2026.pdf", "EE_Keys 2026.pdf", None, None, "auto", "auto", "Electrical Engineering", "Electrical Engineering (EE)"),
+    ("EE-2025", "EE", 2025, None, "EE GATE papers", "EE2025.pdf", "EE_Keys 2025.pdf", (0, 45), None, "auto", "auto", "Electrical Engineering", "Electrical Engineering (EE)"),
+    ("EE-2024", "EE", 2024, None, "EE GATE papers", "EE2024.pdf", "EE_keys 2024.pdf", None, None, "auto", "auto", "Electrical Engineering", "Electrical Engineering (EE)"),
+    ("EE-2023", "EE", 2023, None, "EE GATE papers", "EE2023.pdf", "EE_keys 2023.pdf", None, None, "auto", "auto", "Electrical Engineering", "GATE 2023 Electrical Engineering (EE)"),
+    ("EE-2022", "EE", 2022, None, "EE GATE papers", "EE2022.pdf", "EE_keys 2022.pdf", None, None, "auto", "auto", "GATE 2022", "MCQ EE"),
+    ("EE-2021", "EE", 2021, "Session 3", "EE GATE papers", "EE2021.pdf", "EE2021.pdf", (0, 30), (30, 33), "two_sec_scan", "verified_rows", "", ""),
+    ("EE-2020", "EE", 2020, None, "EE GATE papers", "EE2020.pdf", "EE2020.pdf", (0, 18), (18, 20), "hybrid_markers", "auto", "GATE 2020", "GATE 2020"),
+    ("EE-2019", "EE", 2019, None, "EE GATE papers", "EE2019.pdf", "EE2019.pdf", (0, 13), (13, 16), "two_sec_scan", "verified_rows", "", ""),
+    ("EE-2018", "EE", 2018, "GA Set-6", "EE GATE papers", "EE2018.pdf", "EE2018.pdf", (0, 17), (17, 20), "auto", "auto", "Set-6", "Q.No."),
+    ("EE-2017-S1", "EE", 2017, "Set 1", "EE GATE papers", "EE1-2017.pdf", "EE1-2017.pdf", (0, 25), (25, 27), "hybrid_markers", "auto", "Session 1", "EE-1"),
+    ("EE-2017-S2", "EE", 2017, "Set 2", "EE GATE papers", "EE2-2017.pdf", "EE2-2017.pdf", (0, 24), (24, 26), "hybrid_markers", "auto", "session 2", "EE-2"),
+    ("EE-2016-S1", "EE", 2016, "Set 1", "EE GATE papers", "EE2016.pdf", "EE2016.pdf", (0, 18), (18, 20), "auto", "auto", "Set-6", "EE-1"),
+    ("EE-2016-S2", "EE", 2016, "Set 2", "EE GATE papers", "EE2016.pdf", "EE2016.pdf", (20, 35), (35, 37), "auto", "auto", "Set-8", "EE-2"),
+    ("EE-2015-S1", "EE", 2015, "Session 1", "EE GATE papers", "EE2015.pdf", "EE2015.pdf", (0, 28), (0, 28), "response_2015", "2015_response", "SESSION", "SESSION"),
+    ("EE-2015-S2", "EE", 2015, "Session 2", "EE GATE papers", "EE2015.pdf", "EE2015.pdf", (28, 57), (28, 57), "response_2015", "2015_response", "SESSION", "SESSION"),
+    ("EE-2014-S1", "EE", 2014, "Set 1 (Session 1)", "EE GATE papers", "EE2014.pdf", "EE2014.pdf", (0, 22), (22, 23), "auto", "auto", "SESSION", "Answer Keys for EE"),
+    ("EE-2014-S2", "EE", 2014, "Set 2 (Session 2)", "EE GATE papers", "EE2014.pdf", "EE2014.pdf", (23, 41), (41, 42), "auto", "auto", "SESSION", "Answer Keys for EE"),
+    ("EE-2014-S3", "EE", 2014, "Set 3 (Session 3)", "EE GATE papers", "EE2014.pdf", "EE2014.pdf", (42, 64), (64, 65), "auto", "auto", "SESSION", "Answer Keys for EE"),
+    ("EE-2013", "EE", 2013, "Code A", "EE GATE papers", "EE2013.pdf", None, (0, 17), None, "auto", "auto", "SESSION", ""),
+    ("EE-2012", "EE", 2012, "Code A", "EE GATE papers", "EE2012.pdf", "EE2012.pdf", (0, 14), (14, 16), "auto", "auto", "Booklet Code", "Answer Key"),
+    ("EE-2011", "EE", 2011, "Code A", "EE GATE papers", "EE2011.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EE-2010", "EE", 2010, None, "EE GATE papers", "EE2010.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EE-2009", "EE", 2009, None, "EE GATE papers", "EE2009.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EE-2008", "EE", 2008, None, "EE GATE papers", "EE2008.pdf", None, None, None, "auto", "auto", "", ""),
+    ("EE-2007", "EE", 2007, None, "EE GATE papers", "EE2007.pdf", None, None, None, "auto", "auto", "", ""),
 ]
 
 
@@ -203,7 +203,7 @@ def discover_all_sources(
         set_label,
         rel_dir,
         fname,
-        has_embedded_key,
+        ak_fname,
         qp_pgs,
         ak_pgs,
         hint,
@@ -214,7 +214,11 @@ def discover_all_sources(
         qp_path = root_dir / rel_dir / fname
         if not qp_path.exists():
             continue
-        ak_path = qp_path if has_embedded_key else None
+        ak_path = (root_dir / rel_dir / ak_fname) if ak_fname else None
+        if ak_path and not ak_path.exists():
+            raise FileNotFoundError(
+                f"Expected matched answer key {ak_path} for {qp_path}, but file is missing!"
+            )
         specs.append(
             PaperSourceSpec(
                 paper_id=pid,

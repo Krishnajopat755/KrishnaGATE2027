@@ -1,6 +1,6 @@
 # GATE Paper Ingestion Verification Report
 
-Generated: 2026-12-05T10:48:10.245520+00:00
+Generated: 2026-12-06T12:59:26.875336+00:00
 
 | Paper ID | Stream | Year | Set / Code | Key Status | Questions Parsed | Answer Keys | Matched | Marks | Low Confidence (< 0.75) |
 | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -61,11 +61,11 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 | EC-2019 | EC | 2019 | — | Matched | 65 | 65 | 65 | 100 | 65 |
 | EC-2020 | EC | 2020 | — | Matched | 65 | 65 | 65 | 100 | 65 |
 | EC-2021 | EC | 2021 | Session 4 | Matched | 65 | 65 | 65 | 100 | 65 |
-| EC-2022 | EC | 2022 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 49 |
-| EC-2023 | EC | 2023 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 10 |
-| EC-2024 | EC | 2024 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 17 |
-| EC-2025 | EC | 2025 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 8 |
-| EC-2026 | EC | 2026 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 9 |
+| EC-2022 | EC | 2022 | — | Matched | 65 | 65 | 65 | 100 | 44 |
+| EC-2023 | EC | 2023 | — | Matched | 65 | 65 | 65 | 100 | 5 |
+| EC-2024 | EC | 2024 | — | Matched | 65 | 65 | 65 | 100 | 11 |
+| EC-2025 | EC | 2025 | — | Matched | 65 | 65 | 65 | 100 | 3 |
+| EC-2026 | EC | 2026 | — | Matched | 65 | 65 | 65 | 100 | 1 |
 | EE-2007 | EE | 2007 | — | No Key (Save-Only) | 83 | 0 | 0 | 146 | 83 |
 | EE-2008 | EE | 2008 | — | No Key (Save-Only) | 79 | 0 | 0 | 143 | 79 |
 | EE-2009 | EE | 2009 | — | No Key (Save-Only) | 59 | 0 | 0 | 99 | 59 |
@@ -86,19 +86,19 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 | EE-2019 | EE | 2019 | — | Matched | 65 | 65 | 65 | 100 | 65 |
 | EE-2020 | EE | 2020 | — | Matched | 65 | 65 | 65 | 100 | 65 |
 | EE-2021 | EE | 2021 | Session 3 | Matched | 65 | 65 | 65 | 100 | 65 |
-| EE-2022 | EE | 2022 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 38 |
-| EE-2023 | EE | 2023 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 16 |
-| EE-2024 | EE | 2024 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 22 |
-| EE-2025 | EE | 2025 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 32 |
-| EE-2026 | EE | 2026 | — | No Key (Save-Only) | 65 | 0 | 0 | 100 | 6 |
+| EE-2022 | EE | 2022 | — | Matched | 65 | 65 | 65 | 100 | 33 |
+| EE-2023 | EE | 2023 | — | Matched | 65 | 65 | 65 | 100 | 3 |
+| EE-2024 | EE | 2024 | — | Matched | 65 | 65 | 65 | 100 | 2 |
+| EE-2025 | EE | 2025 | — | Matched | 65 | 65 | 65 | 100 | 21 |
+| EE-2026 | EE | 2026 | — | Matched | 65 | 65 | 65 | 100 | 2 |
 | IT-2006 | IT | 2006 | — | No Key (Save-Only) | 68 | 0 | 0 | 126 | 68 |
 | IT-2007 | IT | 2007 | — | No Key (Save-Only) | 74 | 0 | 0 | 135 | 74 |
 | IT-2008 | IT | 2008 | — | No Key (Save-Only) | 65 | 0 | 0 | 117 | 65 |
 
 ## Folder Pairing Audit
-- Total ingested papers across DA, CS, IT, EC, EE: **90** (**58** matched with verified answer keys; **32** Save-Only unkeyed papers).
+- Total ingested papers across DA, CS, IT, EC, EE: **90** (**68** matched with verified answer keys; **22** Save-Only unkeyed papers).
 - CS/DA folder: 28 QP+Key pairs matched across `CS GATE papers/` + `CS GATE KEYS/` + `papers/`; 10 historical CS/IT (2004–2010) in Save-Only mode; `DAFinalAnswerKey.pdf` remains unmatched (no DA 2024 QP PDF present).
-- EC/EE folders: Multi-session compendiums (2014–2016) and embedded trailing key papers (2012, 2017–2021) paired cleanly; `2022–2026`, `2013` (Session 1 / Code A), and `2007–2011` scans added in Save-Only mode.
+- EC/EE folders: Separate key PDFs (2022–2026), embedded trailing key papers (2012, 2017–2021), and multi-session compendiums (2014–2016) paired cleanly (40 keyed papers across EC/EE); `2013` (Session 1 / Code A) and `2007–2011` scans remain in Save-Only mode.
 - Unreadable file skipped: `EC GATE papers/EC1-2017.pdf` (corrupt non-PDF byte stream, no PDF `/Root` object).
 
 ## Low-Confidence Summary
@@ -832,7 +832,7 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 - **EC-2021-Q14** (Q.4, EC, MCQ, conf=0.58): scanned_ocr_cropped
 - **EC-2021-Q15** (Q.5, EC, MCQ, conf=0.58): scanned_ocr_cropped
 - ... and 50 more (review in Fix Data).
-### EC-2022 (49 items)
+### EC-2022 (44 items)
 - **EC-2022-Q08** (Q.8, GA, MCQ, conf=0.6): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EC-2022-Q11** (Q.11, EC, MCQ, conf=0.52): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EC-2022-Q12** (Q.12, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
@@ -845,57 +845,34 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 - **EC-2022-Q20** (Q.20, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EC-2022-Q22** (Q.22, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EC-2022-Q23** (Q.23, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
-- **EC-2022-Q25** (Q.25, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
-- **EC-2022-Q26** (Q.26, EC, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
-- **EC-2022-Q28** (Q.28, EC, MCQ, conf=0.52): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
-- ... and 34 more (review in Fix Data).
-### EC-2023 (10 items)
-- **EC-2023-Q32** (Q.32, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q33** (Q.33, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q34** (Q.34, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q35** (Q.35, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q55** (Q.55, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q57** (Q.57, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q58** (Q.58, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q63** (Q.63, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q64** (Q.64, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2023-Q65** (Q.65, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-### EC-2024 (17 items)
+- **EC-2022-Q25** (Q.25, EC, MSQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
+- **EC-2022-Q26** (Q.26, EC, MSQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
+- **EC-2022-Q28** (Q.28, EC, MSQ, conf=0.52): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
+- ... and 29 more (review in Fix Data).
+### EC-2023 (5 items)
+- **EC-2023-Q07** (Q.7, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2023-Q19** (Q.19, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2023-Q30** (Q.30, EC, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2023-Q40** (Q.40, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2023-Q54** (Q.54, EC, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+### EC-2024 (11 items)
 - **EC-2024-Q09** (Q.9, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q11** (Q.11, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q13** (Q.13, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q14** (Q.14, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q20** (Q.20, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
 - **EC-2024-Q22** (Q.22, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q27** (Q.27, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q29** (Q.29, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q30** (Q.30, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q31** (Q.31, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q32** (Q.32, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q33** (Q.33, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q35** (Q.35, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q57** (Q.57, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q58** (Q.58, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q59** (Q.59, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q60** (Q.60, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q61** (Q.61, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2024-Q62** (Q.62, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- ... and 2 more (review in Fix Data).
-### EC-2025 (8 items)
+- **EC-2024-Q37** (Q.37, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q39** (Q.39, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q45** (Q.45, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q51** (Q.51, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2024-Q55** (Q.55, EC, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+### EC-2025 (3 items)
 - **EC-2025-Q15** (Q.15, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q34** (Q.34, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q35** (Q.35, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q56** (Q.56, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q57** (Q.57, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q61** (Q.61, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q62** (Q.62, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2025-Q65** (Q.65, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-### EC-2026 (9 items)
+- **EC-2025-Q56** (Q.56, EC, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EC-2025-Q57** (Q.57, EC, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+### EC-2026 (1 items)
 - **EC-2026-Q03** (Q.3, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q30** (Q.30, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q31** (Q.31, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q35** (Q.35, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q59** (Q.59, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q60** (Q.60, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q61** (Q.61, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q62** (Q.62, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EC-2026-Q65** (Q.65, EC, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
 ### EE-2007 (83 items)
 - **EE-2007-Q01** (Q.1, EE, MCQ, conf=0.55): unkeyed_scanned_ocr
 - **EE-2007-Q02** (Q.2, EE, MCQ, conf=0.55): unkeyed_scanned_ocr
@@ -1215,7 +1192,7 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 - **EE-2021-Q14** (Q.4, EE, MCQ, conf=0.58): scanned_ocr_cropped
 - **EE-2021-Q15** (Q.5, EE, MCQ, conf=0.58): scanned_ocr_cropped
 - ... and 50 more (review in Fix Data).
-### EE-2022 (38 items)
+### EE-2022 (33 items)
 - **EE-2022-Q10** (Q.10, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
 - **EE-2022-Q11** (Q.11, EE, MCQ, conf=0.57): stacked_or_special_math, unresolved_pdf_glyphs
 - **EE-2022-Q16** (Q.16, EE, MCQ, conf=0.44): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
@@ -1226,70 +1203,39 @@ Generated: 2026-12-05T10:48:10.245520+00:00
 - **EE-2022-Q21** (Q.21, EE, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EE-2022-Q23** (Q.23, EE, MCQ, conf=0.57): stacked_or_special_math, unresolved_pdf_glyphs
 - **EE-2022-Q25** (Q.25, EE, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
-- **EE-2022-Q28** (Q.28, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2022-Q31** (Q.31, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2022-Q33** (Q.33, EE, MCQ, conf=0.39): stacked_or_special_math, unresolved_pdf_glyphs, missing_option_text_image_required
-- **EE-2022-Q34** (Q.34, EE, MCQ, conf=0.34): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs, missing_option_text_image_required
+- **EE-2022-Q33** (Q.33, EE, NAT, conf=0.57): stacked_or_special_math, unresolved_pdf_glyphs
+- **EE-2022-Q34** (Q.34, EE, NAT, conf=0.52): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
 - **EE-2022-Q36** (Q.36, EE, MCQ, conf=0.13): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs, multi_page_split, missing_option_text_image_required
-- ... and 23 more (review in Fix Data).
-### EE-2023 (16 items)
+- **EE-2022-Q37** (Q.37, EE, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
+- **EE-2022-Q38** (Q.38, EE, MCQ, conf=0.43): embedded_figure_or_table, stacked_or_special_math, unresolved_pdf_glyphs
+- ... and 18 more (review in Fix Data).
+### EE-2023 (3 items)
+- **EE-2023-Q07** (Q.7, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
 - **EE-2023-Q10** (Q.10, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
-- **EE-2023-Q29** (Q.29, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q31** (Q.31, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q32** (Q.32, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q51** (Q.51, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q52** (Q.52, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q53** (Q.53, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q54** (Q.54, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q55** (Q.55, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q56** (Q.56, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q58** (Q.58, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q59** (Q.59, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q60** (Q.60, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q61** (Q.61, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2023-Q62** (Q.62, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- ... and 1 more (review in Fix Data).
-### EE-2024 (22 items)
+- **EE-2023-Q26** (Q.26, EE, MSQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+### EE-2024 (2 items)
 - **EE-2024-Q02** (Q.2, GA, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q32** (Q.32, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q33** (Q.33, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q34** (Q.34, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q35** (Q.35, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q48** (Q.48, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q49** (Q.49, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q50** (Q.50, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q51** (Q.51, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q52** (Q.52, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q54** (Q.54, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q55** (Q.55, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q56** (Q.56, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q57** (Q.57, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2024-Q58** (Q.58, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- ... and 7 more (review in Fix Data).
-### EE-2025 (32 items)
+- **EE-2024-Q16** (Q.16, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+### EE-2025 (21 items)
 - **EE-2025-Q03** (Q.3, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q04** (Q.4, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q07** (Q.7, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q08** (Q.8, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q10** (Q.10, GA, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q17** (Q.17, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
-- **EE-2025-Q18** (Q.18, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
+- **EE-2025-Q18** (Q.18, EE, MCQ, conf=0.52): embedded_figure_or_table, multi_page_split, missing_option_text_image_required
 - **EE-2025-Q22** (Q.22, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q25** (Q.25, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
 - **EE-2025-Q26** (Q.26, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
-- **EE-2025-Q30** (Q.30, EE, MCQ, conf=0.66): multi_page_split, missing_option_text_image_required
-- **EE-2025-Q33** (Q.33, EE, MCQ, conf=0.66): multi_page_split, missing_option_text_image_required
-- **EE-2025-Q34** (Q.34, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2025-Q35** (Q.35, EE, MCQ, conf=0.66): multi_page_split, missing_option_text_image_required
-- **EE-2025-Q37** (Q.37, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
-- ... and 17 more (review in Fix Data).
-### EE-2026 (6 items)
-- **EE-2026-Q33** (Q.33, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2026-Q34** (Q.34, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2026-Q57** (Q.57, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2026-Q58** (Q.58, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2026-Q60** (Q.60, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
-- **EE-2026-Q61** (Q.61, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EE-2025-Q37** (Q.37, EE, MCQ, conf=0.52): embedded_figure_or_table, multi_page_split, missing_option_text_image_required
+- **EE-2025-Q38** (Q.38, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
+- **EE-2025-Q39** (Q.39, EE, MCQ, conf=0.52): embedded_figure_or_table, multi_page_split, missing_option_text_image_required
+- **EE-2025-Q41** (Q.41, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
+- **EE-2025-Q43** (Q.43, EE, MCQ, conf=0.7): embedded_figure_or_table, multi_page_split
+- ... and 6 more (review in Fix Data).
+### EE-2026 (2 items)
+- **EE-2026-Q40** (Q.40, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
+- **EE-2026-Q41** (Q.41, EE, MCQ, conf=0.64): embedded_figure_or_table, missing_option_text_image_required
 ### IT-2006 (68 items)
 - **IT-2006-Q01** (Q.1, IT, MCQ, conf=0.55): unkeyed_scanned_ocr
 - **IT-2006-Q02** (Q.3, IT, MCQ, conf=0.55): unkeyed_scanned_ocr

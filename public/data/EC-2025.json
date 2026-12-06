@@ -4,8 +4,8 @@
   "paperName": "Electronics & Communication Engineering",
   "year": 2025,
   "setLabel": null,
-  "hasAnswerKey": false,
-  "session": "",
+  "hasAnswerKey": true,
+  "session": "6",
   "totalMarks": 100,
   "questionCount": 65,
   "sections": [
@@ -14,22 +14,15 @@
   ],
   "verification": {
     "questionCount": 65,
-    "answerKeyCount": 0,
-    "matchedCount": 0,
+    "answerKeyCount": 65,
+    "matchedCount": 65,
     "ocrUsedCount": 0,
     "lowConfidenceIds": [
       "EC-2025-Q15",
-      "EC-2025-Q34",
-      "EC-2025-Q35",
       "EC-2025-Q56",
-      "EC-2025-Q57",
-      "EC-2025-Q61",
-      "EC-2025-Q62",
-      "EC-2025-Q65"
+      "EC-2025-Q57"
     ],
-    "notes": [
-      "Digital unkeyed pipeline extracted 65 questions."
-    ]
+    "notes": []
   },
   "questions": [
     {
@@ -63,7 +56,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Verbal Aptitude",
       "autoTagged": true,
@@ -101,7 +100,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Verbal Aptitude",
       "autoTagged": true,
@@ -139,7 +144,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -177,7 +188,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -217,7 +234,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -257,7 +280,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -295,7 +324,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -335,7 +370,10 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": true,
+        "raw": "MTA"
+      },
       "subject": "General Aptitude",
       "topic": "Spatial & Analytical Aptitude",
       "autoTagged": true,
@@ -375,7 +413,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -415,7 +459,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "autoTagged": true,
@@ -453,7 +503,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
@@ -491,7 +547,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -529,7 +591,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -567,7 +635,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Communications",
       "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
       "autoTagged": true,
@@ -605,7 +679,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Communications",
       "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
       "autoTagged": true,
@@ -646,7 +726,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
@@ -686,7 +772,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -726,7 +818,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -764,7 +862,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -804,7 +908,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -844,7 +954,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
@@ -884,7 +1000,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
@@ -924,7 +1046,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -962,7 +1090,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -975,7 +1109,7 @@
       "id": "EC-2025-Q25",
       "number": 25,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Consider the function f: ℝ → ℝ, defined as\nf(x) = 2x3 − 3x2 − 12x + 1.\nWhich of the following statements is/are correct?\n(Here, ℝ is the set of real numbers.)",
       "imageUrl": "/data/images/EC-2025/q25.png",
@@ -1002,7 +1136,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;B",
+        "msq": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1013,7 +1156,7 @@
       "id": "EC-2025-Q26",
       "number": 26,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Consider the unity-negative-feedback system shown in Figure (i) below, where\ngain K ≥ 0. The root locus of this system is shown in Figure (ii) below.\nFor what value(s) of K will the system in Figure (i) have a pole at −1 + j1?",
       "imageUrl": "/data/images/EC-2025/q26.png",
@@ -1040,7 +1183,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "msq": [
+          [
+            "C"
+          ]
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
@@ -1053,7 +1204,7 @@
       "id": "EC-2025-Q27",
       "number": 27,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Let x[n] be a discrete-time signal whose z-transform is X(z).\nWhich of the following statements is/are TRUE?",
       "imageUrl": "/data/images/EC-2025/q27.png",
@@ -1080,7 +1231,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C;D",
+        "msq": [
+          [
+            "C",
+            "D"
+          ]
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -1091,7 +1251,7 @@
       "id": "EC-2025-Q28",
       "number": 28,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Consider a message signal m(t) which is bandlimited to [−W, W], where W is in\nHz. Consider the following two modulation schemes for the message signal:\n• Double sideband-suppressed carrier (DSB-SC):\nfDSB(t) = Ac m(t) cos(2𝜋fct)\n• Amplitude modulation (AM):\nfAM(t) = Ac (1 + 𝜇 m(t))cos(2𝜋fct)\nHere, Ac and fc are the amplitude and frequency (in Hz) of the carrier, respectively.\nIn the case of AM, 𝜇 denotes the modulation index.\nConsider the following statements:\n```text\n(i) An envelope detector can be used for demodulation in the DSB-SC\n```\nscheme if  m(t) > 0 for all t.\n```text\n(ii) An envelope detector can be used for demodulation in the AM scheme\n        only if  m(t) > 0 for all t.\n```\nWhich of the following options is/are correct?",
       "imageUrl": "/data/images/EC-2025/q28.png",
@@ -1118,7 +1278,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
       "subject": "Communications",
       "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
       "autoTagged": true,
@@ -1129,7 +1298,7 @@
       "id": "EC-2025-Q29",
       "number": 29,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Which of the following statements is/are TRUE with respect to an ideal opamp?",
       "imageUrl": "/data/images/EC-2025/q29.png",
@@ -1156,7 +1325,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;C",
+        "msq": [
+          [
+            "A",
+            "C"
+          ]
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
@@ -1167,7 +1345,7 @@
       "id": "EC-2025-Q30",
       "number": 30,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Which of the following statements is/are TRUE with respect to ideal MOSFET-\nbased DC-coupled single-stage amplifiers having finite load resistors?",
       "imageUrl": "/data/images/EC-2025/q30.png",
@@ -1194,7 +1372,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B;D",
+        "msq": [
+          [
+            "B",
+            "D"
+          ]
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
@@ -1205,7 +1392,7 @@
       "id": "EC-2025-Q31",
       "number": 31,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 1,
       "text": "Which of the following can be used as an n-type dopant for silicon?\nSelect the correct option(s).",
       "imageUrl": "/data/images/EC-2025/q31.png",
@@ -1232,7 +1419,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1243,162 +1439,108 @@
       "id": "EC-2025-Q32",
       "number": 32,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "The function y(t) satisfies\nt2y′′(t) − 2ty′(t) + 2y(t) = 0,\nwhere y′(t) and  y′′(t) denote the first and second derivatives of y(t),\nrespectively.\nGiven y′(0) = 1 and y′(1) = −1, the maximum value of y(t) over [0,1] is\n_____ (rounded off to two decimal places).",
       "imageUrl": "/data/images/EC-2025/q32.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.25 to 0.25",
+        "nat": [
+          {
+            "min": 0.25,
+            "max": 0.25
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q33",
       "number": 33,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "The generator matrix of a (6,3) binary linear block code is given by\n1 0 0 1 0 1\nG = [0 1 0    0 1 1].\n0 0 1 1 1 0\nThe minimum Hamming distance dmin between codewords equals _____ (answer\nin integer).",
       "imageUrl": "/data/images/EC-2025/q33.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "3 to 3",
+        "nat": [
+          {
+            "min": 3.0,
+            "max": 3.0
+          }
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q34",
       "number": 34,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "All the components in the bandpass filter given below are ideal. The lower −3 dB\nfrequency of the filter is 1 MHz.\nThe upper −3 dB frequency (in MHz, rounded off to the nearest integer) is\n__________.",
       "imageUrl": "/data/images/EC-2025/q34.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "50 to 50",
+        "nat": [
+          {
+            "min": 50.0,
+            "max": 50.0
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EC-2025-Q35",
       "number": 35,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 1,
       "text": "A 4-bit weighted-resistor DAC with inputs b3, b2, b1, and b0 (MSB to LSB) is\ndesigned using an ideal opamp, as shown below. The switches are closed when the\ncorresponding input bits are logic ‘1’ and open otherwise.\nWhen the input b3b2b1b0 changes from 1110 to 1101, the magnitude of the change\nin the output voltage VO (in mV, rounded off to the nearest integer) is ________.",
       "imageUrl": "/data/images/EC-2025/q35.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "250 to 250",
+        "nat": [
+          {
+            "min": 250.0,
+            "max": 250.0
+          }
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
@@ -1432,7 +1574,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Control Systems",
       "topic": "Stability, Frequency Response & State Space",
       "autoTagged": true,
@@ -1472,7 +1620,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1510,7 +1664,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -1548,7 +1708,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1588,7 +1754,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
@@ -1628,7 +1800,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Engineering Mathematics",
       "topic": "Differential Equations, Complex Analysis & Linear Algebra",
       "autoTagged": true,
@@ -1666,7 +1844,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Communications",
       "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
       "autoTagged": true,
@@ -1704,7 +1888,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "D",
+        "mcq": [
+          "D"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1744,7 +1934,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -1782,7 +1978,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1822,7 +2024,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1860,7 +2068,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Op-Amps, BJT/MOSFET Amplifiers & Analog Circuits",
       "autoTagged": true,
@@ -1900,7 +2114,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "mcq": [
+          "B"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1938,7 +2158,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "C",
+        "mcq": [
+          "C"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1978,7 +2204,13 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "mcq": [
+          "A"
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -1989,7 +2221,7 @@
       "id": "EC-2025-Q51",
       "number": 51,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Consider a non-negative function f(x) which is continuous and bounded over the\ninterval [2, 8]. Let M and m denote, respectively, the maximum and the minimum\nvalues of f(x) over the interval.\nAmong the combinations of 𝛼 and 𝛽 given below, choose the one(s) for which the\ninequality\n8\n𝛽 ≤ ∫ f(x) dx ≤ 𝛼\n2\nis guaranteed to hold.",
       "imageUrl": "/data/images/EC-2025/q51.png",
@@ -2016,7 +2248,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A",
+        "msq": [
+          [
+            "A"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -2027,7 +2267,7 @@
       "id": "EC-2025-Q52",
       "number": 52,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Which of the following statements involving contour integrals (evaluated counter-\nclockwise) on the unit circle C in the complex plane is/are TRUE?",
       "imageUrl": "/data/images/EC-2025/q52.png",
@@ -2054,7 +2294,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;B",
+        "msq": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
       "subject": "Analog & Digital Circuits",
       "topic": "Digital Logic & Data Converters",
       "autoTagged": true,
@@ -2065,7 +2314,7 @@
       "id": "EC-2025-Q53",
       "number": 53,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Consider a system where x1(t), x2(t), and x3(t) are three internal state signals\nand u(t) is the input signal. The differential equations governing the system are\ngiven by\nx1(t) 2    0 0 x1(t) 1\nd\n[x2(t)] = [0 −2 0] [x2(t)] + [1]u(t).\ndt\nx3(t) 0    0 0 x3(t) 1\nWhich of the following statements is/are TRUE?",
       "imageUrl": "/data/images/EC-2025/q53.png",
@@ -2092,7 +2341,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "msq": [
+          [
+            "B"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -2103,7 +2360,7 @@
       "id": "EC-2025-Q54",
       "number": 54,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "The random variable X takes values in {−1,0,1} with probabilities\nP(X = −1) = P(X = 1) = 𝛼 and P(X = 0) = 1 − 2𝛼, where 0 < 𝛼 < 1⁄ .\n2\nLet g(𝛼) denote the entropy of X (in bits), parameterized by 𝛼.\nWhich of the following statements is/are TRUE?",
       "imageUrl": "/data/images/EC-2025/q54.png",
@@ -2130,7 +2387,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B;C",
+        "msq": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
       "subject": "Communications",
       "topic": "Analog/Digital Modulation, Random Processes & Information Theory",
       "autoTagged": true,
@@ -2141,7 +2407,7 @@
       "id": "EC-2025-Q55",
       "number": 55,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Let f(t) be a periodic signal with fundamental period T0 > 0. Consider the signal\ny(t) = f(𝛼t), where 𝛼 > 1.\nThe Fourier series expansions of f(t) and y(t) are given by\n∞ ∞\n2𝜋 2𝜋\nj kt j  𝛼kt\nf(t) = ∑ c  e T0   and  y(t) = ∑ d  e T0 .\nk k\nk=−∞ k=−∞\nWhich of the following statements is/are TRUE?",
       "imageUrl": "/data/images/EC-2025/q55.png",
@@ -2168,7 +2434,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
       "subject": "Signals & Systems",
       "topic": "LTI Systems, Transforms & Sampling",
       "autoTagged": true,
@@ -2179,7 +2454,7 @@
       "id": "EC-2025-Q56",
       "number": 56,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "Consider a system represented by the block diagram shown below. Which of the\nfollowing signal flow graphs represent(s) this system? Choose the correct option(s).",
       "imageUrl": "/data/images/EC-2025/q56.png",
@@ -2206,7 +2481,15 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "B",
+        "msq": [
+          [
+            "B"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -2220,7 +2503,7 @@
       "id": "EC-2025-Q57",
       "number": 57,
       "section": "EC",
-      "type": "MCQ",
+      "type": "MSQ",
       "marks": 2,
       "text": "All the diodes in the circuit given below are ideal.\nWhich of the following plots is/are correct when VI (in Volts) is swept from –M to\nM ?",
       "imageUrl": "/data/images/EC-2025/q57.png",
@@ -2247,7 +2530,16 @@
           "imageUrl": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "isMTA": false,
+        "raw": "A;D",
+        "msq": [
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
@@ -2261,323 +2553,214 @@
       "id": "EC-2025-Q58",
       "number": 58,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Two fair dice (with faces labeled 1, 2, 3, 4, 5, and 6) are rolled. Let the random\nvariable X denote the sum of the outcomes obtained.\nThe expectation of X is______ (rounded off to two decimal places).",
       "imageUrl": "/data/images/EC-2025/q58.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6.95 to 7.05",
+        "nat": [
+          {
+            "min": 6.95,
+            "max": 7.05
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q59",
       "number": 59,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Consider the vectors\n1 0\n𝒂 = [ ], 𝒃 = [ ].\n1 3√2\nFor real-valued scalar variable x, the value of\nmin ‖𝒂x − 𝒃‖2\nx\nis ____________ (rounded off to two decimal places).\ny1\n‖⋅‖2 denotes the Euclidean norm, i.e., for 𝒚 = [ ], ‖𝒚‖2 = √y2 + y2.\ny 1 2\n2",
       "imageUrl": "/data/images/EC-2025/q59.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "2.95 to 3.05",
+        "nat": [
+          {
+            "min": 2.95,
+            "max": 3.05
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q60",
       "number": 60,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "X and Y are Bernoulli random variables taking values in {0,1}. The joint\nprobability mass function of the random variables is given by:\nP(X = 0, Y = 0) = 0.06\nP(X = 0, Y = 1) = 0.14\nP(X = 1, Y = 0) = 0.24\nP(X = 1, Y = 1) = 0.56\nThe mutual information I(X; Y) is _________ (rounded off to two decimal places).",
       "imageUrl": "/data/images/EC-2025/q60.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.0 to 0.0",
+        "nat": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q61",
       "number": 61,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "The diode in the circuit shown below is ideal. The input voltage (in Volts) is given\nby VI = 10 sin 100𝜋t, where time t is in seconds.\nThe time duration (in ms, rounded off to two decimal places) for which the diode is\nforward biased during one period of the input is ___________.",
       "imageUrl": "/data/images/EC-2025/q61.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "13.32 to 13.34",
+        "nat": [
+          {
+            "min": 13.32,
+            "max": 13.34
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EC-2025-Q62",
       "number": 62,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "In the circuit shown below, the AND gate has a propagation delay of 1 ns. The edge-\ntriggered flip-flops have a set-up time of 2 ns, a hold-time of 0 ns, and a clock-to-Q\ndelay of 2 ns.\nThe maximum clock frequency (in MHz, rounded off to the nearest integer) such\nthat there are no setup violations is ________.",
       "imageUrl": "/data/images/EC-2025/q62.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "200 to 200",
+        "nat": [
+          {
+            "min": 200.0,
+            "max": 200.0
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     },
     {
       "id": "EC-2025-Q63",
       "number": 63,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "An ideal p-n junction germanium diode has a reverse saturation current of 10 µA at\n300 K.\nThe voltage (in Volts, rounded off to two decimal places) to be applied across the\njunction to get a forward bias current of 100 mA at 300 K is _____.\n(Consider the Boltzmann constant kB =  1.38 × 10−23J/K and the charge of an\nelectron e =  1.6 × 10−19 C.)",
       "imageUrl": "/data/images/EC-2025/q63.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.23 to 0.24",
+        "nat": [
+          {
+            "min": 0.23,
+            "max": 0.24
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "Semiconductor Physics, PN Junctions & MOSFETs",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q64",
       "number": 64,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "A 50 Ω lossless transmission line is terminated with a load ZL of (50 – j75) Ω.\nIf the average incident power on the line is 10 mW, then the average power\ndelivered to the load (in mW, rounded off to one decimal place) is __________.",
       "imageUrl": "/data/images/EC-2025/q64.png",
-      "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "hasVisual": false,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "6.3 to 6.5",
+        "nat": [
+          {
+            "min": 6.3,
+            "max": 6.5
+          }
+        ]
+      },
       "subject": "Electromagnetics",
       "topic": "Transmission Lines, Waveguides & EM Waves",
       "autoTagged": true,
-      "parseConfidence": 0.78,
-      "confidenceReasons": [
-        "missing_option_text_image_required"
-      ]
+      "parseConfidence": 0.96,
+      "confidenceReasons": []
     },
     {
       "id": "EC-2025-Q65",
       "number": 65,
       "section": "EC",
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 2,
       "text": "Two resistors are connected in a circuit loop of area 5 m2, as shown in the figure\nbelow. The circuit loop is placed on the x-y plane.\nWhen a time-varying magnetic flux, with flux-density B(t) = 0.5t (in Tesla), is\napplied along the positive z-axis, the magnitude of current I (in Amperes, rounded\noff to two decimal places) in the loop is ________.",
       "imageUrl": "/data/images/EC-2025/q65.png",
       "hasVisual": true,
-      "options": [
-        {
-          "label": "A",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "B",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "C",
-          "text": "",
-          "imageUrl": null
-        },
-        {
-          "label": "D",
-          "text": "",
-          "imageUrl": null
-        }
-      ],
-      "answer": null,
+      "options": [],
+      "answer": {
+        "isMTA": false,
+        "raw": "0.62 to 0.63",
+        "nat": [
+          {
+            "min": 0.62,
+            "max": 0.63
+          }
+        ]
+      },
       "subject": "Electronic Devices",
       "topic": "General Electronics & Comm.",
       "autoTagged": true,
-      "parseConfidence": 0.64,
+      "parseConfidence": 0.82,
       "confidenceReasons": [
-        "embedded_figure_or_table",
-        "missing_option_text_image_required"
+        "embedded_figure_or_table"
       ]
     }
   ]
